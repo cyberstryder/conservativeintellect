@@ -21,6 +21,17 @@
 
 const ARTICLES = [
   {
+    slug: "cruz-foster-trump-accounts",
+    headline: "Democrat Governors Are \"Refusing to Allow\" Foster Kids to Receive Trump Accounts, Senator Announces; the Accounts, the IRS Notes, Need No Governor's Permission, the $1,000 Cannot Go to the State Agencies Anyway, and the SpaceX Shares Total $254.88 \u2014 Not Thousands, and Not Every Year",
+    kicker: "Freedom Watch",
+    author: "Biff Carrington",
+    date: "November 28, 2026",
+    readMins: 5,
+    glyph: "\uD83C\uDF81",
+    sample: false,
+    dek: "Sen. Ted Cruz says Democrat governors are refusing to allow foster kids Trump Accounts worth thousands, including SpaceX shares every year. Governors can't allow or refuse the accounts, the $1,000 pilot can't go to state agencies anyway, and the SpaceX gift is two shares \u2014 $254.88, once."
+  },
+  {
     slug: "reddit-jefferson-strongest-reason",
     headline: "Thomas Jefferson Called Arms the Last Resort Against Tyranny, Forum Announces; Jefferson's Own Archivists Note He Never Wrote That \u2014 It First Appeared in Print in 1989, and the Real Quote It Rides In On Lost Its Land Clause and Never Became Law",
     kicker: "Freedom Watch",

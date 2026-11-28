@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Ted Cruz",
+    date: "November 28, 2026",
+    claim: "Democrat governors across America (except two) are refusing to allow foster kids to receive Trump accounts\u2026 denying thousands of dollars\u2014including free shares of SpaceX every year\u2014to foster kids.",
+    context: "Posted on X, November 28, 2026, amplifying First Lady Melania Trump's Fostering the Future Accounts post; 1,122 likes and 30,565 impressions at the direct API read.",
+    reality: "Governors cannot allow or refuse Trump Accounts \u2014 a parent, guardian, or foster parent can open/claim one in any state; the pledge Cruz cites only commits a state child welfare agency to opening accounts for youth in its care. The program's $1,000 federal pilot is limited to children born 2025\u20132028 and, per IRS guidance, cannot be received by child welfare agencies for foster kids at all. SpaceX's announced gift is two shares total per active account ($254.88 at the Nov. 25 close, locked ~5 years), not thousands of dollars and not an announced annual share \u2014 and Musk replied in the same thread that he will try to get foster kids the shares anyway. The underlying pledge gap (only two Democratic governors have joined) is real; the permission, the sum, and the schedule are not.",
+    sources: [
+      { label: "IRS: Trump Accounts guidance", url: "https://www.irs.gov" },
+      { label: "Reuters: Musk SpaceX shares pledge", url: "https://www.reuters.com" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "November 26, 2026",
     claim: "The U.K. has put 100,000 veterans on notice of military service recall in preparation for WAR with Russia. Legislation is in the final stages of passage that would forcefully recall all veterans up to age 62.",
