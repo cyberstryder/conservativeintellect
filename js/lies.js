@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Elon Musk",
+    date: "November 28, 2026",
+    claim: "USAID bought thousands of journalists with your taxpayer dollars!",
+    context: "Posted on X, November 28, 2026 (21:29 UTC), as a quote-post amplifying a list of alleged USAID payments to Reuters, AP, Politico, the New York Times, the BBC, and Internews; 5,790 likes and 471,539 impressions at the direct API read.",
+    reality: "USAID's own fact sheet, via Reporters Without Borders, says the agency funded training and support for 6,200 journalists and assisted 707 non-state outlets in more than 30 countries in 2023 \u2014 a foreign media-development program, not a purchase of journalists. The amplified list misattributes the money: USAID paid Politico $44,000 in total (2023\u201324, for subscriptions), not $32 million; AP and the New York Times say USAID gave them nothing (federal payments were subscriptions); BBC News received no USAID funding (its separate charity, BBC Media Action, has); and Internews \u2014 a training nonprofit, not a newsroom \u2014 received $472.6 million in U.S. government funding over 17 years, not $404 million.",
+    sources: [
+      { label: "Reporters Without Borders: USAID media support fact sheet", url: "https://rsf.org" },
+      { label: "FactCheck.org: Politico USAID payments", url: "https://www.factcheck.org" }
+    ]
+  },
+  {
     who: "Ted Cruz",
     date: "November 28, 2026",
     claim: "Democrat governors across America (except two) are refusing to allow foster kids to receive Trump accounts\u2026 denying thousands of dollars\u2014including free shares of SpaceX every year\u2014to foster kids.",

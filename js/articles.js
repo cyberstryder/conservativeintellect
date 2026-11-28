@@ -21,6 +21,17 @@
 
 const ARTICLES = [
   {
+    slug: "musk-usaid-bought-journalists",
+    headline: "USAID \"Bought Thousands of Journalists,\" Billionaire Announces; the Agency's Own Fact Sheet Says It Funded Training for 6,200 of Them Abroad, and Politico's Entire USAID Take Was $44,000 in Subscriptions",
+    kicker: "Freedom Watch",
+    author: "Chip Hollister",
+    date: "November 28, 2026",
+    readMins: 5,
+    glyph: "\uD83D\uDCB0",
+    sample: false,
+    dek: "Elon Musk says USAID bought thousands of journalists with taxpayer dollars. The agency's own fact sheet says it funded training for 6,200 of them abroad \u2014 and Politico's entire USAID take was $44,000 in subscriptions, not the list's $32 million."
+  },
+  {
     slug: "cruz-foster-trump-accounts",
     headline: "Democrat Governors Are \"Refusing to Allow\" Foster Kids to Receive Trump Accounts, Senator Announces; the Accounts, the IRS Notes, Need No Governor's Permission, the $1,000 Cannot Go to the State Agencies Anyway, and the SpaceX Shares Total $254.88 \u2014 Not Thousands, and Not Every Year",
     kicker: "Freedom Watch",
