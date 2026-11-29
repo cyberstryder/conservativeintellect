@@ -21,6 +21,17 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-migrants-never-shelter-snap",
+    headline: "America Would \"Never Allow Migrants to Be in a Shelter,\" Forum Explains; New York City, Which Has Sheltered 239,200 of Them, Checks Its Census, Its 150 Shelter Sites, and the Clock It Puts on Their Stays",
+    kicker: "The Benefits Desk",
+    author: "Chip Hollister",
+    date: "November 29, 2026",
+    readMins: 5,
+    glyph: "\uD83C\uDFE0",
+    sample: false,
+    dek: "A top r/Conservative comment says the US left would never allow migrants to be in a shelter \u2014 they get housing, phones, insurance, and SNAP instead. New York City has sheltered 239,200 of them, SNAP has never been open to undocumented immigrants, and federal health programs bar them entirely."
+  },
+  {
     slug: "reddit-maid-orders-of-magnitude",
     headline: "Canada's Government \"Kills Orders of Magnitude More of Its Own People Than All US Firearm Deaths Combined,\" Forum Calculates, Using Numbers That Say 16,499, 44,447, and a Ratio of Three",
     kicker: "The Numbers Desk",
