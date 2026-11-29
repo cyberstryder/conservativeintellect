@@ -21,6 +21,17 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-apostasy-majority-nearly-all",
+    headline: "\"A Majority of Muslims in Nearly All of the Middle East and Africa\" Want Converts Executed, Forum Announces; Pew Asked Only Sharia Supporters, and Counted Against All Muslims the View Is a Minority in Half the Middle East Pew Surveyed \u2014 and a Capital Crime in About 10 Countries on Earth",
+    kicker: "Freedom Watch",
+    author: "Chip Hollister",
+    date: "November 29, 2026",
+    readMins: 5,
+    glyph: "\uD83D\uDCDC",
+    sample: false,
+    dek: "A top r/Conservative comment says a majority of Muslims in nearly all of the Middle East and Africa want converts executed. Pew asked only sharia supporters \u2014 counted against all Muslims, the view is a minority in half the Middle East surveyed, and apostasy is a capital crime in about 10 countries on Earth."
+  },
+  {
     slug: "benny-usaid-gain-of-function-covid",
     headline: "USAID \"Funded the Gain-of-Function Research That Created COVID-19,\" Commentator Announces; the Agency's Own Letter Says It Never Funded Gain-of-Function at Wuhan, Its $1.1 Million There Paid for PCR Tests, and the Viruses Studied \"Could Not Have Possibly Been\" COVID's Source",
     kicker: "Freedom Watch",
