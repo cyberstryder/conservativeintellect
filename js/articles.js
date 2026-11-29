@@ -21,6 +21,17 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-maid-orders-of-magnitude",
+    headline: "Canada's Government \"Kills Orders of Magnitude More of Its Own People Than All US Firearm Deaths Combined,\" Forum Calculates, Using Numbers That Say 16,499, 44,447, and a Ratio of Three",
+    kicker: "The Numbers Desk",
+    author: "Biff Carrington",
+    date: "November 28, 2026",
+    readMins: 4,
+    glyph: "\uD83D\uDD22",
+    sample: false,
+    dek: "A top r/Conservative comment says Canada's MAID program kills orders of magnitude more people than all US firearm deaths combined. The CDC's 2024 total is 44,447 \u2014 16,499 is 37% of it \u2014 and the comment's own rates work out to a ratio of about three."
+  },
+  {
     slug: "musk-usaid-bought-journalists",
     headline: "USAID \"Bought Thousands of Journalists,\" Billionaire Announces; the Agency's Own Fact Sheet Says It Funded Training for 6,200 of Them Abroad, and Politico's Entire USAID Take Was $44,000 in Subscriptions",
     kicker: "Freedom Watch",
