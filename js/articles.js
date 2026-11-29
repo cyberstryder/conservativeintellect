@@ -21,6 +21,17 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-maid-babies-proposal",
+    headline: "Canadian Euthanasia Doctor Laughs When Asked About Ending Babies' Lives, Forum Reports; the Laugh Is Real, the Baby Euthanasia Program Is Not \u2014 the Law Starts at 18, Ottawa Refused the Proposal in Writing in 2024, and the Bill on the Table Never Mentions Children",
+    kicker: "The Eligibility Desk",
+    author: "Chip Hollister",
+    date: "November 29, 2026",
+    readMins: 5,
+    glyph: "\uD83D\uDC76",
+    sample: false,
+    dek: "A top r/Conservative thread says a Canadian euthanasia doctor laughed about ending babies' lives. The laugh is real \u2014 but MAiD starts at 18 with personal consent, Ottawa refused the infant proposal in writing in 2024, and Bill C-41 never mentions children."
+  },
+  {
     slug: "reddit-apostasy-majority-nearly-all",
     headline: "\"A Majority of Muslims in Nearly All of the Middle East and Africa\" Want Converts Executed, Forum Announces; Pew Asked Only Sharia Supporters, and Counted Against All Muslims the View Is a Minority in Half the Middle East Pew Surveyed \u2014 and a Capital Crime in About 10 Countries on Earth",
     kicker: "Freedom Watch",
