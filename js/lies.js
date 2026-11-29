@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "November 29, 2026",
+    claim: "Never forget that USAID funded the gain-of-function research that created COVID-19.",
+    context: "Posted on X, November 29, 2026 (16:21 UTC); 822 likes, 306 reposts, and 21,348 impressions at the direct API read minutes after posting.",
+    reality: "USAID's own May 2021 letter says it never authorized or funded gain-of-function research at the Wuhan Institute of Virology, and that its $1.1 million WIV sub-agreement (2009\u20132019) paid for PCR testing and antibody assays under the $212 million PREDICT surveillance program \u2014 a position Administrator Samantha Power repeated under oath in April 2023. And NIAID's genetic analysis says the bat coronaviruses studied under the separate NIH EcoHealth grant were too evolutionarily distant to have possibly been the source of SARS-CoV-2 \u2014 so no USAID-funded research is shown to have \"created COVID-19,\" and the viruses actually studied could not have.",
+    sources: [
+      { label: "USAID May 2021 letter on PREDICT/WIV funding", url: "https://www.usaid.gov" },
+      { label: "NIAID: SARS-CoV-2 genetic analysis", url: "https://www.niaid.nih.gov" }
+    ]
+  },
+  {
     who: "Elon Musk",
     date: "November 28, 2026",
     claim: "USAID bought thousands of journalists with your taxpayer dollars!",

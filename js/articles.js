@@ -21,6 +21,17 @@
 
 const ARTICLES = [
   {
+    slug: "benny-usaid-gain-of-function-covid",
+    headline: "USAID \"Funded the Gain-of-Function Research That Created COVID-19,\" Commentator Announces; the Agency's Own Letter Says It Never Funded Gain-of-Function at Wuhan, Its $1.1 Million There Paid for PCR Tests, and the Viruses Studied \"Could Not Have Possibly Been\" COVID's Source",
+    kicker: "Freedom Watch",
+    author: "Biff Carrington",
+    date: "November 29, 2026",
+    readMins: 5,
+    glyph: "\uD83E\uDDA0",
+    sample: false,
+    dek: "Benny Johnson says USAID funded the gain-of-function research that created COVID-19. The agency's May 2021 letter says it never funded gain-of-function at Wuhan \u2014 its $1.1 million there paid for PCR testing \u2014 and NIAID says the viruses studied could not possibly have been SARS-CoV-2's source."
+  },
+  {
     slug: "reddit-migrants-never-shelter-snap",
     headline: "America Would \"Never Allow Migrants to Be in a Shelter,\" Forum Explains; New York City, Which Has Sheltered 239,200 of Them, Checks Its Census, Its 150 Shelter Sites, and the Clock It Puts on Their Stays",
     kicker: "The Benefits Desk",
