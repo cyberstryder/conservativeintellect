@@ -21,6 +21,17 @@
 
 const ARTICLES = [
   {
+    slug: "musk-usaid-2-5-billion-taliban",
+    headline: "\"USAID Sent $2.5B of Your Money to the Taliban,\" Billionaire Announces; the Government's Own Watchdog Says the U.S. Gave About $2.6 Billion for Afghanistan Through the UN and NGOs \u2014 and the Taliban's Documented Take Is $10.9 Million in Taxes and Fees",
+    kicker: "Foreign Aid",
+    author: "Chip Hollister",
+    date: "November 30, 2026",
+    readMins: 5,
+    glyph: "\uD83D\uDCB0",
+    sample: false,
+    dek: "Elon Musk says USAID sent $2.5 billion of your money to the Taliban. SIGAR, the government's own watchdog, says the U.S. gave about $2.6 billion for Afghanistan through the UN and NGOs \u2014 and the Taliban's documented take is $10.9 million in taxes and fees."
+  },
+  {
     slug: "loomer-wapo-afghan-fashion-bacha-bazi",
     headline: "Washington Post Is \"Now Promoting Islamic Rape of Young Boys,\" Internet Announces; the Article, a Style Piece, Mentions Neither Rape Nor Bacha Bazi \u2014 It Is About a Few Dozen Pashayi Boys, Their Surma Eyeliner and Their Flowered Hats, Photographed Openly in Their Own Village",
     kicker: "Style Section",

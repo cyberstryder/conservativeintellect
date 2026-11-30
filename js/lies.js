@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Elon Musk",
+    date: "November 30, 2026",
+    claim: "USAID sent $2.5B of your money to the Taliban",
+    context: "Posted on X, November 30, 2026.",
+    reality: "The roughly $2.5 billion is the total U.S. funding for Afghanistan since August 2021 \u2014 about $2.6 billion provided through the UN, other international organizations, and NGOs for humanitarian aid to Afghan civilians, per SIGAR's January 2024 evaluation, with more than $1.7 billion of it from the State Department and USAID combined. The UN flew in at least $2.9 billion in pooled donor cash, deposited in private Afghan banks for aid operations. The Taliban's documented take, per SIGAR's May 2024 audit, is at least $10.9 million in taxes, fees, duties, and utilities paid by U.S.-funded aid partners \u2014 plus about $57.6 million in former-government funds the Taliban likely accessed when Kabul fell in 2021. No source records any U.S. payment to the Taliban, let alone $2.5 billion from USAID.",
+    sources: [
+      { label: "SIGAR 24-12: U.S. funding for Afghanistan (Jan 2024)", url: "https://www.sigar.mil" },
+      { label: "SIGAR audit: Taliban taxes and fees on aid partners (May 2024)", url: "https://www.sigar.mil" }
+    ]
+  },
+  {
     who: "Laura Loomer",
     date: "November 30, 2026",
     claim: "Washington Post now promoting Islamic rape of young boys as \u201Cculture\u201D.",
