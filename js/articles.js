@@ -21,6 +21,17 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-maryland-library-immigration-clinic",
+    headline: "Maryland Library Runs Taxpayer-Sponsored Legal Clinic \"for Illegals,\" Internet Announces; the Library's Own Listing Shows a Private Lawyer Donating 20-Minute Consultations to Any Adult Who Walks In, in English or Spanish",
+    kicker: "Library Card",
+    author: "Chip Hollister",
+    date: "November 30, 2026",
+    readMins: 4,
+    glyph: "\uD83D\uDCDA",
+    sample: false,
+    dek: "Libs of TikTok says a Maryland public library is advertising a free immigration clinic for illegals, sponsored by tax dollars. The library's own listing shows a private Annapolis lawyer donating 20-minute consultations to any adult, in English or Spanish \u2014 no status test, no sponsor named."
+  },
+  {
     slug: "jones-spain-replace-white-spaniards",
     headline: "Spain's \"Communist Tyrant\" Defeated, Broadcaster Announces; the Tyrant, a Socialist, Conceded on Election Night and Congratulated the Winner, and the Party That \"Said\" It Wants to \"Replace White Spaniards\" Said No Such Thing, in a Different Party, About Fascists",
     kicker: "Freedom Watch",

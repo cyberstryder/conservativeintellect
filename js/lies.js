@@ -15,6 +15,16 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "November 29, 2026",
+    claim: "Maryland public library is advertising a free \"immigration clinic\" for illegals to get free legal services sponsored by our tax dollars",
+    context: "Posted on X, November 29, 2026 (22:35 CST), over a screenshot of the Anne Arundel County Public Library's flyer for its December 5, 2026 Immigration Clinic at the Eastport-Annapolis Neck Library.",
+    reality: "The library's own listing for the clinic names no clientele restriction and no taxpayer sponsor. The consultations are 20-minute sessions, in English or Spanish, open to adults who register on arrival, provided free by Waleska Casiano-Matos of Casiano Law Office, a private Annapolis immigration practice donating her time. The only public money involved is the public library itself and its community meeting room.",
+    sources: [
+      { label: "Anne Arundel County Public Library: Immigration Clinic listing", url: "https://www.aacpl.net" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "November 29, 2026",
     claim: "One year ago, the leftist ruling party literally said we \"want to replace white Spaniards\" and opened their borders to total invasion \u2014 posted alongside calling the defeated Prime Minister Pedro S\u00E1nchez a \"communist tyrant.\"",
