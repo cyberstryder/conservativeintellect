@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "November 30, 2026",
+    claim: "Anthropic Set To Announce That Quantum Computing Has Been Achieved & That All Encryption Has Been BROKEN!",
+    context: "Posted on X, November 30, 2026.",
+    reality: "Anthropic's unpublished paper describes a theoretical attack on lattice-based (post-quantum) encryption only. Running it would require a quantum computer with at least 21,000 qubits \u2014 a machine requiring more atoms than exist in the observable universe, per researchers who reviewed the paper for NPR. The results do not affect RSA, the encryption used across the Internet, and a reviewing researcher said the speculation \"has created unnecessary alarm\" and \"this is not a concern right now.\" Reuters describes the planned announcement as a vulnerability in one of the many algorithms underpinning cybersecurity.",
+    sources: [
+      { label: "NPR: Anthropic has found a theoretical way to crack advanced encryption (Nov 30, 2026)", url: "https://www.npr.org" },
+      { label: "Reuters: Anthropic plans announcement around the security of post-quantum encryption (Nov 30, 2026)", url: "https://www.reuters.com" }
+    ]
+  },
+  {
     who: "Elon Musk",
     date: "November 30, 2026",
     claim: "USAID sent $2.5B of your money to the Taliban",

@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-anthropic-quantum-encryption-broken",
+    kicker: "Digital Armageddon",
+    title: "\"Quantum Computing Has Been Achieved & All Encryption Has Been BROKEN,\" Broadcaster Announces; the Paper, Researchers Say, Describes an Attack That Needs a Quantum Computer With More Atoms Than Exist in the Observable Universe, Touches No RSA, and Is \"Not a Concern Right Now\"",
+    excerpt: "Alex Jones announces that quantum computing has been achieved and all encryption is broken. Anthropic's paper describes a theoretical attack on one encryption family that needs a machine with more atoms than exist in the observable universe \u2014 and its reviewers say it is \"not a concern right now.\"",
+    author: "Biff Carrington",
+    date: "November 30, 2026",
+    art: "art-purple",
+    glyph: "\uD83D\uDD10",
+    tags: ["alex jones", "encryption", "quantum", "fact check"],
+    sample: false
+  },
+  {
     slug: "musk-usaid-2-5-billion-taliban",
     kicker: "Foreign Aid",
     title: "\"USAID Sent $2.5B of Your Money to the Taliban,\" Billionaire Announces; the Government's Own Watchdog Says the U.S. Gave About $2.6 Billion for Afghanistan Through the UN and NGOs \u2014 and the Taliban's Documented Take Is $10.9 Million in Taxes and Fees",
