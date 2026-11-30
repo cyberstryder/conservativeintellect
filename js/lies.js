@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "November 29, 2026",
+    claim: "One year ago, the leftist ruling party literally said we \"want to replace white Spaniards\" and opened their borders to total invasion \u2014 posted alongside calling the defeated Prime Minister Pedro S\u00E1nchez a \"communist tyrant.\"",
+    context: "Posted on X, November 29, 2026 (20:49 CST), on Spanish election night, minutes after S\u00E1nchez conceded defeat to the PP\u2013Vox right-wing majority.",
+    reality: "No Spanish ruling party ever said it wanted to \"replace white Spaniards.\" The kernel is a January 2026 Zaragoza speech by Irene Montero of Podemos \u2014 not the ruling PSOE, and not in the governing coalition \u2014 who said she hoped to \"sweep this country of fascists and racists with migrant people and working people\" and wanted \"replacement of fascists, replacement of racists\"; her skin-color line described the working people, not a target group. Spain did not open its borders: the January 2026 regularisation applied only to an estimated 500,000 people already in Spain before December 31, 2025, with five months' residence and no criminal record. And S\u00E1nchez, leader of the centre-left Socialist Party, marked his \"tyranny\" by conceding on election night and congratulating the winner.",
+    sources: [
+      { label: "Reuters: Spain election results", url: "https://www.reuters.com" },
+      { label: "El Pa\u00EDs: Montero Zaragoza speech", url: "https://elpais.com" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "November 29, 2026",
     claim: "Never forget that USAID funded the gain-of-function research that created COVID-19.",

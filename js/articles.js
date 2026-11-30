@@ -21,6 +21,17 @@
 
 const ARTICLES = [
   {
+    slug: "jones-spain-replace-white-spaniards",
+    headline: "Spain's \"Communist Tyrant\" Defeated, Broadcaster Announces; the Tyrant, a Socialist, Conceded on Election Night and Congratulated the Winner, and the Party That \"Said\" It Wants to \"Replace White Spaniards\" Said No Such Thing, in a Different Party, About Fascists",
+    kicker: "Freedom Watch",
+    author: "Biff Carrington",
+    date: "November 29, 2026",
+    readMins: 5,
+    glyph: "\uD83C\uDDEA\uD83C\uDDF8",
+    sample: false,
+    dek: "Alex Jones says Spain's ruling party literally said it wants to replace white Spaniards, and calls the defeated PM a communist tyrant. The quote is Podemos' Irene Montero hoping to replace fascists and racists, and S\u00E1nchez \u2014 a Socialist \u2014 conceded on election night and congratulated the winner."
+  },
+  {
     slug: "reddit-maid-babies-proposal",
     headline: "Canadian Euthanasia Doctor Laughs When Asked About Ending Babies' Lives, Forum Reports; the Laugh Is Real, the Baby Euthanasia Program Is Not \u2014 the Law Starts at 18, Ottawa Refused the Proposal in Writing in 2024, and the Bill on the Table Never Mentions Children",
     kicker: "The Eligibility Desk",
