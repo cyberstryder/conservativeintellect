@@ -21,6 +21,17 @@
 
 const ARTICLES = [
   {
+    slug: "loomer-wapo-afghan-fashion-bacha-bazi",
+    headline: "Washington Post Is \"Now Promoting Islamic Rape of Young Boys,\" Internet Announces; the Article, a Style Piece, Mentions Neither Rape Nor Bacha Bazi \u2014 It Is About a Few Dozen Pashayi Boys, Their Surma Eyeliner and Their Flowered Hats, Photographed Openly in Their Own Village",
+    kicker: "Style Section",
+    author: "Biff Carrington",
+    date: "November 30, 2026",
+    readMins: 4,
+    glyph: "\uD83C\uDF38",
+    sample: false,
+    dek: "Laura Loomer says the Washington Post is now promoting Islamic rape of young boys as culture. The article is a Style feature on Pashayi boys' fashion \u2014 surma eyeliner and flowered hats \u2014 that never mentions bacha bazi, rape, or abuse, and no source calls the boys victims."
+  },
+  {
     slug: "libsoftiktok-maryland-library-immigration-clinic",
     headline: "Maryland Library Runs Taxpayer-Sponsored Legal Clinic \"for Illegals,\" Internet Announces; the Library's Own Listing Shows a Private Lawyer Donating 20-Minute Consultations to Any Adult Who Walks In, in English or Spanish",
     kicker: "Library Card",

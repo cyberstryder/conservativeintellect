@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Laura Loomer",
+    date: "November 30, 2026",
+    claim: "Washington Post now promoting Islamic rape of young boys as \u201Cculture\u201D.",
+    context: "Posted on X, November 30, 2026, linking to the Washington Post's November 27, 2026 Style article \"An exuberant fashion subculture is flourishing in the mountains of Afghanistan.\"",
+    reality: "The article is a fashion feature about a few dozen Pashayi boys in a remote eastern-Afghan village who wear vivid traditional dress, decorated hats, and surma eyeliner openly in daily life, photographed by Daniel Malikyar over several visits. It never mentions bacha bazi, rape, abuse, trafficking, or slavery, and no source identifies the boys as victims of anything. Bacha bazi, per the U.S. State Department, is sexual slavery in which powerful men exploit boys \u2014 a real crime with no documented connection to this village \u2014 and surma is a centuries-old cosmetic worn by Afghan men and boys generally.",
+    sources: [
+      { label: "Washington Post: Afghan fashion subculture (Nov 27, 2026)", url: "https://www.washingtonpost.com" },
+      { label: "U.S. State Department: Trafficking in Persons Report", url: "https://www.state.gov" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "November 29, 2026",
     claim: "Maryland public library is advertising a free \"immigration clinic\" for illegals to get free legal services sponsored by our tax dollars",
