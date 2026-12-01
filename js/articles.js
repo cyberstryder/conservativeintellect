@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-netanyahu-out-eisenkot",
+    kicker: "Coalition Desk",
+    title: "\"Netanyahu Is OUT \u2014 Trump Congratulated the New Prime Minister Eisenkot,\" Broadcaster Announces; Netanyahu, the Record Shows, Is Still Caretaker Prime Minister, Eisenkot Holds 48 of the 61 Seats He Needs, and Trump Told the Man Seeking the Job They Were on the \"Same Wavelength\"",
+    excerpt: "Alex Jones says Netanyahu is out and Trump congratulated the new Prime Minister Eisenkot. Netanyahu is still caretaker prime minister, Eisenkot holds 48 of the 61 seats he needs, and Trump told the man seeking the job they were on the same wavelength.",
+    author: "Chip Hollister",
+    date: "December 1, 2026",
+    art: "art-blue",
+    glyph: "\uD83D\uDCDE",
+    tags: ["alex jones", "israel", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-lbj-ordered-jfk",
     kicker: "Declassification Desk",
     title: "\"CIA Files Confirm LBJ Ordered JFK Killed,\" Broadcaster Announces; Congress Authenticated Jack Ruby's Handwriting \u2014 the Letter Alleges Johnson Knew in Advance, Says Nothing About an Order, and the Task Force Passed No Judgment on Whether Any of It Is True",

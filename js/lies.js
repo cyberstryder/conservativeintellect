@@ -17,6 +17,17 @@ const LIES = [
   {
     who: "Alex Jones",
     date: "December 1, 2026",
+    claim: "Netanyahu Is OUT \u2014 President Trump Called & Congratulated The New Prime Minister Gadi Eisenkot!",
+    context: "Posted on X, December 1, 2026, after Trump spoke by phone with Gadi Eisenkot and Eisenkot announced coalition agreements with his three partner parties.",
+    reality: "Netanyahu remains Israel's caretaker prime minister and no new government has been sworn in. Eisenkot's bloc holds 48 of the 120 Knesset seats \u2014 13 short of the 61 needed \u2014 and his mandate to form a government runs to December 6, with a possible 14-day extension. Reuters reported Trump said the two had a good conversation and were on the \"same wavelength\" on Iran, describing Eisenkot as the man seeking to replace Netanyahu. Trump congratulated no new prime minister, because there isn't one yet.",
+    sources: [
+      { label: "Reuters: Trump-Eisenkot call (Dec 1, 2026)", url: "https://www.reuters.com" },
+      { label: "Knesset election results (October 27, 2026)", url: "https://www.knesset.gov.il" }
+    ]
+  },
+  {
+    who: "Alex Jones",
+    date: "December 1, 2026",
     claim: "Congressional Task Force Releases More CIA Files That Confirm LBJ Ordered JFK Killed!",
     context: "Posted on X, December 1, 2026, summarizing the House task force's November 30 report publishing Jack Ruby's letter.",
     reality: "The task force authenticated Ruby's handwriting \u2014 forensic examiner Michael Weldon found nine matching features against Sixth Floor Museum samples \u2014 and passed no judgment on his allegation. The letter itself alleges Johnson knew about the assassination in advance and was \"behind all of this\"; it does not say Johnson ordered it, and nothing in the 73-page report says so either. The committee stressed its report was a review of historical records, not a criminal investigation, and did not establish who orchestrated the assassination. Congress authenticated a letter; it did not confirm a plot.",
