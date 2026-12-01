@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-taliban-women-names-balkh",
+    kicker: "Foreign Desk",
+    title: "Taliban Bans Women's Names From Official Documents in Afghanistan, Headline Announces; the Order, Reporters Found, Covers One Province, the Replacement Word Is \"Bibi,\" and \"Goat\" Is a Reported Insult, Not a Form Field",
+    excerpt: "A top r/Conservative headline says the Taliban banned women's names across Afghanistan and designates them \"goat.\" The reported order covers one province, Balkh; the prescribed replacement is \"Bibi,\" an honorific; and \"goat\" is a reported insult, not a form field.",
+    author: "Biff Carrington",
+    date: "December 1, 2026",
+    art: "art-purple",
+    glyph: "\uD83D\uDCD6",
+    tags: ["afghanistan", "taliban", "reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-fairfax-50-percent",
     kicker: "Small Denominators",
     title: "Half of Fairfax County's Murder Cases Involve Illegal Aliens, Internet Announces; the Half, Per the Cited Report, Is Four Suspects in Eight Cases \u2014 in a County of 1.15 Million That Recorded 13 Murders All Last Year",
