@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-fairfax-50-percent",
+    kicker: "Small Denominators",
+    title: "Half of Fairfax County's Murder Cases Involve Illegal Aliens, Internet Announces; the Half, Per the Cited Report, Is Four Suspects in Eight Cases \u2014 in a County of 1.15 Million That Recorded 13 Murders All Last Year",
+    excerpt: "Libs of TikTok says 50% of Fairfax County's murder cases involve illegal aliens. Per the cited FOX report, the 50% is four suspects in eight cases \u2014 in a county of 1.15 million that recorded 13 murders all last year, from an August snapshot.",
+    author: "Chip Hollister",
+    date: "December 1, 2026",
+    art: "art-red",
+    glyph: "\uD83D\uDCCA",
+    tags: ["libs of tiktok", "virginia", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-netanyahu-out-eisenkot",
     kicker: "Coalition Desk",
     title: "\"Netanyahu Is OUT \u2014 Trump Congratulated the New Prime Minister Eisenkot,\" Broadcaster Announces; Netanyahu, the Record Shows, Is Still Caretaker Prime Minister, Eisenkot Holds 48 of the 61 Seats He Needs, and Trump Told the Man Seeking the Job They Were on the \"Same Wavelength\"",

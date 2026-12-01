@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 1, 2026",
+    claim: "50% of m*rder cases this year in Fairfax County, VA, involve illegal aliens as the suspected k*llers, per FOX. 50 PERCENT. This is what Democrats want for the entire country.",
+    context: "Posted on X, December 1, 2026, citing FOX reporting on Fairfax County's 2026 homicide cases.",
+    reality: "The FOX 5 DC figure is from August 2026 and covers eight homicide cases all year in a county of ~1.15 million people: four of the eight suspects were identified as undocumented. The same arithmetic produced 75% in April (three of the first four cases). Fairfax County recorded 13 homicides in all of 2025, its lowest murder rate since 2018. One of the four suspects entered the U.S. in 2012 and was under a removal order from 2020. All four are charged suspects, not convicted killers, and the report the post cites says nothing about what Democrats \"want.\"",
+    sources: [
+      { label: "FOX 5 DC: Fairfax County homicide suspects (August 2026)", url: "https://www.fox5dc.com" },
+      { label: "Fairfax County Police 2025 crime data (March 2026)", url: "https://www.fairfaxcounty.gov" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 1, 2026",
     claim: "Netanyahu Is OUT \u2014 President Trump Called & Congratulated The New Prime Minister Gadi Eisenkot!",
