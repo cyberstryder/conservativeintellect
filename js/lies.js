@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 1, 2026",
+    claim: "Congressional Task Force Releases More CIA Files That Confirm LBJ Ordered JFK Killed!",
+    context: "Posted on X, December 1, 2026, summarizing the House task force's November 30 report publishing Jack Ruby's letter.",
+    reality: "The task force authenticated Ruby's handwriting \u2014 forensic examiner Michael Weldon found nine matching features against Sixth Floor Museum samples \u2014 and passed no judgment on his allegation. The letter itself alleges Johnson knew about the assassination in advance and was \"behind all of this\"; it does not say Johnson ordered it, and nothing in the 73-page report says so either. The committee stressed its report was a review of historical records, not a criminal investigation, and did not establish who orchestrated the assassination. Congress authenticated a letter; it did not confirm a plot.",
+    sources: [
+      { label: "House Oversight Task Force report (Nov 30, 2026)", url: "https://oversight.house.gov" },
+      { label: "The Sixth Floor Museum at Dealey Plaza", url: "https://www.jfk.org" }
+    ]
+  },
+  {
     who: "Donald Trump",
     date: "December 1, 2026",
     claim: "Iran is in very bad shape right now. Their inflation is at 300%. Their currency is valueless.",

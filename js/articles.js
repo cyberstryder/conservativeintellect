@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-lbj-ordered-jfk",
+    kicker: "Declassification Desk",
+    title: "\"CIA Files Confirm LBJ Ordered JFK Killed,\" Broadcaster Announces; Congress Authenticated Jack Ruby's Handwriting \u2014 the Letter Alleges Johnson Knew in Advance, Says Nothing About an Order, and the Task Force Passed No Judgment on Whether Any of It Is True",
+    excerpt: "Alex Jones says CIA files confirm LBJ ordered JFK killed. Congress authenticated Jack Ruby's handwriting; the letter alleges Johnson knew in advance, says nothing about an order, and the task force passed no judgment on whether any of it is true.",
+    author: "Chip Hollister",
+    date: "December 1, 2026",
+    art: "art-navy",
+    glyph: "\uD83D\uDCDC",
+    tags: ["alex jones", "jfk", "fact check"],
+    sample: false
+  },
+  {
     slug: "trump-iran-inflation-300-percent",
     kicker: "Iran",
     title: "\"Iran's Inflation Is at 300%,\" President Announces; the IMF's Own Table Finds 78.6%, Iran's All-Time Official Record Is 88.6%, and the Only Prices in the Neighborhood Belong to Cooking Oil",
