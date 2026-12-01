@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "trump-iran-inflation-300-percent",
+    kicker: "Iran",
+    title: "\"Iran's Inflation Is at 300%,\" President Announces; the IMF's Own Table Finds 78.6%, Iran's All-Time Official Record Is 88.6%, and the Only Prices in the Neighborhood Belong to Cooking Oil",
+    excerpt: "President Trump says Iran's inflation is at 300% and its currency is valueless. The IMF puts 2026 inflation at 78.6% \u2014 second-worst on Earth \u2014 Iran's all-time official record is 88.6%, and the only prices near 300% belong to cooking oil.",
+    author: "Biff Carrington",
+    date: "December 1, 2026",
+    art: "art-gold",
+    glyph: "\uD83D\uDCC8",
+    tags: ["donald trump", "iran", "inflation", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-california-homeless-200k-admin",
     kicker: "The Arithmetic Desk",
     title: "California Spent \"$200,000 Per Homeless Person,\" Forum Calculates, by Dividing Five Years of Money by One Night of People; the Other $195,000 Went to \"Administrative Expenses\" Nobody Published",

@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Donald Trump",
+    date: "December 1, 2026",
+    claim: "Iran is in very bad shape right now. Their inflation is at 300%. Their currency is valueless.",
+    context: "Said by President Trump and quoted in a Fox News post on X, December 1, 2026, as he doubled down on Iran's economic collapse under blockade and sanctions.",
+    reality: "Iran's inflation is severe but nowhere near 300% economy-wide. The IMF's World Economic Outlook (October 2026) puts Iran's 2026 inflation at 78.6% \u2014 the world's second-highest \u2014 and the World Bank reports a peak average of 84.8% in April\u2013August 2026. Iran's own Statistical Center set the series' all-time record at 88.6% in June 2026. The triple-digit figures belong to individual food categories \u2014 food, beverages and tobacco at 108.8%, oils and fats up 219% in the year through March 2026 \u2014 not the consumer price index. The rial has collapsed to roughly 2,939,000 per dollar on Tehran's free market, a historic fall, but it trades at a quoted price; it is not valueless.",
+    sources: [
+      { label: "IMF World Economic Outlook (October 2026)", url: "https://www.imf.org" },
+      { label: "Iran Statistical Center inflation series (2026)", url: "https://www.amar.org.ir" }
+    ]
+  },
+  {
     who: "Elon Musk",
     date: "December 1, 2026",
     claim: "Deaths in Africa decreased after USAID regime change operations stopped being funded",
