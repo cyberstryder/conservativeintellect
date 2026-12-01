@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "musk-usaid-africa-deaths-decreased",
+    kicker: "Foreign Aid",
+    title: "\"Deaths in Africa Decreased After USAID Regime Change Operations Stopped Being Funded,\" Billionaire Announces; in Zambia, Deaths Among People on HIV Treatment Rose 26% in the Year After the Aid Freeze",
+    excerpt: "Elon Musk says deaths in Africa decreased after USAID funding stopped. In Zambia, where researchers counted every health facility, deaths among people on HIV treatment rose 26% in the year after the aid freeze \u2014 and the Lancet projects 14 million more deaths by 2030 if the cuts continue.",
+    author: "Chip Hollister",
+    date: "December 1, 2026",
+    art: "art-red",
+    glyph: "\uD83C\uDF0D",
+    tags: ["elon musk", "usaid", "africa", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-anthropic-quantum-encryption-broken",
     kicker: "Digital Armageddon",
     title: "\"Quantum Computing Has Been Achieved & All Encryption Has Been BROKEN,\" Broadcaster Announces; the Paper, Researchers Say, Describes an Attack That Needs a Quantum Computer With More Atoms Than Exist in the Observable Universe, Touches No RSA, and Is \"Not a Concern Right Now\"",

@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Elon Musk",
+    date: "December 1, 2026",
+    claim: "Deaths in Africa decreased after USAID regime change operations stopped being funded",
+    context: "Posted on X, December 1, 2026.",
+    reality: "No dataset, country, or period is cited in the post, and the measured record points the other way. In Zambia, an NBER study using every health facility's data found deaths among people on antiretroviral therapy were 26% higher a year after the 2025 aid freeze disrupted U.S. HIV funding. The Lancet's 133-country analysis found USAID funding associated with 15% lower all-cause mortality and projects more than 14 million additional deaths by 2030 if cuts continue, including about 4.5 million children under five. A Health Policy and Planning study estimates maternal deaths would rise about 45% in six West and Central African countries in a single year after withdrawal. The programs measured are HIV treatment, prevention, and maternal health \u2014 not a documented regime-change operation.",
+    sources: [
+      { label: "NBER: mortality after the 2025 aid freeze in Zambia (2026)", url: "https://www.nber.org" },
+      { label: "The Lancet: USAID funding and mortality projections (2026)", url: "https://www.thelancet.com" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "November 30, 2026",
     claim: "Anthropic Set To Announce That Quantum Computing Has Been Achieved & That All Encryption Has Been BROKEN!",
