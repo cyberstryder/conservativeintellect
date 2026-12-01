@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-california-homeless-200k-admin",
+    kicker: "The Arithmetic Desk",
+    title: "California Spent \"$200,000 Per Homeless Person,\" Forum Calculates, by Dividing Five Years of Money by One Night of People; the Other $195,000 Went to \"Administrative Expenses\" Nobody Published",
+    excerpt: "A top r/Conservative thread says California spent $200,000 per homeless person, with $195,000 of it lost to administrative expenses. The math divides five years of spending by one night's headcount; the State Auditor counted nearly $24 billion over five years across 30+ programs, and no audit publishes any $195,000 admin split.",
+    author: "Biff Carrington",
+    date: "December 1, 2026",
+    art: "art-teal",
+    glyph: "\uD83E\uDDEE",
+    tags: ["california", "homelessness", "reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "musk-usaid-africa-deaths-decreased",
     kicker: "Foreign Aid",
     title: "\"Deaths in Africa Decreased After USAID Regime Change Operations Stopped Being Funded,\" Billionaire Announces; in Zambia, Deaths Among People on HIV Treatment Rose 26% in the Year After the Aid Freeze",
