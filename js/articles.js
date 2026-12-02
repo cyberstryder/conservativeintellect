@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-eu-45-million-military-age-men",
+    kicker: "Arithmetic Desk",
+    title: "\"The EU Has Purposely Shipped In 45 Million Military Age Men,\" Broadcaster Announces; the EU's Own Count Finds 46.7 Million Foreign-Born People in Total \u2014 Women, Children and Grandparents Included \u2014 and 4.2 Million Arrivals of Every Kind in All of 2024",
+    excerpt: "Alex Jones says the EU \"purposely shipped in 45 million military age men.\" The EU's own count finds 46.7 million foreign-born people in total \u2014 women, children and grandparents included \u2014 and 4.2 million arrivals of every kind in all of 2024.",
+    author: "Chip Hollister",
+    date: "December 2, 2026",
+    art: "art-blue",
+    glyph: "\u2694",
+    tags: ["alex jones", "european union", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-ceuta-mass-deportations",
     kicker: "Spain",
     title: "\"Mass Deportations\" Begin in Ceuta After Nationalist Victory, Commentator Announces; Spain's New Government Does Not Exist Yet, and the 150 People Who Left Walked to Morocco Voluntarily to Avoid Being Deported",

@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 2, 2026",
+    claim: "The unelected European Union dictatorship has purposely shipped in 45 million military age men.",
+    context: "Posted on X, December 2, 2026, attached to recycled video of a 2023 stabbing in Orrefors, Sweden, presented as a current random home invasion.",
+    reality: "The 45 million figure is Eurostat's count of everyone born outside the EU living in it \u2014 46.7 million people of all ages and both sexes, accumulated over decades, many now EU citizens. Non-EU citizens total 30.6 million. Immigration from outside the EU in all of 2024 was 4.2 million people of every description, and men aged 20\u201349 make up roughly 29% of the non-national population \u2014 on the order of 12 million, including EU citizens abroad. No cut of the EU's own statistics contains 45 million military-age men, and no EU program \"shipped\" anyone: the foreign-born population arrived over generations through ordinary legal channels.",
+    sources: [
+      { label: "Eurostat: migration and migrant population statistics (2025)", url: "https://ec.europa.eu/eurostat" },
+      { label: "Eurostat: EU population on 1 January 2025", url: "https://ec.europa.eu/eurostat" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "December 1, 2026",
     claim: "Mass Deportations are happening in Ceuta after the MASSIVE Nationalist Victory in Spain. There have reportedly been 300 deportation operations in just a few hours. Criminal invaders are being DRAGGED off the streets and sent back.",
