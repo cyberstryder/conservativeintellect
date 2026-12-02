@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-ceuta-mass-deportations",
+    kicker: "Spain",
+    title: "\"Mass Deportations\" Begin in Ceuta After Nationalist Victory, Commentator Announces; Spain's New Government Does Not Exist Yet, and the 150 People Who Left Walked to Morocco Voluntarily to Avoid Being Deported",
+    excerpt: "Benny Johnson says mass deportations are happening in Ceuta after Spain's nationalist victory. Spain's new government does not exist yet, and the 150 people who left walked to Morocco voluntarily \u2014 to avoid being deported.",
+    author: "Chip Hollister",
+    date: "December 1, 2026",
+    art: "art-red",
+    glyph: "\u2691",
+    tags: ["benny johnson", "spain", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-taliban-women-names-balkh",
     kicker: "Foreign Desk",
     title: "Taliban Bans Women's Names From Official Documents in Afghanistan, Headline Announces; the Order, Reporters Found, Covers One Province, the Replacement Word Is \"Bibi,\" and \"Goat\" Is a Reported Insult, Not a Form Field",

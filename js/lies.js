@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 1, 2026",
+    claim: "Mass Deportations are happening in Ceuta after the MASSIVE Nationalist Victory in Spain. There have reportedly been 300 deportation operations in just a few hours. Criminal invaders are being DRAGGED off the streets and sent back.",
+    context: "Posted on X, December 1, 2026, the day after Spain's snap election gave the PP\u2013Vox bloc a parliamentary majority.",
+    reality: "No new Spanish government exists: S\u00E1nchez is caretaker prime minister, the new parliament first meets December 23, and deportation (\"remigration\") is Vox's demand in coalition talks that have not concluded \u2014 not a policy being executed. EFE reports the actual Ceuta departures were voluntary: more than 150 migrants walked through the Tarajal gate back to Morocco after asylum denials, choosing to return specifically to avoid expulsion proceedings. The accompanying police operation (~400 officers at the Los Rosales centre, transferring people to a processing centre) is one the National Police has run for months under the outgoing government. The \"300 deportation operations\" figure is unconfirmed by any official source and contradicts the government's own ledger: 317 formal expulsions in Ceuta across the three and a half months to November 24, against 15,979 voluntary returns. The viral video shared as footage of the crackdown shows an October 11 settlement eviction, seven weeks before the election.",
+    sources: [
+      { label: "Reuters: Spain election and caretaker government (Dec 1, 2026)", url: "https://www.reuters.com" },
+      { label: "EFE: voluntary returns from Ceuta (Dec 1, 2026)", url: "https://efe.com" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 1, 2026",
     claim: "50% of m*rder cases this year in Fairfax County, VA, involve illegal aliens as the suspected k*llers, per FOX. 50 PERCENT. This is what Democrats want for the entire country.",
