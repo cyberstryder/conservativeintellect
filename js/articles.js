@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-massachusetts-bitch-law-dog-shows",
+    kicker: "The Beacon Hill Desk",
+    title: "Massachusetts Passed a Law Criminalizing the Word \"Bitch,\" Then Had to Amend It for the Dog Shows, Forum Reports; the Law, the Record Shows, Was Never Passed \u2014 It Was One Constituent's Bill, Heard Once in 2019, and Its Text Never Covered Dogs",
+    excerpt: "A top r/Conservative comment says Massachusetts passed a law criminalizing the word \"bitch\" and had to amend it for dog shows. The bill was never passed \u2014 it was one constituent's petition, heard once in 2019 \u2014 and its text never covered dogs.",
+    author: "Biff Carrington",
+    date: "December 2, 2026",
+    art: "art-amber",
+    glyph: "\u2696",
+    tags: ["reddit", "massachusetts", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-universal-healthcare-zero-military",
     kicker: "The Defense Desk",
     title: "Countries With Universal Health Care Have \"Basically Zero Military Budget,\" Forum Explains; Germany's Is $88.5 Billion, the Fourth-Largest on Earth, and Britain's Is $81.8 Billion",
