@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-universal-healthcare-zero-military",
+    kicker: "The Defense Desk",
+    title: "Countries With Universal Health Care Have \"Basically Zero Military Budget,\" Forum Explains; Germany's Is $88.5 Billion, the Fourth-Largest on Earth, and Britain's Is $81.8 Billion",
+    excerpt: "A top r/Conservative comment says universal-health-care countries have \"basically zero military budget,\" \"massive inflation,\" and a 25% sales tax. Germany's military budget is $88.5 billion, inflation runs 2\u20134%, and Canada's federal GST is 5%.",
+    author: "Chip Hollister",
+    date: "December 2, 2026",
+    art: "art-green",
+    glyph: "\u2695",
+    tags: ["reddit", "health care", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-eu-45-million-military-age-men",
     kicker: "Arithmetic Desk",
     title: "\"The EU Has Purposely Shipped In 45 Million Military Age Men,\" Broadcaster Announces; the EU's Own Count Finds 46.7 Million Foreign-Born People in Total \u2014 Women, Children and Grandparents Included \u2014 and 4.2 Million Arrivals of Every Kind in All of 2024",
