@@ -17,6 +17,16 @@ const LIES = [
   {
     who: "Libs of TikTok",
     date: "December 3, 2026",
+    claim: "The Los Gatos, CA, Town Council just voted to ALLOW a mosque expansion in a residential neighborhood despite numerous residents complaining about the disruptive call to prayer early in the morning not allowing them to sleep",
+    context: "Posted on X, December 3, 2026, about the Los Gatos Town Council's December 2 vote on the West Valley Muslim Association mosque's conditional use permit.",
+    reality: "The 4-1 vote approved no expansion. Per KRON, it extended the mosque's hours of operation until 10:30 p.m. (11:30 p.m. during Ramadan) \u2014 the 30-minute evening extension WVMA had requested more than two years earlier, on top of an existing permit that already ran to 10 p.m. (11 p.m. in Ramadan). There is no call to prayer for residents to hear: the mosque's president told KRON, \"We don't have any outside speakers. It's all indoor,\" and police measurements on the mosque's busiest Ramadan night in March 2025 showed no noise violation. The neighbors' documented complaints were about traffic, parking, and late-night activity.",
+    sources: [
+      { label: "KRON: Los Gatos council votes on mosque hours", url: "https://www.kron4.com" }
+    ]
+  },
+  {
+    who: "Libs of TikTok",
+    date: "December 3, 2026",
     claim: "Immigrant households received more than $260 billion in welfare in 2024, per Center for Immigration Studies \u2014 \"$260 Billion of our tax dollars.\"",
     context: "Posted on X, December 3, 2026, citing the Center for Immigration Studies' cost report on welfare use by immigrant and native households.",
     reality: "The CIS report's spending year is 2023 \u2014 its 2024 SIPP survey \"covers welfare use in the calendar year 2023,\" and its $13,435 average is for 2023. Of its $264.2 billion household total, $216.3 billion (81.9%) is attributed to legal-immigrant-headed households, including households headed by naturalized U.S. citizens; illegal-immigrant-headed households account for $47.9 billion. The total counts benefits received on behalf of U.S.-born citizen children as immigrant-household costs, values Medicaid at estimated cost ($9,959 of the average household total), and includes the work-required Earned Income Tax Credit. CIS itself says the costs are \"not explained by an unwillingness to work.\" Per capita on the same survey data, Cato found immigrants and their U.S.-born children used 25% less welfare than natives ($8,144 vs. $10,878).",

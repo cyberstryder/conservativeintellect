@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-los-gatos-mosque-expansion",
+    kicker: "Zoning Desk",
+    title: "Town Council \"Just Voted to ALLOW a Mosque Expansion\" Over a \"Disruptive Call to Prayer,\" Account Announces; the Vote, the Record Shows, Moved the Town's Only Mosque's Closing Time From 10:00 to 10:30, and the Mosque Has No Outside Speakers",
+    excerpt: "Libs of TikTok says the Los Gatos Town Council voted to allow a mosque expansion over a disruptive call to prayer. The vote moved closing time from 10:00 to 10:30, and the mosque has no outside speakers.",
+    author: "Biff Carrington",
+    date: "December 3, 2026",
+    art: "art-navy",
+    glyph: "\u{1F507}",
+    tags: ["libs of tiktok", "california", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-gas-prices-china-psyop",
     kicker: "The Energy Desk",
     title: "Gas Got Cheaper Because China Ran a \"PsyOp\" Buying \"Every Gallon of Oil\" to Rig the Midterms, Forum Explains; Prices Had Already Fallen 32 Cents Before Election Day, China Had Spent Eight Months Barely Buying, and the Iran War Cut 16 Million Barrels a Day",
