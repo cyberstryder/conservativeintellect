@@ -21,6 +21,42 @@
 
 const ARTICLES = [
   {
+    slug: "benny-usaid-rap-charts",
+    kicker: "Charts Desk",
+    title: "\"Trump Defunded USAID and Suddenly Rap Music Completely Vanished From the Top Charts,\" Commentator Announces; the Current Hot 100 Lists Fourteen Rap Songs, a Rap Song Spent 13 Weeks at No. 1 After the Freeze Began, and Drake Held Nine of the Top 10 Ten Months After the Agency Closed",
+    excerpt: "Benny Johnson says Trump defunding USAID made rap vanish from the top charts. The current Hot 100 lists fourteen rap songs, \"Luther\" spent 13 weeks at No. 1 after the freeze began, and Drake held nine of the top 10 ten months after USAID closed.",
+    author: "Biff Carrington",
+    date: "December 2, 2026",
+    art: "art-violet",
+    glyph: "\u266B",
+    tags: ["benny johnson", "usaid", "fact check"],
+    sample: false
+  },
+  {
+    slug: "libsoftiktok-ohio-found-ballots",
+    kicker: "Elections Desk",
+    title: "2,567 Ballots Just \"Found\" in Ohio, Account Announces; County Board Says They Were Legally Cast in the First Two Days of Early Voting, Sat in Secure Storage the Whole Time, and Were Left Out When Staff Rebuilt a Database and Never Imported Their Totals",
+    excerpt: "Libs of TikTok says 2,567 ballots were just \"found\" in Lucas County, Ohio, flipping a race. The county board says they were legally cast in the first two days of early voting, sat in secure storage, and were left out when staff rebuilt a database and never imported their totals.",
+    author: "Chip Hollister",
+    date: "December 2, 2026",
+    art: "art-blue",
+    glyph: "\u{1F5F3}",
+    tags: ["libs of tiktok", "ohio", "fact check"],
+    sample: false
+  },
+  {
+    slug: "libsoftiktok-noncitizen-voting-massive-scale",
+    kicker: "Elections Desk",
+    title: "Noncitizen Voting Is Happening at \"MASSIVE Scale,\" Account Announces, Citing One Green-Card Holder Charged With Two Ballots; the Heritage Foundation's Own Database Counts 89 Proven Cases Nationwide Since 2000",
+    excerpt: "Libs of TikTok says noncitizen voting is happening at \"MASSIVE scale,\" citing one green-card holder charged with two ballots. The Heritage Foundation's own database counts 89 proven cases nationwide since 2000.",
+    author: "Biff Carrington",
+    date: "December 2, 2026",
+    art: "art-red",
+    glyph: "\u2691",
+    tags: ["libs of tiktok", "elections", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-massachusetts-bitch-law-dog-shows",
     kicker: "The Beacon Hill Desk",
     title: "Massachusetts Passed a Law Criminalizing the Word \"Bitch,\" Then Had to Amend It for the Dog Shows, Forum Reports; the Law, the Record Shows, Was Never Passed \u2014 It Was One Constituent's Bill, Heard Once in 2019, and Its Text Never Covered Dogs",

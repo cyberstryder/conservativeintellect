@@ -15,6 +15,39 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 2, 2026",
+    claim: "Trump defunded USAID and suddenly Rap music completely vanished from the top charts.",
+    context: "Posted on X, December 2, 2026, with an attached video.",
+    reality: "Rap has not vanished from the charts, and USAID's shutdown cannot explain a slump that the timeline contradicts. The current Billboard Hot 100 (dated December 5, 2026) lists fourteen rap songs. Kendrick Lamar and SZA's \"Luther\" spent 13 weeks at No. 1 (March\u2013May 2025) after the aid freeze began, and Drake held nine of the top ten in May 2026, ten months after USAID formally closed on July 1, 2025. Rap's single fall from the top 40 (chart dated October 25, 2025, the first since 1990) was attributed by Billboard to its own new recurrent rule, which removed \"Luther,\" and to Taylor Swift's album filling twelve top-40 slots; the gap lasted two weeks. The only documented U.S. government rap spending is USAID's covert promotion of a Cuban underground group circa 2009\u20132011, exposed by AP in 2014, which produced no chart entries.",
+    sources: [
+      { label: "Billboard Hot 100 (chart dated Dec 5, 2026)", url: "https://www.billboard.com" },
+      { label: "AP: USAID's secret Cuban hip-hop operation (2014)", url: "https://apnews.com" }
+    ]
+  },
+  {
+    who: "Libs of TikTok",
+    date: "December 2, 2026",
+    claim: "2,567 ballots were just \u201Cfound\u201D in Lucas County, Ohio, FLIPPING the race in favor of Democrat candidate David Fournier.",
+    context: "Posted on X, December 2, 2026, with \"found\" in scare quotes, a month after the November 3, 2026 general election.",
+    reality: "The 2,567 ballots were legally cast during the first two days of in-person early voting and were never physically lost. A Swanton Library district ballot-configuration error forced a database rebuild; the first two days' tabulated results were saved to removable storage devices and never imported into the rebuilt database, so they were omitted from the certified results. The physical ballots were retained in secure storage, the discrepancy was found during automatic-recount preparation, and the amended certification moved David Fournier from 40 votes behind Edward Schimmel to 312 ahead. The board took full responsibility and Republican Secretary of State Frank LaRose ordered a recount with an increased hand count.",
+    sources: [
+      { label: "Lucas County Board of Elections statement (via Fox News)", url: "https://www.foxnews.com" },
+      { label: "Democracy Docket: Lucas County recount", url: "https://www.democracydocket.com" }
+    ]
+  },
+  {
+    who: "Libs of TikTok",
+    date: "December 2, 2026",
+    claim: "The thing that Democrats say never happens is happening at MASSIVE scale \u2014 noncitizen voting, citing the arrest of Ernesto Gutierrez Ruvalcaba in Los Angeles.",
+    context: "Posted on X, December 2, 2026, above the news that Ruvalcaba had been arrested by ICE after allegedly falsely claiming U.S. citizenship and voting twice in the 2024 election.",
+    reality: "Ruvalcaba is a single lawful permanent resident who is charged \u2014 not convicted \u2014 with registering in February 2024 and voting in the March 2024 primary and the November 2024 general election; ICE says he self-surrendered on November 18, 2026. He is one of 28 people charged in California's Operation Protect the Vote. Nationally, the Heritage Foundation's own database records 89 proven cases of noncitizen voting since 2000 (less than 0.0001% of votes cast), and a 2026 Reuters analysis found 129 federal \"voting by aliens\" charges in 30 years, with 73 convictions. The documented scale is dozens of cases over decades, not a mass phenomenon.",
+    sources: [
+      { label: "American Immigration Council: Heritage database analysis", url: "https://www.americanimmigrationcouncil.org" },
+      { label: "Reuters: federal noncitizen-voting charges (2026)", url: "https://www.reuters.com" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 2, 2026",
     claim: "The unelected European Union dictatorship has purposely shipped in 45 million military age men.",
