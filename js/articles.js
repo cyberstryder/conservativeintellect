@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-gas-prices-china-psyop",
+    kicker: "The Energy Desk",
+    title: "Gas Got Cheaper Because China Ran a \"PsyOp\" Buying \"Every Gallon of Oil\" to Rig the Midterms, Forum Explains; Prices Had Already Fallen 32 Cents Before Election Day, China Had Spent Eight Months Barely Buying, and the Iran War Cut 16 Million Barrels a Day",
+    excerpt: "A top r/Conservative thread says China ran a psyop buying every gallon of oil to rig the midterms. Prices had already fallen 32 cents before Election Day, China had spent eight months barely buying, and the Iran war cut 16 million barrels a day.",
+    author: "Biff Carrington",
+    date: "December 3, 2026",
+    art: "art-amber",
+    glyph: "\u26FD",
+    tags: ["reddit", "gas prices", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-immigrant-welfare-260-billion",
     kicker: "Money Desk",
     title: "Immigrant Households \"Received More Than $260 Billion in Welfare in 2024,\" Account Announces; the Study It Cites Counts 2023, Attributes $216.3 Billion of It to Legal-Immigrant Households, and Counts Benefits for U.S.-Born Citizen Children",
