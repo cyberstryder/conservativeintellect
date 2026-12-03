@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 3, 2026",
+    claim: "Immigrant households received more than $260 billion in welfare in 2024, per Center for Immigration Studies \u2014 \"$260 Billion of our tax dollars.\"",
+    context: "Posted on X, December 3, 2026, citing the Center for Immigration Studies' cost report on welfare use by immigrant and native households.",
+    reality: "The CIS report's spending year is 2023 \u2014 its 2024 SIPP survey \"covers welfare use in the calendar year 2023,\" and its $13,435 average is for 2023. Of its $264.2 billion household total, $216.3 billion (81.9%) is attributed to legal-immigrant-headed households, including households headed by naturalized U.S. citizens; illegal-immigrant-headed households account for $47.9 billion. The total counts benefits received on behalf of U.S.-born citizen children as immigrant-household costs, values Medicaid at estimated cost ($9,959 of the average household total), and includes the work-required Earned Income Tax Credit. CIS itself says the costs are \"not explained by an unwillingness to work.\" Per capita on the same survey data, Cato found immigrants and their U.S.-born children used 25% less welfare than natives ($8,144 vs. $10,878).",
+    sources: [
+      { label: "Center for Immigration Studies: welfare cost report", url: "https://cis.org" },
+      { label: "Cato Institute: per-capita welfare use analysis", url: "https://www.cato.org" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "December 2, 2026",
     claim: "Trump defunded USAID and suddenly Rap music completely vanished from the top charts.",

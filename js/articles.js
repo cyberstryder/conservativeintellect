@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-immigrant-welfare-260-billion",
+    kicker: "Money Desk",
+    title: "Immigrant Households \"Received More Than $260 Billion in Welfare in 2024,\" Account Announces; the Study It Cites Counts 2023, Attributes $216.3 Billion of It to Legal-Immigrant Households, and Counts Benefits for U.S.-Born Citizen Children",
+    excerpt: "Libs of TikTok says immigrant households received more than $260 billion in welfare in 2024. The study it cites counts 2023, attributes $216.3 billion of it to legal-immigrant households, and counts benefits for U.S.-born citizen children.",
+    author: "Chip Hollister",
+    date: "December 3, 2026",
+    art: "art-green",
+    glyph: "\u{1F4B0}",
+    tags: ["libs of tiktok", "immigration", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-usaid-rap-charts",
     kicker: "Charts Desk",
     title: "\"Trump Defunded USAID and Suddenly Rap Music Completely Vanished From the Top Charts,\" Commentator Announces; the Current Hot 100 Lists Fourteen Rap Songs, a Rap Song Spent 13 Weeks at No. 1 After the Freeze Began, and Drake Held Nine of the Top 10 Ten Months After the Agency Closed",
