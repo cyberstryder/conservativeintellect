@@ -15,6 +15,16 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 4, 2026",
+    claim: "Bill Gates Just Called For A UN-Controlled Internet Kill Switch 'To Protect Us' From AI",
+    context: "Posted twice on X on December 4, 2026 (17:07 and 17:15 UTC), about Gates's December 3 remarks at the Axios AI+ Summit in San Francisco.",
+    reality: "Gates called for no switch and mentioned the UN not at all. He argued the opposite: that the idea AI-run critical systems have a kill switch is mistaken, because switching them off would shut down hospitals and cyber defense \u2014 \"Oh, we have an off switch, let's just hit that off switch, and every hospital is shut down, all the cyber defense is shut down.\" The cooperation he did endorse was the U.S. and China restricting AI's offensive capabilities. His weekly-cyberattack line was a prediction about attackers, not a threat conditioned on anyone submitting to him. This is Jones's eleventh Lie Counter entry, extending his lead as the Counter's most frequent claimant.",
+    sources: [
+      { label: "Axios AI+ Summit: Gates on the AI off switch", url: "https://www.axios.com" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "December 4, 2026",
     claim: "Foreign-born employment CRATERED in November while Native-born workers grew. Native: +167K Foreign: -357K",

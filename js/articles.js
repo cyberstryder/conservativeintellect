@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-gates-un-kill-switch",
+    kicker: "San Francisco Desk",
+    title: "Bill Gates \"Just Called For a UN-Controlled Internet Kill Switch,\" Broadcaster Announces; Gates, the Record Shows, Said the Off Switch Is a Fantasy \u2014 Hit It and \"Every Hospital Is Shut Down, All the Cyber Defense Is Shut Down\" \u2014 and Mentioned the United Nations Not at All",
+    excerpt: "Alex Jones says Bill Gates called for a UN-controlled internet kill switch. Gates said the off switch is a fantasy \u2014 hit it and \"every hospital is shut down\" \u2014 and mentioned the United Nations not at all.",
+    author: "Biff Carrington",
+    date: "December 4, 2026",
+    art: "art-slate",
+    glyph: "\u{1F50C}",
+    tags: ["alex jones", "bill gates", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-foreign-born-employment-cratered",
     kicker: "Jobs Desk",
     title: "Foreign-Born Employment \"CRATERED\" in November, Commentator Announces; the Table He Is Quoting Calls Both of His Numbers Statistical Noise, Swung +809,000 the Other Way in October, and Shows Foreign-Born Employment Up 903,000 Over the Year",
