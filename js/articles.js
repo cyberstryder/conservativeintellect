@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-twitch-deer-ceo",
+    kicker: "The Platform Desk",
+    title: "Twitch Was \"Run By a Guy Who Thought He Was a Deer\" Who \"Would Literally Ban You\" for Calling Him Human, Forum Remembers; the Deer Was a Streamer on an Eight-Person Advisory Council That Twitch Said in Writing Could Ban Nobody, and the People Who Actually Ran Twitch Were Named Shear, Clancy, and Now Gillett",
+    excerpt: "A forum remembers Twitch being \"run by a guy who thought he was a deer\" who banned users for calling him human. The deer was a streamer on an eight-person advisory council that Twitch said in writing could ban nobody.",
+    author: "Biff Carrington",
+    date: "December 4, 2026",
+    art: "art-violet",
+    glyph: "\u{1F98C}",
+    tags: ["twitch", "reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-cuba-takeover-canadian-pilot",
     kicker: "Foreign Desk",
     title: "\"Is the U.S. About to Take Over Cuba?\" Commentator Asks, as the Military \"Encircles the Island With Warships and Drones\"; the Leaflet Plane, Reporters Found, Was a Canadian Stunt Pilot's Ontario-Registered Single-Engine \u2014 Mission Name \"Operation Meat Stick\" \u2014 and He Livestreamed It",
