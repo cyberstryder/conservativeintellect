@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 3, 2026",
+    claim: "The U.S. spends 47% of the budget on Welfare. -$264.2 billion goes to Non-Citizens. -$47.9 billion of it to ILLEGAL ALIENS. Meanwhile we spend 8% on defense and 4% on Veterans.",
+    context: "Posted on X, December 3, 2026, contrasting welfare, defense, and veterans spending, followed by three services' military personnel figures.",
+    reality: "In FY2025, the last closed fiscal year ($7.01 trillion in total outlays), national defense was $917 billion \u2014 13.1%, not 8% \u2014 and veterans' benefits and services were $377 billion \u2014 5.4%, not 4% (OMB/CBO). The Income Security function that contains SNAP, SSI, unemployment, housing, and the refundable tax credits was $702 billion \u2014 10.0%, not 47%; reaching the forties requires counting Social Security (22.5%) and Medicare (14.2%), retirement programs paid largely to American retirees, as \"welfare.\" FY2024 confirms the same shares (defense 13%, income security 10%, veterans 5%). The $264.2 billion figure is CIS's household total for calendar year 2023, of which $216.3 billion (81.9%) is attributed to legal-immigrant-headed households, including naturalized citizens; $47.9 billion is the illegal-immigrant-headed remainder, and the whole total is 3.8% of FY2025 outlays.",
+    sources: [
+      { label: "Congressional Budget Office: FY2025 federal outlays", url: "https://www.cbo.gov" },
+      { label: "Office of Management and Budget: Historical Tables", url: "https://www.whitehouse.gov" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 3, 2026",
     claim: "The Los Gatos, CA, Town Council just voted to ALLOW a mosque expansion in a residential neighborhood despite numerous residents complaining about the disruptive call to prayer early in the morning not allowing them to sleep",

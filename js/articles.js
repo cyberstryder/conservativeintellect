@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-welfare-47-percent-budget",
+    kicker: "Money Desk",
+    title: "\"The U.S. Spends 47% of the Budget on Welfare\" and \"8% on Defense,\" Commentator Announces; the Closed Books Show Income Security at 10.0%, Defense at 13.1%, and Veterans at 5.4%",
+    excerpt: "Benny Johnson says the U.S. spends 47% of its budget on welfare, 8% on defense, 4% on veterans. The closed FY2025 books show income security at 10.0%, defense at 13.1%, and veterans at 5.4%.",
+    author: "Chip Hollister",
+    date: "December 3, 2026",
+    art: "art-green",
+    glyph: "\u{1F4B0}",
+    tags: ["benny johnson", "federal budget", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-los-gatos-mosque-expansion",
     kicker: "Zoning Desk",
     title: "Town Council \"Just Voted to ALLOW a Mosque Expansion\" Over a \"Disruptive Call to Prayer,\" Account Announces; the Vote, the Record Shows, Moved the Town's Only Mosque's Closing Time From 10:00 to 10:30, and the Mosque Has No Outside Speakers",
