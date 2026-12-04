@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 4, 2026",
+    claim: "Is the U.S. about to take over Cuba? Planes are dropping leaflets in the center of Havana titled \u2018The Declaration of Independence of the Cuban People\u2019 as the U.S. military encircles the island with warships and drones.",
+    context: "Posted on X, December 4, 2026, hours after a small plane dropped pro-freedom leaflets over Havana, framing the drop as unfolding under a U.S. military encirclement on the road to an American takeover of Cuba.",
+    reality: "The leaflet drop was real, but the plane was a Canadian private citizen's: USA TODAY identified the pilot as Steve Mylrea, 37, a social-media stunt personality (previously known for a houseboat he planned to sail around the globe), flying his Ontario-registered single-engine aircraft and livestreaming the flight he had announced on Facebook as \"Operation Meat Stick.\" The Associated Press reported it \"wasn't immediately clear who organized the operation\"; the State Department and the U.S. Embassy in Havana offered no comment, and no outlet has reported any U.S. connection to the flight. The only military jet seen over Havana that day was Cuba's own, scrambled in response (Reuters). The U.S. has increased surveillance flights near Cuba this year and examined military options with no operation announced, but no reporting describes warships and drones encircling the island.",
+    sources: [
+      { label: "USA TODAY: Canadian pilot in small plane drops 'independence' leaflets over Havana", url: "https://www.usatoday.com" },
+      { label: "Associated Press: Planes drop leaflets over Havana calling for free Cuban elections", url: "https://apnews.com" },
+      { label: "Reuters: Cuban military jet over Havana", url: "https://www.reuters.com" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 4, 2026",
     claim: "Bill Gates Just Called For A UN-Controlled Internet Kill Switch 'To Protect Us' From AI",

@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-cuba-takeover-canadian-pilot",
+    kicker: "Foreign Desk",
+    title: "\"Is the U.S. About to Take Over Cuba?\" Commentator Asks, as the Military \"Encircles the Island With Warships and Drones\"; the Leaflet Plane, Reporters Found, Was a Canadian Stunt Pilot's Ontario-Registered Single-Engine \u2014 Mission Name \"Operation Meat Stick\" \u2014 and He Livestreamed It",
+    excerpt: "Benny Johnson asks whether the U.S. is about to take over Cuba as warships \"encircle\" the island. The leaflet plane was a Canadian stunt pilot's Ontario-registered single-engine \u2014 \"Operation Meat Stick\" \u2014 and he livestreamed it.",
+    author: "Biff Carrington",
+    date: "December 4, 2026",
+    art: "art-sky",
+    glyph: "\u{2708}",
+    tags: ["benny johnson", "cuba", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-gates-un-kill-switch",
     kicker: "San Francisco Desk",
     title: "Bill Gates \"Just Called For a UN-Controlled Internet Kill Switch,\" Broadcaster Announces; Gates, the Record Shows, Said the Off Switch Is a Fantasy \u2014 Hit It and \"Every Hospital Is Shut Down, All the Cyber Defense Is Shut Down\" \u2014 and Mentioned the United Nations Not at All",
