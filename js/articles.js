@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-california-decriminalize-rape-registry",
+    kicker: "Sacramento Desk",
+    title: "California \"Wants to Decriminalize Rape and Get Rid of the Sex Offender Registry,\" Account Announces; the Penal Code, Checked This Morning, Still Books Rape at Three to Eight Years and Keeps 107,160 Names on the Registry Nobody Has Proposed Abolishing",
+    excerpt: "Libs of TikTok says California wants to decriminalize rape and abolish the sex offender registry. The Penal Code still books rape at three to eight years, and the registry holds 107,160 names nobody has proposed removing.",
+    author: "Chip Hollister",
+    date: "December 4, 2026",
+    art: "art-red",
+    glyph: "\u2696",
+    tags: ["libs of tiktok", "california", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-welfare-47-percent-budget",
     kicker: "Money Desk",
     title: "\"The U.S. Spends 47% of the Budget on Welfare\" and \"8% on Defense,\" Commentator Announces; the Closed Books Show Income Security at 10.0%, Defense at 13.1%, and Veterans at 5.4%",

@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 4, 2026",
+    claim: "California wants to decriminalize r*pe and get rid of the s*x offender registry",
+    context: "Posted on X, December 4, 2026, with no bill, vote, or official proposal cited.",
+    reality: "Neither half is true. Rape is a straight felony in California under Penal Code \u00A7261, punished by 3, 6, or 8 years in state prison (\u00A7264) \u2014 9, 11, or 13 years when the victim is under 14, and 15 or 25 years to life under the one-strike law for aggravated cases. No legislator has proposed decriminalizing it. The sex offender registry is in force under \u00A7290, with registration of 10 years (Tier 1), 20 years (Tier 2), or life (Tier 3) \u2014 and forcible rape is a lifetime-registration offense. The registry held 107,160 people as of December 2025 (CASOMB). The 2025\u201326 session's registry bills moved the other way: SB 680 would add mandatory registration for more statutory-rape cases, and AB 1568 (passed the Assembly 73-0) makes it harder to petition off the registry. The session's contested registry bills (AB 2753, AB 2691) concerned whether registrants may hold public office \u2014 not decriminalization or abolition.",
+    sources: [
+      { label: "California Penal Code \u00A7\u00A7261, 264, 290", url: "https://leginfo.legislature.ca.gov" },
+      { label: "California Sex Offender Management Board: registry count", url: "https://casomb.org" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "December 3, 2026",
     claim: "The U.S. spends 47% of the budget on Welfare. -$264.2 billion goes to Non-Citizens. -$47.9 billion of it to ILLEGAL ALIENS. Meanwhile we spend 8% on defense and 4% on Veterans.",
