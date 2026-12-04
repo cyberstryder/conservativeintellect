@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-foreign-born-employment-cratered",
+    kicker: "Jobs Desk",
+    title: "Foreign-Born Employment \"CRATERED\" in November, Commentator Announces; the Table He Is Quoting Calls Both of His Numbers Statistical Noise, Swung +809,000 the Other Way in October, and Shows Foreign-Born Employment Up 903,000 Over the Year",
+    excerpt: "Benny Johnson says foreign-born employment cratered in November. The BLS table he quotes calls both of his numbers statistical noise, swung +809,000 the other way in October, and shows foreign-born employment up 903,000 over the year.",
+    author: "Chip Hollister",
+    date: "December 4, 2026",
+    art: "art-blue",
+    glyph: "\u{1F4C8}",
+    tags: ["benny johnson", "jobs report", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-california-decriminalize-rape-registry",
     kicker: "Sacramento Desk",
     title: "California \"Wants to Decriminalize Rape and Get Rid of the Sex Offender Registry,\" Account Announces; the Penal Code, Checked This Morning, Still Books Rape at Three to Eight Years and Keeps 107,160 Names on the Registry Nobody Has Proposed Abolishing",

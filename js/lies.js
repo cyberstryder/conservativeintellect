@@ -15,6 +15,16 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 4, 2026",
+    claim: "Foreign-born employment CRATERED in November while Native-born workers grew. Native: +167K Foreign: -357K",
+    context: "Posted on X, December 4, 2026, minutes after BLS released the November 2026 Employment Situation, presenting one month of Table A-7 subgroup data as a collapse in foreign-born work.",
+    reality: "The figures are the October-to-November differences in BLS Table A-7, which is not seasonally adjusted and comes from the household survey, where BLS's own FAQ puts the threshold for a statistically significant over-the-month change at about 600,000 \u2014 above both the \u2212357,000 foreign-born and +167,000 native-born moves. The same table rose 809,000 for the foreign-born in October (native-born \u221264,000), for a two-month net of +452,000 foreign-born. Year over year in the same table, foreign-born employment rose 903,000 (30,802,000 \u2192 31,705,000, Nov. 2025 \u2192 Nov. 2026) while native-born employment fell 976,000. \"Foreign-born\" also includes legally admitted immigrants, refugees, temporary residents, and naturalized citizens, and BLS states neither survey can identify workers' legal status; the payroll survey does not collect nativity at all and showed employment essentially unchanged (\u22126,000) in November.",
+    sources: [
+      { label: "Bureau of Labor Statistics: November 2026 Employment Situation, Table A-7", url: "https://www.bls.gov" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 4, 2026",
     claim: "California wants to decriminalize r*pe and get rid of the s*x offender registry",
