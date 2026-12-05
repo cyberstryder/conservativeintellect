@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "loomer-texas-mosque-arson-self-defense",
+    kicker: "Rio Grande Valley Desk",
+    title: "Two Texas Mosques Burn in Suspected Arson, and Laura Loomer Announces the Arsonists Were \"Protecting Themselves From Jihad\"; Investigators, Having Named No Suspect and No Motive, Continue Looking for the Arsonists",
+    excerpt: "Two Texas mosques burned in suspected arson and Laura Loomer announced the arsonists were \"protecting themselves from Jihad\" \u2014 investigators have named no suspect and no motive, and her \"15 videos this week\" is one disputed clip from three weeks earlier.",
+    author: "Biff Carrington",
+    date: "December 4, 2026",
+    art: "art-red",
+    glyph: "\u{1F525}",
+    tags: ["laura loomer", "texas", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-twitch-deer-ceo",
     kicker: "The Platform Desk",
     title: "Twitch Was \"Run By a Guy Who Thought He Was a Deer\" Who \"Would Literally Ban You\" for Calling Him Human, Forum Remembers; the Deer Was a Streamer on an Eight-Person Advisory Council That Twitch Said in Writing Could Ban Nobody, and the People Who Actually Ran Twitch Were Named Shear, Clancy, and Now Gillett",

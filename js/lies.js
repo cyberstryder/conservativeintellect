@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Laura Loomer",
+    date: "December 4, 2026",
+    claim: "I have seen probably 15 videos this week from inside Texas mosques of imams calling for infidels to be murdered. Sounds like the people of Texas are protecting themselves from Jihad.",
+    context: "Posted on X, December 4, 2026, in response to the suspected-arson fires that destroyed the Al Khair Islamic Society mosque in Edinburg and damaged the Rio Grande Valley Islamic Center in Weslaco on December 1.",
+    reality: "Investigators have named no suspect and announced no motive for the fires, so there is no \"people of Texas\" defending themselves on any record that exists: Edinburg and Weslaco police, the FBI, and ATF are investigating the fires as intentionally set arson, security video shows an unidentified masked person at the Weslaco mosque, no one was injured, and no source links either congregation to any call for violence. The \"15 videos this week\" do not exist in the news record: the only Texas-mosque video story is a single 42-second clip from a single 57-minute sermon livestreamed November 13 \u2014 three weeks earlier \u2014 by the North Austin Muslim Community Center, hundreds of miles away, and its translation is disputed: the center's own rendering reads \"scatter them in defeat,\" the Austin American-Statesman's full-sermon translation says \"oppressors and transgressors,\" and \"infidels\" is the characterization of the clip's promoters. That clip drew threats against the Austin mosque, including \"it would be a shame if a fire happened,\" cited in the center's December 1 retraction demands \u2014 the same day the Valley mosques burned.",
+    sources: [
+      { label: "Reuters: Texas mosque arson investigation", url: "https://www.reuters.com" },
+      { label: "Austin American-Statesman: sermon translation", url: "https://www.statesman.com" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "December 4, 2026",
     claim: "Is the U.S. about to take over Cuba? Planes are dropping leaflets in the center of Havana titled \u2018The Declaration of Independence of the Cuban People\u2019 as the U.S. military encircles the island with warships and drones.",
