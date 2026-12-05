@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "DC_Draino (Rogan O'Handley)",
+    date: "December 5, 2026",
+    claim: "We now have the Mayor of the largest city in America openly supporting the assassination of one of the biggest grassroots activists in US history.",
+    context: "Posted on X, December 5, 2026, above a link to The Post Millennial's post carrying the @NYCMayor video of Mayor Zohran Mamdani singing one line of \"Bella Ciao\" in a Metropolitan Opera ticket-lottery promotion.",
+    reality: "The mayor's \"support\" consists of singing three seconds of an Italian folk song \u2014 a 19th-century rice-field song whose partisan version is Italy's Liberation Day anti-fascist anthem \u2014 in an opera-ticket promo, next to Rome's mayor, who joked that he should leave the singing to the opera. The song reached the Kirk case only because the alleged shooter etched its refrain on an unfired casing, per Utah Governor Spencer Cox. Mamdani's actual position on the assassination is on the record from the day of the shooting, September 10, 2025: \"I'm horrified by the shooting of Charlie Kirk at a college event in Utah. Political violence has no place in our country.\" No statement by Mamdani supporting the assassination exists in any reporting.",
+    sources: [
+      { label: "Associated Press: reaction to the Kirk shooting", url: "https://apnews.com" },
+      { label: "NPR: the history of 'Bella Ciao'", url: "https://www.npr.org" }
+    ]
+  },
+  {
     who: "Laura Loomer",
     date: "December 4, 2026",
     claim: "I have seen probably 15 videos this week from inside Texas mosques of imams calling for infidels to be murdered. Sounds like the people of Texas are protecting themselves from Jihad.",

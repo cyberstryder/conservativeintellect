@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "dc-draino-mamdani-bella-ciao",
+    kicker: "The Opera Desk",
+    title: "Mayor Sings One Line of an Italian Folk Song in an Opera-Ticket Promo, and DC_Draino Announces He Is \"Openly Supporting the Assassination\"; the Mayor's Actual Words on the Assassination Were \"I'm Horrified \u2014 Political Violence Has No Place in Our Country\"",
+    excerpt: "DC_Draino announces New York's mayor is \"openly supporting the assassination\" of Charlie Kirk. The evidence is one line of an Italian folk song in an opera-ticket promo; the mayor's actual words on the shooting were \"I'm horrified \u2014 political violence has no place in our country.\"",
+    author: "Chip Hollister",
+    date: "December 5, 2026",
+    art: "art-violet",
+    glyph: "\u{1F3AD}",
+    tags: ["dc_draino", "mamdani", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-nato-flying-migrants-cancun",
     kicker: "The Aviation Desk",
     title: "NATO Is \"Flying Them Here by the Plane Load\" Into Cancun, Forum Explains; the Alliance Is a 32-Country Military Pact, Mexico Is Not a Member, and the Caravans in the Article Are Walking 621 Miles",
