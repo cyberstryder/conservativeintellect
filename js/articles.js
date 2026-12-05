@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-nato-flying-migrants-cancun",
+    kicker: "The Aviation Desk",
+    title: "NATO Is \"Flying Them Here by the Plane Load\" Into Cancun, Forum Explains; the Alliance Is a 32-Country Military Pact, Mexico Is Not a Member, and the Caravans in the Article Are Walking 621 Miles",
+    excerpt: "A top forum comment says NATO is flying migrants \"here by the plane load\" into Cancun. NATO is a 32-country Article 5 alliance, Mexico is not a member, and Reuters watched the caravan leave Tapachula on foot.",
+    author: "Biff Carrington",
+    date: "December 5, 2026",
+    art: "art-sky",
+    glyph: "\u{2708}",
+    tags: ["nato", "reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "loomer-texas-mosque-arson-self-defense",
     kicker: "Rio Grande Valley Desk",
     title: "Two Texas Mosques Burn in Suspected Arson, and Laura Loomer Announces the Arsonists Were \"Protecting Themselves From Jihad\"; Investigators, Having Named No Suspect and No Motive, Continue Looking for the Arsonists",
