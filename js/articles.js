@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-hasan-woman-paradise-myth",
+    kicker: "The Theology Desk",
+    title: "Killed by a Woman, No Paradise, Forum Explains Over Hasan's Firing Squad; Islam Contains No Such Rule, the Squad Had Four Live Rifles Out of Thirteen, and Nobody \u2014 Including the One Woman on It \u2014 Knows Who Fired Them",
+    excerpt: "A top r/Conservative comment hoped the one woman on Hasan's firing squad held \"one of the 5 with live rounds,\" and an awarded reply explained that Islam bars paradise to men killed by women. There were four live rifles, and no such rule exists.",
+    author: "Chip Hollister",
+    date: "December 5, 2026",
+    art: "art-violet",
+    glyph: "\u{2694}",
+    tags: ["reddit", "nidal hasan", "fact check"],
+    sample: false
+  },
+  {
     slug: "trump-waltz-un-billions",
     kicker: "The Turtle Bay Desk",
     title: "Waltz \"Has Cut BILLIONS of Dollars From the UN's Budget,\" President Announces; Waltz, Under Oath, Put the Cut at $570 Million \u2014 and the Reform Program It Rode In On Was Launched by the Secretary-General Six Months Before Waltz Arrived",
