@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-buffett-billions-anti-cop",
+    kicker: "The Philanthropy Desk",
+    title: "Warren Buffett \"Quietly Funneled Billions\" to Anti-Cop Protests and a \"Post-Capitalist World,\" Headline Announces; the Post's Own Numbers Add to $333 Million in Grants by His Son's Foundation, the Post-Capitalist Grant Was $1.1 Million, and the Actual Billions \u2014 $8.4 Billion \u2014 Went to Abortion Providers",
+    excerpt: "A headline says Warren Buffett \"quietly funneled billions\" to anti-cop protests and a \"post-capitalist world.\" The article's own numbers add to $333.2 million in grants by his son's foundation \u2014 and the actual billions, $8.4 billion, went to abortion providers.",
+    author: "Chip Hollister",
+    date: "December 6, 2026",
+    art: "art-amber",
+    glyph: "\u{1F4B0}",
+    tags: ["reddit", "warren buffett", "fact check"],
+    sample: false
+  },
+  {
     slug: "musk-usaid-gates-slush-fund",
     kicker: "Foreign Aid",
     title: "\"USAID Was a Bill Gates Slush Fund,\" Billionaire Announces; the Agency's Money Was Voted by Congress, and the Main Gates-Linked Recipient, Gavi, Has Taken $6.1 Billion FROM the Gates Foundation Since 2000 \u2014 None of the $9 Billion Reached Gates",
