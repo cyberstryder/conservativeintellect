@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-liang-suspects-released",
+    kicker: "New York Desk",
+    title: "Chef's Killers \"Have Now Been Released by the Leftist Judge,\" Broadcaster Announces; the Record Shows Three Suspects, Not Four \u2014 All in Custody, the 17-Year-Old Indicted, and the District Attorney Seeking a Murder Charge",
+    excerpt: "Alex Jones announced that Liang Jie Cai's killers were \"four black youth who have now been released by the leftist judge.\" The record: three suspects, not four \u2014 all in custody, the 17-year-old indicted, and the DA seeking a murder charge.",
+    author: "Chip Hollister",
+    date: "December 5, 2026",
+    art: "art-red",
+    glyph: "\u{2696}",
+    tags: ["alex jones", "new york", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-hasan-woman-paradise-myth",
     kicker: "The Theology Desk",
     title: "Killed by a Woman, No Paradise, Forum Explains Over Hasan's Firing Squad; Islam Contains No Such Rule, the Squad Had Four Live Rifles Out of Thirteen, and Nobody \u2014 Including the One Woman on It \u2014 Knows Who Fired Them",

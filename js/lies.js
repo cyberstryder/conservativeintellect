@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 5, 2026",
+    claim: "An innocent Chinese American was \"beaten to death by four black youth who have now been released by the leftist judge\"",
+    context: "Posted on X on December 5, 2026, about the killing of Liang Jie Cai, a 42-year-old Chinese immigrant chef beaten on a Brooklyn D train on November 25, 2026, and the December 5 march across the Brooklyn Bridge demanding justice.",
+    reality: "There were three suspects, not four \u2014 a 12-year-old boy, a 15-year-old girl and a 17-year-old boy \u2014 and none was released. All three are in custody: the 12-year-old was remanded to the custody of the Administration for Children's Services after entering a general denial, and a Brooklyn grand jury indicted the 17-year-old on second-degree attempted murder, with District Attorney Eric Gonzalez seeking a second-degree murder charge following Liang's December 4 death (the medical examiner ruled it a homicide December 5; next court date December 14). This is Jones's twelfth Lie Counter entry, extending his lead as the Counter's most frequent claimant.",
+    sources: [
+      { label: "Gothamist: suspects in custody, indictment", url: "https://gothamist.com" },
+      { label: "Brooklyn District Attorney's Office", url: "https://www.brooklynda.org" }
+    ]
+  },
+  {
     who: "Donald Trump",
     date: "December 4, 2026",
     claim: "He has cut BILLIONS of Dollars from the UN's Budget",
