@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Donald Trump",
+    date: "December 4, 2026",
+    claim: "We're announcing the launch of a 900-acre south campus here in Phoenix, bringing the total TSMC investment in Arizona to a staggering, well, now it's $365 billion. It was 265.",
+    context: "Said by President Trump at TSMC's fifth-fab groundbreaking ceremony in Phoenix, December 4, 2026, repeated several times in the speech and again in a California address the next day; Trump also corrected Commerce Secretary Howard Lutnick on stage for using the $265 billion figure, and a White House official later reaffirmed the $365 billion total.",
+    reality: "TSMC's official investment in Arizona remains US$265 billion, the company told Reuters in an email after the ceremony. The $100 billion Chairman C.C. Wei mentioned at the event was not new money: a TSMC spokesperson confirmed Wei had announced the same $100 billion on the company's July earnings call, and it is already included in the $265 billion total. Trump added the July installment a second time \u2014 apparently after Wei joked on stage, \"Every time if you meet with supporters, you need to add $100 billion.\"",
+    sources: [
+      { label: "Reuters: TSMC says Arizona investment remains $265 billion", url: "https://www.reuters.com" },
+      { label: "Associated Press: TSMC groundbreaking account", url: "https://apnews.com" }
+    ]
+  },
+  {
     who: "DC_Draino (Rogan O'Handley)",
     date: "December 5, 2026",
     claim: "We now have the Mayor of the largest city in America openly supporting the assassination of one of the biggest grassroots activists in US history.",

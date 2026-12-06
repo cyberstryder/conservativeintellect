@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "trump-tsmc-365-billion",
+    kicker: "The Silicon Desert Desk",
+    title: "Trump Announces TSMC's Arizona Investment Is Now $365 Billion \u2014 \"It Was 265\" \u2014 and Corrects His Own Commerce Secretary for Saying $265 Billion; TSMC Says, in Writing, That Its Investment \"Remains US$265 Billion\"",
+    excerpt: "Trump announced TSMC's Arizona investment is now $365 billion \u2014 \"It was 265\" \u2014 and corrected his own Commerce Secretary for saying $265 billion. TSMC told Reuters its investment \"remains US$265 billion.\"",
+    author: "Chip Hollister",
+    date: "December 5, 2026",
+    art: "art-amber",
+    glyph: "\u{1F4B0}",
+    tags: ["donald trump", "tsmc", "fact check"],
+    sample: false
+  },
+  {
     slug: "dc-draino-mamdani-bella-ciao",
     kicker: "The Opera Desk",
     title: "Mayor Sings One Line of an Italian Folk Song in an Opera-Ticket Promo, and DC_Draino Announces He Is \"Openly Supporting the Assassination\"; the Mayor's Actual Words on the Assassination Were \"I'm Horrified \u2014 Political Violence Has No Place in Our Country\"",
