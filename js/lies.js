@@ -17,6 +17,17 @@ const LIES = [
   {
     who: "Donald Trump",
     date: "December 4, 2026",
+    claim: "He has cut BILLIONS of Dollars from the UN's Budget",
+    context: "Posted on Truth Social, December 4, 2026, announcing that U.S. Ambassador to the United Nations Mike Waltz will become White House Press Secretary on January 1, 2027, and praising Waltz's team for doing more \"in one year\" than any administration \"in the 81 years the UN has existed.\"",
+    reality: "Waltz's own sworn figure for the regular-budget cut is $570 million \u2014 a 15% cut he described identically to the House Appropriations subcommittee on March 20, 2026 and the Senate Foreign Relations Committee on April 15, 2026, reducing the U.S. contribution by $126 million. Even his later all-in tally to Fox News Digital was $1 billion, singular. The entire 2026 regular budget is $3.45 billion. The cut rode in on Secretary-General Guterres's UN80 Initiative, launched March 12, 2025 \u2014 over six months before Waltz took office on September 21, 2025 \u2014 and it was Guterres's October 2025 proposal that set the $577 million reduction. The billions actually attached to the U.S. at the UN are arrears: $2.19 billion owed to the regular budget, $2.4 billion for peacekeeping, per Reuters.",
+    sources: [
+      { label: "Reuters: U.S. arrears and Waltz interview", url: "https://www.reuters.com" },
+      { label: "Senate Foreign Relations Committee: Waltz testimony", url: "https://www.foreign.senate.gov" }
+    ]
+  },
+  {
+    who: "Donald Trump",
+    date: "December 4, 2026",
     claim: "We're announcing the launch of a 900-acre south campus here in Phoenix, bringing the total TSMC investment in Arizona to a staggering, well, now it's $365 billion. It was 265.",
     context: "Said by President Trump at TSMC's fifth-fab groundbreaking ceremony in Phoenix, December 4, 2026, repeated several times in the speech and again in a California address the next day; Trump also corrected Commerce Secretary Howard Lutnick on stage for using the $265 billion figure, and a White House official later reaffirmed the $365 billion total.",
     reality: "TSMC's official investment in Arizona remains US$265 billion, the company told Reuters in an email after the ceremony. The $100 billion Chairman C.C. Wei mentioned at the event was not new money: a TSMC spokesperson confirmed Wei had announced the same $100 billion on the company's July earnings call, and it is already included in the $265 billion total. Trump added the July installment a second time \u2014 apparently after Wei joked on stage, \"Every time if you meet with supporters, you need to add $100 billion.\"",

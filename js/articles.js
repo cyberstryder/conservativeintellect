@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "trump-waltz-un-billions",
+    kicker: "The Turtle Bay Desk",
+    title: "Waltz \"Has Cut BILLIONS of Dollars From the UN's Budget,\" President Announces; Waltz, Under Oath, Put the Cut at $570 Million \u2014 and the Reform Program It Rode In On Was Launched by the Secretary-General Six Months Before Waltz Arrived",
+    excerpt: "President Trump announced Mike Waltz \"has cut BILLIONS of Dollars from the UN's Budget.\" Waltz, under oath, twice, put the cut at $570 million \u2014 and the UN80 reform it rode in on launched six months before he arrived.",
+    author: "Biff Carrington",
+    date: "December 5, 2026",
+    art: "art-slate",
+    glyph: "\u{1F1FA}\u{1F1F3}",
+    tags: ["donald trump", "mike waltz", "united nations", "fact check"],
+    sample: false
+  },
+  {
     slug: "trump-tsmc-365-billion",
     kicker: "The Silicon Desert Desk",
     title: "Trump Announces TSMC's Arizona Investment Is Now $365 Billion \u2014 \"It Was 265\" \u2014 and Corrects His Own Commerce Secretary for Saying $265 Billion; TSMC Says, in Writing, That Its Investment \"Remains US$265 Billion\"",
