@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "musk-usaid-gates-slush-fund",
+    kicker: "Foreign Aid",
+    title: "\"USAID Was a Bill Gates Slush Fund,\" Billionaire Announces; the Agency's Money Was Voted by Congress, and the Main Gates-Linked Recipient, Gavi, Has Taken $6.1 Billion FROM the Gates Foundation Since 2000 \u2014 None of the $9 Billion Reached Gates",
+    excerpt: "Elon Musk announced \"USAID was a Bill Gates slush fund.\" The agency's money was voted by Congress, and the main Gates-linked recipient, Gavi, has taken $6.1 billion FROM the Gates Foundation since 2000 \u2014 none of the $9 billion reached Gates.",
+    author: "Chip Hollister",
+    date: "December 6, 2026",
+    art: "art-teal",
+    glyph: "\u{1F4B0}",
+    tags: ["elon musk", "usaid", "bill gates", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-liang-suspects-released",
     kicker: "New York Desk",
     title: "Chef's Killers \"Have Now Been Released by the Leftist Judge,\" Broadcaster Announces; the Record Shows Three Suspects, Not Four \u2014 All in Custody, the 17-Year-Old Indicted, and the District Attorney Seeking a Murder Charge",

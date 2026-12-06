@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Elon Musk",
+    date: "December 6, 2026",
+    claim: "USAID was a Bill Gates slush fund",
+    context: "Posted on X at 1:12 a.m. CST on December 6, 2026 (68,580 likes and 3.27 million impressions at direct API read), capping a two-day feud that began when Bill Gates called Musk's \"exactly zero people died\" claim about the USAID cuts \"a horrendous lie\" in an Economist interview; the day before, Musk had endorsed the claim that USAID sent more than $9 billion to Gates-founded or Gates-funded groups, adding, \"Correct, Bill Gates wants the USAID for himself.\"",
+    reality: "USAID was a federal agency created in 1961 and funded entirely by congressional appropriations \u2014 more than $35 billion in fiscal 2024 \u2014 with an administrator answerable to the Secretary of State; Gates held no role in it. The roughly $9 billion in awards since 2008 went to Gavi, PATH, AGRA and GAIN, most of it to Gavi to buy childhood vaccines, and none of it reached Gates. At Gavi the money runs the other way: the Gates Foundation, a founding partner, has committed US$6.1 billion of its own money to the alliance since 2000. Congress voted the USAID\u2013Gavi funding under both parties; the largest single award, $4 billion, came from the relief bill President Trump signed in December 2020.",
+    sources: [
+      { label: "Congressional Research Service: USAID overview", url: "https://www.congress.gov" },
+      { label: "Gavi: Gates Foundation commitments", url: "https://www.gavi.org" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 5, 2026",
     claim: "An innocent Chinese American was \"beaten to death by four black youth who have now been released by the leftist judge\"",
