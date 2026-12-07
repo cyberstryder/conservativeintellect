@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-pearl-harbor-fdr-stand-down",
+    kicker: "The Receipts Desk",
+    title: "\"Today Is the 85th Anniversary of FDR Ordering a Stand Down to Japan's Attack on Pearl Harbor,\" Alex Jones Announces; the Record Shows Washington's Last Order to Hawaii Was a War Warning, and Nine Investigations Found No Evidence Roosevelt Knew",
+    excerpt: "Alex Jones marks Pearl Harbor Day by announcing FDR ordered a stand down. No such order exists \u2014 Washington's last dispatch to Hawaii was a war warning, and nine investigations found no evidence Roosevelt knew.",
+    author: "Biff Carrington",
+    date: "December 7, 2026",
+    art: "art-navy",
+    glyph: "\u{2693}",
+    tags: ["alex jones", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-84-percent-hate-crimes",
     kicker: "The Receipts Desk",
     title: "\"84% of All Interracial Hate Crimes in America Are Committed by Africans,\" Alex Jones Announces; the FBI, the Record Shows, Publishes No Such Category, Counts Known Hate-Crime Offenders as Over Half White and About One-Fifth Black, and Counts Black Americans as the Most-Targeted Group in the Country",

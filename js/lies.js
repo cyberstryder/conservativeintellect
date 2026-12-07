@@ -17,6 +17,17 @@ const LIES = [
   {
     who: "Alex Jones",
     date: "December 7, 2026",
+    claim: "\"Today Is The 85th Anniversary Of FDR Ordering A Stand Down To Japan's Attack On Pearl Harbor!\" \u2014 with the attack described as a \"False Flag.\"",
+    context: "Posted on X by Jones on December 7, 2026, the 85th anniversary of the attack, as the headline of a Pearl Harbor Day broadcast promotion (49 likes and 16,024 impressions at direct API read).",
+    reality: "No stand-down order exists in the record. Washington's final dispatches to Hawaii, on November 27, 1941, were war warnings: the Navy's told Admiral Kimmel negotiations had ceased, an aggressive move was expected within days, and directed him to \"execute an appropriate defensive deployment\"; the Army's told General Short \"hostile action is possible at any moment.\" Nine official investigations between 1941 and 1946 found no evidence that Roosevelt or any senior official knew Pearl Harbor was the target. The National World War II Museum's senior historian Rob Citino: \"There is not a shred of evidence that President Roosevelt knew about an attack on Pearl Harbor.\" The attack killed 2,403 Americans, 1,177 of them aboard USS Arizona.",
+    sources: [
+      { label: "National World War II Museum", url: "https://www.nationalww2museum.org" },
+      { label: "Naval History and Heritage Command", url: "https://www.history.navy.mil" }
+    ]
+  },
+  {
+    who: "Alex Jones",
+    date: "December 7, 2026",
     claim: "84% of all interracial Hate Crimes in America are commited by Africans. The vast majority of their targets are Whites & East Asians.",
     context: "Posted on X by Jones on December 7, 2026 (193 likes and 21,786 impressions at direct API read), opening with the claim that attacks on Asians in New York City and other blue cities are \"exploding in their frequency.\"",
     reality: "The FBI \u2014 the only publisher of national hate-crime statistics \u2014 has no \"interracial hate crimes\" category and no 84% figure; a hate crime requires bias motivation, not merely an interracial victim and offender. In the FBI's 2024 data, known hate-crime offenders were over half white and about one-fifth Black, and the most-targeted group was Black Americans: 3,004 anti-Black incidents, 51.2% of race-based incidents, against 815 anti-white and 379 anti-Asian. A 22-year study of FBI incident data (1992\u20132014) found 74.6% of anti-Asian hate-crime offenders were white. The ~85% figure in circulation is a 2012 Bureau of Justice Statistics share of non-homicide interracial violent victimizations \u2014 ordinary violent crime, not hate crimes. The NYPD counted 35 anti-Asian hate crimes in 2024, down 33% from 52 in 2023.",
