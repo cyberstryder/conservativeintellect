@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "walsh-school-shooters-definition",
+    kicker: "The Receipts Desk",
+    title: "\"Well Over 50% of School Shooters Are Black,\" Matt Walsh Announces; the Figure, the Record Shows, Comes From the One Study That Counts Every Shooting on School Property \u2014 Gang Disputes, Non-Students, After Hours \u2014 While the Secret Service's Count of Targeted School Attacks Puts White Attackers at 63% and Black Attackers at 15%",
+    excerpt: "Matt Walsh announced well over 50% of school shooters are Black. The figure comes from the one study that counts every shooting on school property \u2014 gang disputes, non-students, after hours \u2014 while the Secret Service's count of targeted attacks runs 63% white, 15% Black.",
+    author: "Chip Hollister",
+    date: "December 7, 2026",
+    art: "art-slate",
+    glyph: "\u{1F4DA}",
+    tags: ["matt walsh", "fact check"],
+    sample: false
+  },
+  {
     slug: "musk-doge-100-200-billion-a-year",
     kicker: "The Receipts Desk",
     title: "\"DOGE Is Saving Taxpayers $100 to $200 Billion a Year,\" Elon Musk Announces; DOGE Formally Ended on July 4, and the GAO's Audit of Its Receipts Found the Math Behind Most of the Money Unverifiable \u2014 Including $1.7 Billion \"Saved\" on a Contract That Was Never Touched",

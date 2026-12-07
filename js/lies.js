@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Matt Walsh",
+    date: "December 7, 2026",
+    claim: "Well over 50% of adolescent school shooters and 45% of adult school shooters are black, compared to about 25% and 35% for whites respectively. This is in spite of the fact that blacks are only 13% of the population. So they commit significantly more school shootings.",
+    context: "Posted on X by Walsh on December 7, 2026 (622 likes and 17,471 impressions at direct API read), as a flat statement about who school shooters are, with a link and no definition, study name or date range given in the post.",
+    reality: "The figures are transcribed from one study \u2014 TASSS (Freilich et al., Journal of School Violence, 2022) \u2014 whose \"school shooting\" means any gun fired on K-12 school property causing an injury, at any hour, in any season, 1990\u20132016: a net its own abstract says mostly caught incidents outside school buildings, by non-students, after school hours, sometimes over gang disputes, and which also catalogued suicides, accidental discharges and legally justified shootings alongside 473 intentional shootings. For the attacks the phrase \"school shooter\" actually describes, the counts reverse: the U.S. Secret Service's study of 41 targeted school attacks (2008\u20132017), which expressly excludes gang and drug violence, found attackers 63% white and 15% Black; a 2025 Ethnic and Racial Studies study of 83 rampage school shootings (1966\u20132024) found 65% white and 10% Black. Walsh published the broad-net table with the definition stripped off and drew a population conclusion from the stripped number.",
+    sources: [
+      { label: "U.S. Secret Service NTAC: Protecting America's Schools (2019)", url: "https://www.secretservice.gov" },
+      { label: "Freilich et al.: The American School Shooting Study (2022)", url: "https://www.tandfonline.com" }
+    ]
+  },
+  {
     who: "Elon Musk",
     date: "December 6, 2026",
     claim: "DOGE is saving taxpayers $100 to $200 billion a year \u2014 \"I think it's probably saving the taxpayer $100 or $200 billion a year.\"",
