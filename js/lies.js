@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 7, 2026",
+    claim: "\"I'm raising taxes on the rich to pay for childcare for illegals\" (attributed to Gov. Kathy Hochul)",
+    context: "Posted on X, December 7, 2026, the morning Hochul published her tax-and-child-care op-ed.",
+    reality: "Hochul's December 7, 2026 New York Post op-ed proposes more than $3 billion a year in new taxes on large corporations (over $10 million in taxable income) and $2 million-plus earners to fund \"universal child care for every family that wants it, in every community across New York,\" through a Fair Share for Universal Child Care Fund. No immigration test, carve-out, or beneficiary appears in the op-ed or in coverage by the Wall Street Journal, Bloomberg, the New York Post, or Fox News. The post's other half is true \u2014 Hochul said \"I will not raise taxes\" a week before her November 3 re-election and reversed within days \u2014 which makes the invented beneficiary a choice, not a confusion.",
+    sources: [
+      { label: "Hochul op-ed, New York Post (December 7, 2026)", url: "https://nypost.com" },
+      { label: "Wall Street Journal coverage", url: "https://www.wsj.com" }
+    ]
+  },
+  {
     who: "Matt Walsh",
     date: "December 7, 2026",
     claim: "Well over 50% of adolescent school shooters and 45% of adult school shooters are black, compared to about 25% and 35% for whites respectively. This is in spite of the fact that blacks are only 13% of the population. So they commit significantly more school shootings.",

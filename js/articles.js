@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-hochul-childcare-illegals",
+    kicker: "Albany Desk",
+    title: "Hochul Is \"Raising Taxes on the Rich to Pay for Childcare for Illegals,\" Account Announces; Her Op-Ed, Published the Same Morning, Says the $3 Billion Funds Universal Child Care \"for Every Family That Wants It, in Every Community Across New York\" \u2014 a Beneficiary the Post Replaced",
+    excerpt: "Libs of TikTok says Hochul is raising taxes \"to pay for childcare for illegals.\" Her op-ed, published the same morning, funds \"universal child care for every family that wants it, in every community across New York\" \u2014 no immigration test anywhere in the plan.",
+    author: "Chip Hollister",
+    date: "December 7, 2026",
+    art: "art-amber",
+    glyph: "\u{1F476}",
+    tags: ["libs of tiktok", "fact check"],
+    sample: false
+  },
+  {
     slug: "walsh-school-shooters-definition",
     kicker: "The Receipts Desk",
     title: "\"Well Over 50% of School Shooters Are Black,\" Matt Walsh Announces; the Figure, the Record Shows, Comes From the One Study That Counts Every Shooting on School Property \u2014 Gang Disputes, Non-Students, After Hours \u2014 While the Secret Service's Count of Targeted School Attacks Puts White Attackers at 63% and Black Attackers at 15%",
