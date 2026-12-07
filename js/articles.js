@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-84-percent-hate-crimes",
+    kicker: "The Receipts Desk",
+    title: "\"84% of All Interracial Hate Crimes in America Are Committed by Africans,\" Alex Jones Announces; the FBI, the Record Shows, Publishes No Such Category, Counts Known Hate-Crime Offenders as Over Half White and About One-Fifth Black, and Counts Black Americans as the Most-Targeted Group in the Country",
+    excerpt: "Alex Jones says 84% of interracial hate crimes are committed by Africans. The FBI publishes no such category \u2014 its 2024 data count known offenders as over half white and about one-fifth Black, and Black Americans as the most-targeted group in the country.",
+    author: "Chip Hollister",
+    date: "December 7, 2026",
+    art: "art-red",
+    glyph: "\u{1F4DA}",
+    tags: ["alex jones", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-hochul-childcare-illegals",
     kicker: "Albany Desk",
     title: "Hochul Is \"Raising Taxes on the Rich to Pay for Childcare for Illegals,\" Account Announces; Her Op-Ed, Published the Same Morning, Says the $3 Billion Funds Universal Child Care \"for Every Family That Wants It, in Every Community Across New York\" \u2014 a Beneficiary the Post Replaced",

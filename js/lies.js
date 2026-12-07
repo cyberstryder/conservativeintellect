@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 7, 2026",
+    claim: "84% of all interracial Hate Crimes in America are commited by Africans. The vast majority of their targets are Whites & East Asians.",
+    context: "Posted on X by Jones on December 7, 2026 (193 likes and 21,786 impressions at direct API read), opening with the claim that attacks on Asians in New York City and other blue cities are \"exploding in their frequency.\"",
+    reality: "The FBI \u2014 the only publisher of national hate-crime statistics \u2014 has no \"interracial hate crimes\" category and no 84% figure; a hate crime requires bias motivation, not merely an interracial victim and offender. In the FBI's 2024 data, known hate-crime offenders were over half white and about one-fifth Black, and the most-targeted group was Black Americans: 3,004 anti-Black incidents, 51.2% of race-based incidents, against 815 anti-white and 379 anti-Asian. A 22-year study of FBI incident data (1992\u20132014) found 74.6% of anti-Asian hate-crime offenders were white. The ~85% figure in circulation is a 2012 Bureau of Justice Statistics share of non-homicide interracial violent victimizations \u2014 ordinary violent crime, not hate crimes. The NYPD counted 35 anti-Asian hate crimes in 2024, down 33% from 52 in 2023.",
+    sources: [
+      { label: "FBI Crime Data Explorer: Hate Crime Statistics 2024", url: "https://cde.ucr.cjis.gov" },
+      { label: "Bureau of Justice Statistics", url: "https://bjs.ojp.gov" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 7, 2026",
     claim: "\"I'm raising taxes on the rich to pay for childcare for illegals\" (attributed to Gov. Kathy Hochul)",
