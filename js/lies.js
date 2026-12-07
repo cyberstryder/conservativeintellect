@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 6, 2026",
+    claim: "Trump declassified an NSA email proving Obama was in the room for the secret 2016 Russia Hoax 'Small Group Task Force' Meeting",
+    context: "Posted on X on December 6, 2026 (750 likes and 20,443 impressions at direct API read minutes later), presenting a newly declassified October 3, 2016 NSA email as proof of a secret 2016 \"Russia Hoax\" meeting attended by President Obama and the FBI, CIA and DNI directors.",
+    reality: "The email is real but says far less: it records that a September 26, 2016 meeting \"involved POTUS and several advisors, D/FBI, DNI, and D/CIA,\" and the word \"Russia\" appears nowhere in its visible text, which names no one and records no decision or directive. Nor was the small group secret: the Senate Intelligence Committee's bipartisan Volume 3 report, released February 6, 2020 under Republican chairman Richard Burr, contains a section titled \"The 'Small Group'\" documenting Susan Rice's restricted Principals Committee meetings on the Russian interference response \u2014 and criticizing them for constraining the government's own response by sharing too little.",
+    sources: [
+      { label: "Senate Intelligence Committee: Russia Report, Volume 3", url: "https://www.intelligence.senate.gov" },
+      { label: "Office of the Director of National Intelligence: declassified releases", url: "https://www.dni.gov" }
+    ]
+  },
+  {
     who: "Elon Musk",
     date: "December 6, 2026",
     claim: "USAID was a Bill Gates slush fund",

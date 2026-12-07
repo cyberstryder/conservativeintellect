@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-obama-small-group-email",
+    kicker: "The Archives Desk",
+    title: "Declassified Email \"Proves Obama Was in the Room\" for \"Secret\" 2016 \"Small Group Task Force,\" Benny Johnson Announces; the Senate Intelligence Committee Published the Small Group's Meetings in February 2020, and the Word \"Russia\" Appears Nowhere in the Email",
+    excerpt: "Benny Johnson announced a declassified NSA email \"proves Obama was in the room\" for a secret 2016 \"Small Group Task Force.\" The Senate Intelligence Committee published the small group's meetings in February 2020 \u2014 and the word \"Russia\" appears nowhere in the email.",
+    author: "Chip Hollister",
+    date: "December 6, 2026",
+    art: "art-slate",
+    glyph: "\u{1F510}",
+    tags: ["benny johnson", "obama", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-buffett-billions-anti-cop",
     kicker: "The Philanthropy Desk",
     title: "Warren Buffett \"Quietly Funneled Billions\" to Anti-Cop Protests and a \"Post-Capitalist World,\" Headline Announces; the Post's Own Numbers Add to $333 Million in Grants by His Son's Foundation, the Post-Capitalist Grant Was $1.1 Million, and the Actual Billions \u2014 $8.4 Billion \u2014 Went to Abortion Providers",
