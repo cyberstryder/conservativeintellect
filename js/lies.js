@@ -15,6 +15,16 @@
 
 const LIES = [
   {
+    who: "Elon Musk",
+    date: "December 6, 2026",
+    claim: "DOGE is saving taxpayers $100 to $200 billion a year \u2014 \"I think it's probably saving the taxpayer $100 or $200 billion a year.\"",
+    context: "Said in a Timcast interview clip posted on X by Benny Johnson on December 6, 2026 (332 likes and 16,410 impressions at direct API read), five months after DOGE ceased operating, as Musk summed up the department he had led: \"Overall, we did net good.\"",
+    reality: "DOGE's operation formally ended on July 4, 2026, so nothing is saving anything in the present tense \u2014 and the savings record it left behind does not support the figure in any tense. The Government Accountability Office's August 2026 audit of DOGE's \"Wall of Receipts\" (GAO-26-108615) found that DOGE did not use its stated methodology for the majority of its claimed contract savings and provided too little information to verify the method behind 96 percent of its claimed grant savings (96.2 percent, $47.32 billion). About $34.6 billion of the claimed contract savings was attached to contracts never terminated or uncorroborated \u2014 almost 2,000 of 13,476 reported terminations never happened \u2014 and DOGE claimed $1.7 billion in savings on a Defense Health Agency contract that was never terminated, reduced or defunded: \"no savings were achieved.\" Even DOGE's own website claimed only $215 billion as a cumulative total for its entire existence, not $100\u2013200 billion per year.",
+    sources: [
+      { label: "GAO: DOGE Wall of Receipts audit (GAO-26-108615)", url: "https://www.gao.gov" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "December 6, 2026",
     claim: "Trump declassified an NSA email proving Obama was in the room for the secret 2016 Russia Hoax 'Small Group Task Force' Meeting",

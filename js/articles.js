@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "musk-doge-100-200-billion-a-year",
+    kicker: "The Receipts Desk",
+    title: "\"DOGE Is Saving Taxpayers $100 to $200 Billion a Year,\" Elon Musk Announces; DOGE Formally Ended on July 4, and the GAO's Audit of Its Receipts Found the Math Behind Most of the Money Unverifiable \u2014 Including $1.7 Billion \"Saved\" on a Contract That Was Never Touched",
+    excerpt: "Elon Musk says DOGE \"is saving taxpayers $100 to $200 billion a year.\" DOGE formally ended on July 4, and the GAO's audit of its receipts found the math behind most of the money unverifiable \u2014 including $1.7 billion \"saved\" on a contract never touched.",
+    author: "Biff Carrington",
+    date: "December 7, 2026",
+    art: "art-teal",
+    glyph: "\u{1F4B0}",
+    tags: ["elon musk", "doge", "gao", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-obama-small-group-email",
     kicker: "The Archives Desk",
     title: "Declassified Email \"Proves Obama Was in the Room\" for \"Secret\" 2016 \"Small Group Task Force,\" Benny Johnson Announces; the Senate Intelligence Committee Published the Small Group's Meetings in February 2020, and the Word \"Russia\" Appears Nowhere in the Email",
