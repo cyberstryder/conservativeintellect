@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-oakland-30-dollar-12000-month",
+    kicker: "The Arithmetic Desk",
+    title: "\"$30 an Hour \u2014 That's $12,000 a Month. The Workers Should Be Grateful,\" Forum Calculates; the Record Shows $30 an Hour Is $5,200 a Month, and Getting to $12,000 Takes a 92-Hour Week",
+    excerpt: "A top r/Conservative comment converts Oakland's proposed $30 minimum wage into \"$12,000 a month.\" The actual conversion is $5,200 a month full-time \u2014 $12,000 takes a 92-hour week \u2014 and the wage itself isn't law: it's a November 2028 ballot measure.",
+    author: "Chip Hollister",
+    date: "December 7, 2026",
+    art: "art-amber",
+    glyph: "\u{1F4B0}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-usaid-files-power-conspiracy-theorists",
     kicker: "Judiciary Desk",
     title: "Samantha Power Is \"Dismissing Critics as 'Conspiracy Theorists'\" and \"Calling for All the Files to Be Removed,\" Benny Johnson Announces; Power's Post, Published 76 Minutes Earlier, Says the Judge \"Temporarily Blocked\" the Releases Over \"Irreparable Harm to Those Named\" \u2014 and Thanks the Lawyers",
