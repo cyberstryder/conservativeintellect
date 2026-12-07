@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-usaid-files-power-conspiracy-theorists",
+    kicker: "Judiciary Desk",
+    title: "Samantha Power Is \"Dismissing Critics as 'Conspiracy Theorists'\" and \"Calling for All the Files to Be Removed,\" Benny Johnson Announces; Power's Post, Published 76 Minutes Earlier, Says the Judge \"Temporarily Blocked\" the Releases Over \"Irreparable Harm to Those Named\" \u2014 and Thanks the Lawyers",
+    excerpt: "Benny Johnson says Samantha Power called critics \"Conspiracy Theorists\" and demanded the USAID files be removed. Her post, 76 minutes earlier, says the judge temporarily blocked the releases over irreparable harm \u2014 and thanks the lawyers.",
+    author: "Biff Carrington",
+    date: "December 7, 2026",
+    art: "art-slate",
+    glyph: "\u{2696}",
+    tags: ["benny johnson", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-pearl-harbor-fdr-stand-down",
     kicker: "The Receipts Desk",
     title: "\"Today Is the 85th Anniversary of FDR Ordering a Stand Down to Japan's Attack on Pearl Harbor,\" Alex Jones Announces; the Record Shows Washington's Last Order to Hawaii Was a War Warning, and Nine Investigations Found No Evidence Roosevelt Knew",

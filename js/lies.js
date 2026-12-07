@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 7, 2026",
+    claim: "Samantha Power is \"celebrating the ruling, calling for all the files to be removed and dismissing critics as 'Conspiracy Theorists'\"",
+    context: "Posted on X, December 7, 2026, about 76 minutes after Power's own post about the USAID Files temporary restraining order.",
+    reality: "Power's December 7 post says a federal judge \"has temporarily blocked the administration from releasing any more of the so-called 'USAID Files,' citing the risk of immediate and irreparable harm to those named in the documents,\" and thanks the Democracy Defenders Fund, AFSA, and the Jacobson Law Group. It contains no call to remove all the files and no use of \"Conspiracy Theorists.\" The removal language in the record is USAID Alumni Association co-chair Chris Milligan's, welcoming \"the court's order to remove the content on the recently relaunched USAID website.\" The order itself is a temporary restraining order, granted Sunday evening before the administration responded, on the ground that publishing unredacted personal information likely violated federal law and could cause lasting harm to named staff and partners.",
+    sources: [
+      { label: "Samantha Power post on X (December 7, 2026)", url: "https://x.com/SamanthaJPower" },
+      { label: "USAID Alumni Association statement", url: "https://www.usaidalumni.org" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 7, 2026",
     claim: "\"Today Is The 85th Anniversary Of FDR Ordering A Stand Down To Japan's Attack On Pearl Harbor!\" \u2014 with the attack described as a \"False Flag.\"",
