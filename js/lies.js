@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Matt Walsh",
+    date: "December 8, 2026",
+    claim: "\"The rich already pay almost all the taxes. The top 1 percent alone pay more than half. The bottom 50 percent pay close to nothing. In NYC a 'rich' person gives up more than half of their income already.\"",
+    context: "Posted on X by Walsh on December 8, 2026, as a rebuttal to \"tax the rich,\" with no source named for any of the three figures.",
+    reality: "The IRS's latest data (tax year 2023) puts the top 1 percent at 38.4 percent of federal individual income taxes paid \u2014 40.4 percent in 2022, with an all-time series peak of 45.8 percent in 2021; the share has never been more than half. Counted against all federal taxes, the CBO puts the top 1 percent at 27.3 percent (2022). The bottom half paid 3.3 percent of the income tax but pays payroll taxes of 7.65 percent on wages from the first dollar \u2014 the CBO's effective payroll rate for the lowest fifth of households is 9.5 percent of income, and the bottom 60 percent of households paid 12.8 percent of all federal taxes. And New York City's 51.8 percent is a combined top marginal rate \u2014 the tax on the last dollars of income, with the state tier applying only above $25 million \u2014 not a share of income: the IRS's average federal income tax rate for the top 1 percent is 26.3 percent, and the CBO's all-in average federal rate for the top 1 percent is 31.5 percent.",
+    sources: [
+      { label: "IRS Statistics of Income, via the Tax Foundation", url: "https://taxfoundation.org" },
+      { label: "CBO, The Distribution of Household Income, 2022", url: "https://www.cbo.gov" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "December 7, 2026",
     claim: "Samantha Power is \"celebrating the ruling, calling for all the files to be removed and dismissing critics as 'Conspiracy Theorists'\"",

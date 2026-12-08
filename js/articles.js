@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "walsh-top-one-percent-taxes",
+    kicker: "The Receipts Desk",
+    title: "\"The Top 1 Percent Alone Pay More Than Half,\" Matt Walsh Announces; the IRS's Latest Count Puts the Top 1 Percent at 38.4 Percent of Income Taxes and the CBO Puts It at 27.3 Percent of All Federal Taxes \u2014 While New York's \"More Than Half\" Is a Marginal Rate on Dollars Above $25 Million, Not a Share of Anyone's Income",
+    excerpt: "Matt Walsh says the top 1 percent pay more than half the taxes and the bottom half pay almost nothing. The IRS puts the top 1 percent at 38.4 percent of income taxes, the CBO at 27.3 percent of all federal taxes \u2014 and New York's 51.8 percent is a marginal rate on dollars above $25 million.",
+    author: "Chip Hollister",
+    date: "December 8, 2026",
+    art: "art-slate",
+    glyph: "\u{1F4B0}",
+    tags: ["matt walsh", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-oakland-30-dollar-12000-month",
     kicker: "The Arithmetic Desk",
     title: "\"$30 an Hour \u2014 That's $12,000 a Month. The Workers Should Be Grateful,\" Forum Calculates; the Record Shows $30 an Hour Is $5,200 a Month, and Getting to $12,000 Takes a 92-Hour Week",
