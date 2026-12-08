@@ -21,6 +21,30 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-obamacare-fraud-9-million",
+    kicker: "The Fine Print Desk",
+    title: "Man Who \"Actually Read It\" Announces the Fraud Was Only $9 Million; the Indictment He Read Says the Treasury Paid $730 Million \u2014 and the $9 Million Was the Brokers' Commission",
+    excerpt: "A top r/Conservative commenter who \"actually read\" the Obamacare fraud indictment says the theft was $9 million, not $730 million. The indictment says the Treasury paid $730 million \u2014 the $9 million was the brokers' commission.",
+    author: "Chip Hollister",
+    date: "December 8, 2026",
+    art: "art-red",
+    glyph: "\u{1F4DC}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
+    slug: "reddit-democrats-no-primary-two-decades",
+    kicker: "The Civics Desk",
+    title: "Democrats \"Haven't Had a Presidential Primary in a Couple of Decades,\" Forum Explains in a Thread About a Senate Primary; the Record Shows Contested Primaries in 2008, 2016 and 2020, a 2024 Primary Biden Won Before Withdrawing \u2014 and 36.5 Million Votes Cast in 2020 Alone",
+    excerpt: "A top r/Conservative comment says Democrats haven't had a presidential primary in two decades. The record shows contested primaries in 2008, 2016 and 2020 \u2014 36.5 million votes in 2020 alone \u2014 and a 2024 primary Biden won before withdrawing.",
+    author: "Biff Carrington",
+    date: "December 8, 2026",
+    art: "art-violet",
+    glyph: "\u{1F5F3}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "walsh-top-one-percent-taxes",
     kicker: "The Receipts Desk",
     title: "\"The Top 1 Percent Alone Pay More Than Half,\" Matt Walsh Announces; the IRS's Latest Count Puts the Top 1 Percent at 38.4 Percent of Income Taxes and the CBO Puts It at 27.3 Percent of All Federal Taxes \u2014 While New York's \"More Than Half\" Is a Marginal Rate on Dollars Above $25 Million, Not a Share of Anyone's Income",
