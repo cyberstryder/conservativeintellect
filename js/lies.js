@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 9, 2026",
+    claim: "\"Biden-appointed Federal Judge No\u00EBl Wise Was Just Caught LEAKING Sealed Bodycam Footage of an ICE arrest to the Media. She needs to be removed from all immigration cases immediately.\"",
+    context: "Posted on X by Johnson on December 9, 2026, summarizing DHS's December 8 statement about the San Francisco Chronicle's November 25 publication of ICE body-camera footage from Guerrero Romo v. Albarran, the habeas case before Judge Wise in the Northern District of California.",
+    reality: "DHS's statement does not say Wise leaked anything. It says the government asked for a hearing \"to determine who was responsible\" for the release, and DHS's general counsel said only that \"all of the available evidence suggests the court was behind the release\" and that \"the court owes DHS an explanation\" \u2014 an unproven allegation against the court as an institution, with no individual identified; the Chronicle said the footage was given to it by \"the Court,\" and no public evidence names Wise or shows she knew of any release. The footage was also only provisionally under seal \u2014 filed November 10 under a pending sealing request no judge had granted \u2014 and on November 26 Wise denied the motion to seal, holding under the presumption of public access that the government had shown no compelling reasons, and ordered the footage filed publicly. Johnson converted \"suggests the court\" into a named judge \"caught LEAKING,\" and prescribed her removal from all immigration cases.",
+    sources: [
+      { label: "DHS statement (December 8, 2026)", url: "https://www.dhs.gov" },
+      { label: "Guerrero Romo v. Albarran court record", url: "https://www.cand.uscourts.gov" }
+    ]
+  },
+  {
     who: "Matt Walsh",
     date: "December 8, 2026",
     claim: "\"The rich already pay almost all the taxes. The top 1 percent alone pay more than half. The bottom 50 percent pay close to nothing. In NYC a 'rich' person gives up more than half of their income already.\"",

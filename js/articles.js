@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-wise-leaking-sealed-footage",
+    kicker: "The Receipts Desk",
+    title: "\"Judge No\u00EBl Wise Was Just Caught Leaking Sealed Bodycam Footage,\" Benny Johnson Announces; DHS's Own Statement Says Only That the Evidence \"Suggests the Court\" Was Behind the Release and Asks for a Hearing to Determine Who Was Responsible \u2014 and the \"Sealed\" Video Sat Under a Provisional Seal That Wise Denied the Day After Publication, Ordering It Filed Publicly",
+    excerpt: "Benny Johnson says Judge No\u00EBl Wise was caught leaking sealed ICE bodycam footage. DHS's own statement only says the evidence \"suggests the court\" was behind the release and asks for a hearing \u2014 and the seal was provisional, denied by Wise the day after publication.",
+    author: "Biff Carrington",
+    date: "December 9, 2026",
+    art: "art-slate",
+    glyph: "\u{2696}",
+    tags: ["benny johnson", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-obamacare-fraud-9-million",
     kicker: "The Fine Print Desk",
     title: "Man Who \"Actually Read It\" Announces the Fraud Was Only $9 Million; the Indictment He Read Says the Treasury Paid $730 Million \u2014 and the $9 Million Was the Brokers' Commission",
