@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-tytler-fake-quote-democracy",
+    kicker: "The Civics Desk",
+    title: "Forum Settles the Mamdani Argument With a Quote From \"Alexander Fraser Tyyler\"; the Historian's Name Is Tytler, He Never Wrote the Quote, and Its First Known Appearance Was a 1951 Newspaper Op-Ed \u2014 Published Exactly 75 Years Ago Today",
+    excerpt: "A r/Conservative commenter closed the Mamdani argument with a quote from \"Alexander Fraser Tyyler.\" The historian's name is Tytler, he never wrote it, and its first known appearance was a 1951 newspaper op-ed \u2014 published exactly 75 years ago today.",
+    author: "Chip Hollister",
+    date: "December 9, 2026",
+    art: "art-violet",
+    glyph: "\u{1F4DC}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-wise-leaking-sealed-footage",
     kicker: "The Receipts Desk",
     title: "\"Judge No\u00EBl Wise Was Just Caught Leaking Sealed Bodycam Footage,\" Benny Johnson Announces; DHS's Own Statement Says Only That the Evidence \"Suggests the Court\" Was Behind the Release and Asks for a Hearing to Determine Who Was Responsible \u2014 and the \"Sealed\" Video Sat Under a Provisional Seal That Wise Denied the Day After Publication, Ordering It Filed Publicly",
