@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 9, 2026",
+    claim: "\"Washington Governor Bob Ferguson (D) just signed an executive order BANNING Customs and Border Protection from accessing state driver license and vehicle databases for immigration enforcement. This also restricts CBP access at airports and the border.\"",
+    context: "Posted on X by Libs of TikTok on December 9, 2026, about Governor Ferguson's Executive Order 26-09, signed December 7 and announced December 8, restricting federal use of Washington driver and vehicle data.",
+    reality: "The order does not ban CBP from the databases, and it does the opposite of restricting CBP access at airports and the border. It shuts down more than 1,000 CBP accounts that have \"no demonstrable connection with public safety, law enforcement functions and border and airport operations,\" and directs the State Patrol to shut down all CBP accounts \"except those actively associated with border-control functions, legitimate public safety purposes and Trusted Traveler programs\" \u2014 the governor's release is subtitled \"new order limits CBP access to public safety and law enforcement functions at border, airports,\" and says the state worked to preserve access CBP uses for human-trafficking investigations, returns from Canada and boarding flights. What the order restricts is use of the data for civil immigration enforcement without a valid judicial warrant or court order, a rule applying to federal, state and local accounts alike. Libs of TikTok converted a carve-out that preserves border and airport access into a restriction of it.",
+    sources: [
+      { label: "Governor Ferguson's press release (December 8, 2026)", url: "https://governor.wa.gov" },
+      { label: "Washington Executive Order 26-09", url: "https://governor.wa.gov" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "December 9, 2026",
     claim: "\"Biden-appointed Federal Judge No\u00EBl Wise Was Just Caught LEAKING Sealed Bodycam Footage of an ICE arrest to the Media. She needs to be removed from all immigration cases immediately.\"",

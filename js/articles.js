@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-ferguson-cbp-airports-border",
+    kicker: "The Receipts Desk",
+    title: "Washington Governor \"BANNING\" CBP From Driver Databases and Restricting \"CBP Access at Airports and the Border,\" Libs of TikTok Announces; the Executive Order Shuts Down Only the CBP Accounts With No Border or Airport Connection \u2014 and Expressly Keeps the Ones Doing Border Control",
+    excerpt: "Libs of TikTok says Washington's executive order bans CBP from driver databases and restricts CBP at airports and the border. The order shuts down only CBP accounts with no border or airport connection \u2014 and expressly keeps the ones doing border control.",
+    author: "Chip Hollister",
+    date: "December 9, 2026",
+    art: "art-navy",
+    glyph: "\u{2696}",
+    tags: ["libs of tiktok", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-tytler-fake-quote-democracy",
     kicker: "The Civics Desk",
     title: "Forum Settles the Mamdani Argument With a Quote From \"Alexander Fraser Tyyler\"; the Historian's Name Is Tytler, He Never Wrote the Quote, and Its First Known Appearance Was a 1951 Newspaper Op-Ed \u2014 Published Exactly 75 Years Ago Today",
