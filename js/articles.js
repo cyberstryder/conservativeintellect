@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-interest-largest-line-item",
+    kicker: "The Ledger Desk",
+    title: "Interest on the Debt Is \"Now the Single Highest Line Item\" in the Federal Budget, Forum Announces; the Treasury's Own Ledger Has It Fourth \u2014 $610 Billion Behind Social Security",
+    excerpt: "A r/Conservative commenter says interest on the debt is now the single highest line item in the federal budget. The Treasury's own ledger has it fourth \u2014 $610 billion behind Social Security.",
+    author: "Biff Carrington",
+    date: "December 9, 2026",
+    art: "art-amber",
+    glyph: "\u{1F4B0}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-ferguson-cbp-airports-border",
     kicker: "The Receipts Desk",
     title: "Washington Governor \"BANNING\" CBP From Driver Databases and Restricting \"CBP Access at Airports and the Border,\" Libs of TikTok Announces; the Executive Order Shuts Down Only the CBP Accounts With No Border or Airport Connection \u2014 and Expressly Keeps the Ones Doing Border Control",
