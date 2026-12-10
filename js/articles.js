@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-milwaukee-childrens-wisconsin",
+    kicker: "The Receipts Desk",
+    title: "Milwaukee County Committee \"Just Voted 3-0\" to Demand a Children's Hospital Resume \"the Surgical and Chemical Castration of Children,\" Account Announces; the Vote, Records Show, Was a Week Ago and 3-0 With an Abstention, the Resolution Only Asks, the County Cannot Compel the Hospital, the Paused Care Is Medication Only, and Tomorrow's Meeting Is Another Committee \u2014 Not the Full Board",
+    excerpt: "Libs of TikTok says a Milwaukee County committee \"just voted 3-0\" to demand Children's Wisconsin resume \"surgical and chemical castration.\" The vote was a week ago, 3-0 with an abstention; the resolution only asks; the county cannot compel; the paused care is medication only.",
+    author: "Chip Hollister",
+    date: "December 10, 2026",
+    art: "art-navy",
+    glyph: "\u{2696}",
+    tags: ["libs of tiktok", "fact check"],
+    sample: false
+  },
+  {
     slug: "trump-no-inflation-deflation",
     kicker: "The Receipts Desk",
     title: "\"There Is No Real Inflation, There Is Deflation,\" the President Announces; the Labor Department's Ledger, Released This Morning, Finds Prices Up 3.7% in a Year, and His Own Fed Raised Rates Wednesday to Fight the Inflation That Isn't There",

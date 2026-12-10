@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 10, 2026",
+    claim: "\"The Milwaukee County Committee just voted 3-0 to recommend a resolution which demands that Children's Wisconsin hospital RESUME the surgical and chemical castration of CHILDREN. This resolution will now go before the FULL county board tomorrow for an adoption vote.\"",
+    context: "Posted on X by Libs of TikTok on December 10, 2026, about Milwaukee County Resolution 26-605, which asks Children's Wisconsin to resume pediatric gender-affirming care.",
+    reality: "The committee vote was on December 3, 2026 \u2014 a week before the post \u2014 and was 3-0-1, with Supervisor Martin abstaining and Supervisor Vincent excused. The resolution requests that the hospital resume care; the County Board has no authority to compel the private health system to do anything. The care Children's Wisconsin paused in January 2026 was medication only \u2014 puberty blockers and hormone therapy, in the hospital's own words \"gender-affirming pharmacologic care\" \u2014 not surgery. And the resolution's next step is not the full County Board \"tomorrow\": it goes to a second committee, Intergovernmental Relations, on December 11, with the full Board scheduled to meet December 17 and no agenda yet confirming a vote. This is Libs of TikTok's 13th entry on the Lie Counter.",
+    sources: [
+      { label: "Milwaukee County \u2014 Resolution 26-605 record", url: "https://county.milwaukee.gov" },
+      { label: "Children's Wisconsin \u2014 gender health care statement", url: "https://childrenswi.org" }
+    ]
+  },
+  {
     who: "Donald Trump",
     date: "December 10, 2026",
     claim: "\"THERE IS NO REAL INFLATION, THERE IS DEFLATION.\" (Truth Social, December 6, 2026.) Follow-up version: \"There is no Inflation and, even if there is, we shouldn't stifle our Growth.\"",
