@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "whitehouse-murder-rate-125-years",
+    kicker: "The Receipts Desk",
+    title: "\"The Lowest Murder Rate in 125 Years,\" the White House Announces; the FBI's Ledger Starts in 1936, Its 2025 Rate of 4.1 Ties 1955 and 1956 Rather Than Beating Them, and the Decline Being Claimed Began in 2022",
+    excerpt: "The White House claims \"the lowest murder rate in 125 years.\" The FBI's ledger starts in 1936, its 2025 rate of 4.1 ties 1955 and 1956 rather than beating them, and the decline being claimed began in 2022.",
+    author: "Biff Carrington",
+    date: "December 10, 2026",
+    art: "art-navy",
+    glyph: "\u{1F4CA}",
+    tags: ["donald trump", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-mamdani-family-colonizer-uganda",
     kicker: "The History Desk",
     title: "Forum Discovers Mamdani's Family Were \"the Literal Colonizer\" Who \"Used to OWN the Ugandans\"; Uganda's Colonizer Was Britain, and Mamdani's Father Was Expelled From Uganda in 1972 With $120 and 485 Pounds of Belongings",

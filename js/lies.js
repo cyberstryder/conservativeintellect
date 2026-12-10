@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Donald Trump",
+    date: "December 10, 2026",
+    claim: "\"The lowest murder rate in 125 years\" \u2014 posted by the official White House account as part of \"After four years of lawlessness and out-of-control crime under Biden, President Donald J. Trump is delivering\u2026 LAW & ORDER IS BACK.\" The president's own spoken version (December 1, 2026): \"we have the lowest number of murders we've had in 125 years.\"",
+    context: "Posted on X by @WhiteHouse on December 10, 2026, repeating a claim the president made at a November 20, 2026 news conference and a December 1, 2026 bilateral meeting, citing no source in the post.",
+    reality: "The FBI's 2025 report puts the murder rate at 4.1 per 100,000 \u2014 tied with 1955 and 1956 for the lowest since its national estimates began in 1936, a 75-year low on a 90-year series. The FBI has no data reaching 1901, so a 125-year comparison cannot be made from the federal record, and the rate ties the old record rather than beating it. The number of murders in 2025 was roughly 14,000 (BJS: 14,660 victims), about double 1955's roughly 7,000. And the decline the post frames against \"four years of lawlessness\" under Biden began in 2022: murders fell 14.9 percent in 2024, while the largest one-year increase on record, roughly 30 percent, came in 2020.",
+    sources: [
+      { label: "FBI 2025 crime report", url: "https://www.fbi.gov" },
+      { label: "Bureau of Justice Statistics", url: "https://bjs.ojp.gov" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 9, 2026",
     claim: "\"Washington Governor Bob Ferguson (D) just signed an executive order BANNING Customs and Border Protection from accessing state driver license and vehicle databases for immigration enforcement. This also restricts CBP access at airports and the border.\"",
