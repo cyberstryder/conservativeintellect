@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-mamdani-never-worked-musk-taxes",
+    kicker: "The R\u00E9sum\u00E9 Desk",
+    title: "Mamdani \"Has Never Worked a Day in His Life,\" Forum Rules; the Mayor's Record Shows Two Years of Foreclosure Counseling and Five Years in the Assembly \u2014 and Musk's Record Tax Year Wouldn't Cover the Five Smallest States",
+    excerpt: "A top r/Conservative thread says Mamdani \"has never worked a day in his life\" and Musk paid \"more taxes than 15 states combined.\" The record shows two years of foreclosure counseling and five years in the Assembly \u2014 and Musk's record $11B tax year wouldn't cover the five smallest states.",
+    author: "Chip Hollister",
+    date: "December 10, 2026",
+    art: "art-amber",
+    glyph: "\u{1F4BC}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "whitehouse-murder-rate-125-years",
     kicker: "The Receipts Desk",
     title: "\"The Lowest Murder Rate in 125 Years,\" the White House Announces; the Real Record Needed No Inflation \u2014 a Rate Tying 1955, the Steepest Drop on Record, and a Decline That Began in 2022 and Steepened in 2025",
