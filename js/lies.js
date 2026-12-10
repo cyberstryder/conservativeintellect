@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 10, 2026",
+    claim: "\"Bill Gates REFUSES to answer questions after Elon Musk called USAID a 'Bill Gates Slush Fund' then claims his foundation has never received taxpayer money. USAID awarded $170+ BILLION in direct or pass-through grants to 621 different Gates Foundation grantees or partners.\" \u2014 presented as a contradiction of Gates's statement that his foundation never received taxpayer money.",
+    context: "Posted on X by Benny Johnson on December 10, 2026, two days after Gates's December 8 Capitol Hill exchange with Fox News Digital, recycling the $170-plus billion figure from Mike Benz's December 5\u20136 table.",
+    reality: "The figure is Benz's sum of all USAID grants from fiscal years 2000 through 2026 ($173,704,380,773.42) to 621 organizations that had at any point received a Gates Foundation grant \u2014 and Benz himself states USAID made no direct grants to the Gates Foundation, so the table does not contradict Gates's statement. Any grant qualifies an organization at full value: Palladium's $349,980 foundation grant (December 2017) enrolls its $1.12 billion in USAID awards. More than half the total ($92.9 billion) went to the World Bank, the World Food Programme, the Global Fund and Gavi; the World Bank's $38.96 billion includes $30.2 billion USAID provided in 2022\u20132024 for Ukraine's budget \u2014 pensions, salaries and displaced-person payments appropriated by Congress. And Gates did answer the taxpayer-money question, directly, on December 8 (\"Our foundation has never gotten [any] taxpayer money\"); the question he declined (\"not today\") was the \"slush fund\" characterization. This is Benny Johnson's 13th entry on the Lie Counter.",
+    sources: [
+      { label: "Mike Benz's USAID/Gates table (Dec 5\u20136, 2026)", url: "https://x.com" },
+      { label: "GAO \u2014 Ukraine assistance", url: "https://www.gao.gov" },
+      { label: "Fox News Digital \u2014 Gates, Dec 8, 2026", url: "https://www.foxnews.com" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 10, 2026",
     claim: "\"Trump just signed an executive order pushing every state to adopt: 30 YEARS minimum for drive-bys, armed robbery, carjacking and home invasions; life without parole on the third felony; no bail for repeat felons; violent teens tried as adults; fines for soft-on-crime.\"",

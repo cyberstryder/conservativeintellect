@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-gates-170-billion-pass-through",
+    kicker: "The Receipts Desk",
+    title: "\"Bill Gates Claims His Foundation Has Never Received Taxpayer Money,\" Account Announces, Beside a $170 Billion Figure; the Figure's Own Author Concedes USAID Made No Direct Grants to the Foundation \u2014 the Table Counts a Quarter-Century of USAID Grants to 621 Organizations That Ever Took a Gates Grant, Including $30 Billion for Ukrainian Pensions and Salaries",
+    excerpt: "Benny Johnson sets Gates's \"never received taxpayer money\" against a $170 billion figure \u2014 whose own author concedes USAID made no direct grants to the foundation. The table counts 26 years of USAID grants to 621 organizations that ever took a Gates grant, including $30B for Ukraine's budget.",
+    author: "Chip Hollister",
+    date: "December 10, 2026",
+    art: "art-teal",
+    glyph: "\u{1F4B0}",
+    tags: ["benny johnson", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-eo-model-legislation-states",
     kicker: "The Receipts Desk",
     title: "Trump \"Just Signed an Executive Order Pushing Every State to Adopt\" 30-Year Minimums and No Bail, Account Announces; the Order, Its Own Text Shows, Directs the Attorney General to Draft a Model Bill Within 45 Days for \"Every Willing Governor\" \u2014 and Imposes No Penalty in Any State",
