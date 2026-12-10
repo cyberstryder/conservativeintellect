@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-pelosi-khanna-stock-vote",
+    kicker: "The Receipts Desk",
+    title: "\"125 Democrats Just Voted Against Banning Members of Congress From Trading Stock,\" Account Announces, Naming Pelosi and Khanna; the Bill They Voted Against Bans Only New Purchases, Lets Members Keep and Sell Everything They Own \u2014 and Passed Anyway, 296 to 126, While Khanna Had Voted for a Broader Ban Seven Minutes Earlier",
+    excerpt: "\"125 Democrats voted against banning stock trading,\" Libs of TikTok announces. The bill bans only new purchases and lets members keep and sell their portfolios \u2014 and it passed anyway, 296\u2013126, while Khanna had voted for a broader ban seven minutes earlier.",
+    author: "Biff Carrington",
+    date: "December 10, 2026",
+    art: "art-slate",
+    glyph: "\u{1F4C8}",
+    tags: ["libs of tiktok", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-mamdani-never-worked-musk-taxes",
     kicker: "The R\u00E9sum\u00E9 Desk",
     title: "Mamdani \"Has Never Worked a Day in His Life,\" Forum Rules; the Mayor's Record Shows Two Years of Foreclosure Counseling and Five Years in the Assembly \u2014 and Musk's Record Tax Year Wouldn't Cover the Five Smallest States",
