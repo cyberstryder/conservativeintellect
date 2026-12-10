@@ -17,6 +17,17 @@ const LIES = [
   {
     who: "Libs of TikTok",
     date: "December 10, 2026",
+    claim: "\"Trump just signed an executive order pushing every state to adopt: 30 YEARS minimum for drive-bys, armed robbery, carjacking and home invasions; life without parole on the third felony; no bail for repeat felons; violent teens tried as adults; fines for soft-on-crime.\"",
+    context: "Posted on X by Libs of TikTok on December 10, 2026, about the executive order \"Establishing the National Compact to Defeat Violent Crime,\" signed the same day.",
+    reality: "The order imposes none of those penalties in any state. It directs the Attorney General to develop model state legislation within 45 days and to work with \"every willing Governor and State legislature\" to enact it; the compact is expressly an arrangement with each participating state individually, and the order states it creates no enforceable right or benefit. Its provisions are also narrower than the post's list: pretrial detention only for people charged with serious offenses who have multiple prior felony convictions, \"subject to constitutionally required judicial findings and procedural safeguards\"; life without parole only for a third serious felony arising from a separate criminal incident; and \"substantial civil penalties\" only against officials and judges who knowingly engage in excessive leniency \u2014 all of it only in model legislation a state would still have to pass. This is Libs of TikTok's 12th entry on the Lie Counter.",
+    sources: [
+      { label: "Executive order text \u2014 whitehouse.gov", url: "https://www.whitehouse.gov" },
+      { label: "Reuters", url: "https://www.reuters.com" }
+    ]
+  },
+  {
+    who: "Libs of TikTok",
+    date: "December 10, 2026",
     claim: "\"125 Democrats just voted against banning members of Congress from trading stock. Big stock traders Nancy Pelosi and Ro Khanna, who are experts at beating the markets time and time again, voted no.\"",
     context: "Posted on X by Libs of TikTok on December 10, 2026, about the December 9, 2026 House votes on congressional stock-trading legislation.",
     reality: "The 125 Democratic no votes were cast against Rep. Bryan Steil's Stop Insider Trading Act \u2014 a bill that bans only new purchases of individual stocks and expressly lets members keep and sell everything they already own. Democratic leaders said they voted no because the bill \"actually puts into law the ability of members of Congress to continue to hold stock and trade stock,\" and promised a comprehensive ban with divestment in January. The bill passed anyway, 296\u2013126. And one of the two lawmakers the post names, Ro Khanna, had voted yea seven minutes earlier (Roll Call 345, 5:42 PM) on Rep. Luna's broader Banning Congressional, Presidential and Judicial Stock Trading Act, which failed 242\u2013177 for want of two-thirds. Pelosi voted no on both bills. Khanna-linked accounts do account for more than half of House Democrats' stock transactions in a recent Georgetown analysis \u2014 trades he says are made by trusts he does not control \u2014 but his votes that afternoon were for the broader ban and against the bill that preserves trading in existing portfolios, the opposite of the motive the post assigns.",

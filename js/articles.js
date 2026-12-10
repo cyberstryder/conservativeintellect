@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-eo-model-legislation-states",
+    kicker: "The Receipts Desk",
+    title: "Trump \"Just Signed an Executive Order Pushing Every State to Adopt\" 30-Year Minimums and No Bail, Account Announces; the Order, Its Own Text Shows, Directs the Attorney General to Draft a Model Bill Within 45 Days for \"Every Willing Governor\" \u2014 and Imposes No Penalty in Any State",
+    excerpt: "\"HUGE: Trump just signed an executive order pushing every state to adopt\" 30-year minimums and no bail, Libs of TikTok announces. The order directs the Attorney General to draft a model bill within 45 days for \"every willing Governor\" \u2014 and imposes no penalty in any state.",
+    author: "Chip Hollister",
+    date: "December 10, 2026",
+    art: "art-navy",
+    glyph: "\u{2696}",
+    tags: ["libs of tiktok", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-pelosi-khanna-stock-vote",
     kicker: "The Receipts Desk",
     title: "\"125 Democrats Just Voted Against Banning Members of Congress From Trading Stock,\" Account Announces, Naming Pelosi and Khanna; the Bill They Voted Against Bans Only New Purchases, Lets Members Keep and Sell Everything They Own \u2014 and Passed Anyway, 296 to 126, While Khanna Had Voted for a Broader Ban Seven Minutes Earlier",
