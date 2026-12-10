@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-michelle-obama-criminals-quote",
+    kicker: "The Receipts Desk",
+    title: "\"Michelle Obama Is Making Excuses for Criminals Now,\" Benny Johnson Announces, Quoting Her Saying \"This Country Is Not Mine\"; the Transcript Shows Her Voicing a Kid From an Under-Invested Community \u2014 in an Argument That Giving Kids a Stake Means \"They Don't Have to Break It, Because They Own It\" \u2014 in a Passage That Never Mentions Immigration",
+    excerpt: "Benny Johnson quotes Michelle Obama \u2014 \"This country is not mine\" \u2014 as making excuses for criminals. The transcript shows her voicing a kid from an under-invested community, inside an argument that giving kids a stake means \"they don't have to break it, because they own it.\"",
+    author: "Chip Hollister",
+    date: "December 10, 2026",
+    art: "art-violet",
+    glyph: "\u{1F3A4}",
+    tags: ["benny johnson", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-gates-170-billion-pass-through",
     kicker: "The Receipts Desk",
     title: "\"Bill Gates Claims His Foundation Has Never Received Taxpayer Money,\" Account Announces, Beside a $170 Billion Figure; the Figure's Own Author Concedes USAID Made No Direct Grants to the Foundation \u2014 the Table Counts a Quarter-Century of USAID Grants to 621 Organizations That Ever Took a Gates Grant, Including $30 Billion for Ukrainian Pensions and Salaries",
