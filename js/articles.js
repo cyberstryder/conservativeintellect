@@ -23,8 +23,8 @@ const ARTICLES = [
   {
     slug: "whitehouse-murder-rate-125-years",
     kicker: "The Receipts Desk",
-    title: "\"The Lowest Murder Rate in 125 Years,\" the White House Announces; the FBI's Ledger Starts in 1936, Its 2025 Rate of 4.1 Ties 1955 and 1956 Rather Than Beating Them, and the Decline Being Claimed Began in 2022",
-    excerpt: "The White House claims \"the lowest murder rate in 125 years.\" The FBI's ledger starts in 1936, its 2025 rate of 4.1 ties 1955 and 1956 rather than beating them, and the decline being claimed began in 2022.",
+    title: "\"The Lowest Murder Rate in 125 Years,\" the White House Announces; the Real Record Needed No Inflation \u2014 a Rate Tying 1955, the Steepest Drop on Record, and a Decline That Began in 2022 and Steepened in 2025",
+    excerpt: "The White House claims \"the lowest murder rate in 125 years.\" The real record needed no inflation: a rate tying 1955, the steepest drop on record in 2025, and a decline that began in 2022 and steepened in 2025.",
     author: "Biff Carrington",
     date: "December 10, 2026",
     art: "art-navy",
