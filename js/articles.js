@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-mamdani-family-colonizer-uganda",
+    kicker: "The History Desk",
+    title: "Forum Discovers Mamdani's Family Were \"the Literal Colonizer\" Who \"Used to OWN the Ugandans\"; Uganda's Colonizer Was Britain, and Mamdani's Father Was Expelled From Uganda in 1972 With $120 and 485 Pounds of Belongings",
+    excerpt: "A r/Conservative commenter says Mamdani's family were \"the literal colonizer\" who \"used to OWN the Ugandans.\" Uganda's colonizer was Britain \u2014 and Mamdani's father was expelled in 1972 with $120 and 485 pounds of belongings.",
+    author: "Biff Carrington",
+    date: "December 9, 2026",
+    art: "art-red",
+    glyph: "\u{2696}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-interest-largest-line-item",
     kicker: "The Ledger Desk",
     title: "Interest on the Debt Is \"Now the Single Highest Line Item\" in the Federal Budget, Forum Announces; the Treasury's Own Ledger Has It Fourth \u2014 $610 Billion Behind Social Security",
