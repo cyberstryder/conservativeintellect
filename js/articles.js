@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "trump-no-inflation-deflation",
+    kicker: "The Receipts Desk",
+    title: "\"There Is No Real Inflation, There Is Deflation,\" the President Announces; the Labor Department's Ledger, Released This Morning, Finds Prices Up 3.7% in a Year, and His Own Fed Raised Rates Wednesday to Fight the Inflation That Isn't There",
+    excerpt: "Trump declares \"THERE IS NO REAL INFLATION, THERE IS DEFLATION.\" The BLS's November CPI, released the same morning, finds prices up 3.7% in a year \u2014 and his own Fed raised rates Wednesday to fight the inflation that isn't there.",
+    author: "Chip Hollister",
+    date: "December 10, 2026",
+    art: "art-amber",
+    glyph: "\u{1F4B0}",
+    tags: ["donald trump", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-michelle-obama-criminals-quote",
     kicker: "The Receipts Desk",
     title: "\"Michelle Obama Is Making Excuses for Criminals Now,\" Benny Johnson Announces, Quoting Her Saying \"This Country Is Not Mine\"; the Transcript Shows Her Voicing a Kid From an Under-Invested Community \u2014 in an Argument That Giving Kids a Stake Means \"They Don't Have to Break It, Because They Own It\" \u2014 in a Passage That Never Mentions Immigration",

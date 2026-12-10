@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Donald Trump",
+    date: "December 10, 2026",
+    claim: "\"THERE IS NO REAL INFLATION, THERE IS DEFLATION.\" (Truth Social, December 6, 2026.) Follow-up version: \"There is no Inflation and, even if there is, we shouldn't stifle our Growth.\"",
+    context: "Posted by President Trump on Truth Social on December 6, 2026, in an all-caps demand that the Federal Reserve make a \"giant\" rate cut ahead of its December 8\u20139 policy meeting; surfaced via the top r/Conservative thread of December 10, 2026 (787 upvotes) linking HuffPost's report.",
+    reality: "Inflation is running at 3.7 percent year over year on the BLS's November CPI (released December 10, 2026), with core prices up 2.9 percent over the year and rising 0.2 percent in the month; the Fed's preferred core PCE gauge rose 3.3 percent in October, its fastest pace in three years. Fed Chair Kevin Warsh, Trump's own appointee, said October 29 that \"inflation is too high,\" and on December 9 the Fed raised rates a quarter point to 4.00\u20134.25 percent to fight it. November's headline index did dip 0.1 percent on the month on falling gasoline prices, and inflation is down from its June 2022 peak of 7 percent on the Fed's measure \u2014 but a one-month, gasoline-driven dip against a price level 3.7 percent higher than a year ago is not deflation, which is a sustained fall in the overall price level. This is Donald Trump's 6th entry on the Lie Counter.",
+    sources: [
+      { label: "BLS \u2014 Consumer Price Index, November 2026", url: "https://www.bls.gov" },
+      { label: "Associated Press \u2014 fact check", url: "https://apnews.com" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "December 10, 2026",
     claim: "\"Michelle Obama is making excuses for criminals now: 'Why wouldn't I break down your house or rob you or try to take your car? Because I don't own any of this\u2026 This country is not mine.' This is exactly why we shouldn't mass import third-worlders into our communities.\"",
