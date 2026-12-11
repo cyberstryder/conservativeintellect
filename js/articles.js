@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-nyc-violent-offenders-kids",
+    kicker: "The Receipts Desk",
+    title: "Share of NYC \"Violent Offenders\" Who Are Kids \"More Than Doubled,\" Account Announces, Citing 9.8% in 2018 and 23.3% in 2025; the City's Own Report Shows Those Figures Cover Only Murder, Attempted Murder and First-Degree Assault Arrests \u2014 for Violent Felonies in General the Youth Share Fell, and the Report's Headline Finding Is That It Did Not Change at All",
+    excerpt: "Libs of TikTok says kids' share of NYC violent offenders \"more than doubled,\" 9.8% to 23.3%. Those figures cover only murder, attempted murder and first-degree assault arrests; for violent felonies generally the youth share fell, and the report's headline finding is no change.",
+    author: "Biff Carrington",
+    date: "December 10, 2026",
+    art: "art-red",
+    glyph: "\u{1F4CA}",
+    tags: ["libs of tiktok", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-milwaukee-childrens-wisconsin",
     kicker: "The Receipts Desk",
     title: "Milwaukee County Committee \"Just Voted 3-0\" to Demand a Children's Hospital Resume \"the Surgical and Chemical Castration of Children,\" Account Announces; the Vote, Records Show, Was a Week Ago and 3-0 With an Abstention, the Resolution Only Asks, the County Cannot Compel the Hospital, the Paused Care Is Medication Only, and Tomorrow's Meeting Is Another Committee \u2014 Not the Full Board",

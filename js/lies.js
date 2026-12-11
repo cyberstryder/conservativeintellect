@@ -17,6 +17,16 @@ const LIES = [
   {
     who: "Libs of TikTok",
     date: "December 10, 2026",
+    claim: "\"The percentage of violent offenders in NYC being kids more than DOUBLED in just the last few years. 2018: 9.8% 2025: 23.3%\"",
+    context: "Posted on X by Libs of TikTok on December 10, 2026, citing figures from the NYC Mayor's Office of Criminal Justice report \"NYC Youth Crime in Context,\" and concluding that the kids in question should be tried as adults with mandatory minimum sentences.",
+    reality: "The 9.8% and 23.3% figures are the under-18 share of arrests in the report's narrow \"Serious VFO\" subset only \u2014 assault in the first degree, murder, and attempted murder. For violent felony offenses generally, the under-18 share of arrests declined from 11.9% in 2018 to 10.9% in 2024 (12.5% at mid-year 2025), juveniles were 6.5% of all felony arrests in 2024 against 6.8% in 2018, and the report's headline finding is that the youth share of felony and violent felony arrests was the same in 2024 as in 2018. The figures are arrest shares, not \"offenders,\" and 23.3% is a mid-year 2025 snapshot, not the full year. The rise inside the narrow subset is real \u2014 under-18 Serious VFO arrests rose from 135 in 2018 to 328 in 2024 \u2014 but that is not the claim the post made. This is Libs of TikTok's 14th entry on the Lie Counter.",
+    sources: [
+      { label: "NYC Mayor's Office of Criminal Justice \u2014 NYC Youth Crime in Context", url: "https://www.nyc.gov" }
+    ]
+  },
+  {
+    who: "Libs of TikTok",
+    date: "December 10, 2026",
     claim: "\"The Milwaukee County Committee just voted 3-0 to recommend a resolution which demands that Children's Wisconsin hospital RESUME the surgical and chemical castration of CHILDREN. This resolution will now go before the FULL county board tomorrow for an adoption vote.\"",
     context: "Posted on X by Libs of TikTok on December 10, 2026, about Milwaukee County Resolution 26-605, which asks Children's Wisconsin to resume pediatric gender-affirming care.",
     reality: "The committee vote was on December 3, 2026 \u2014 a week before the post \u2014 and was 3-0-1, with Supervisor Martin abstaining and Supervisor Vincent excused. The resolution requests that the hospital resume care; the County Board has no authority to compel the private health system to do anything. The care Children's Wisconsin paused in January 2026 was medication only \u2014 puberty blockers and hormone therapy, in the hospital's own words \"gender-affirming pharmacologic care\" \u2014 not surgery. And the resolution's next step is not the full County Board \"tomorrow\": it goes to a second committee, Intergovernmental Relations, on December 11, with the full Board scheduled to meet December 17 and no agenda yet confirming a vote. This is Libs of TikTok's 13th entry on the Lie Counter.",
