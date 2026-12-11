@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "loomer-every-mosque-weapons-training",
+    kicker: "The Receipts Desk",
+    title: "\"Every Single Mosque in America Is Doing Weapons Training,\" Laura Loomer Announces, Two and a Half Hours After a Gunman Attacked One; the United States Has 2,769 Mosques, Her Evidence Is Screenshots From One Center's Instagram, and the Only Gun in the Day's Reporting at That Center Belonged to the Security Guard Who Shot the Attacker",
+    excerpt: "Loomer says every Muslim lawmaker wants to ban the Second Amendment and every mosque in America does weapons training. There are four Muslim members of Congress and none has moved against the amendment; there are 2,769 U.S. mosques, and the one in her example was attacked today \u2014 the only gun in the reporting was its guard's.",
+    author: "Biff Carrington",
+    date: "December 11, 2026",
+    art: "art-red",
+    glyph: "\u{1F52B}",
+    tags: ["laura loomer", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-uk-banned-guns-crossbows-whistle",
     kicker: "The Ledger Desk",
     title: "Britain \"Banned Guns\" and \"Crossbows Are Banned,\" Forum Explains; 510,717 Britons Hold Gun Certificates, a Crossbow Needs No Licence at All, and the Crossbow Ban Is Still a Public Consultation",

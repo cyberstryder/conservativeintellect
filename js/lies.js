@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Laura Loomer",
+    date: "December 11, 2026",
+    claim: "\"Every Muslim lawmaker in America wants to take away your guns and ban the Second Amendment,\" and \"every single mosque in America is doing weapons training,\" concluding that \"Muslims want themselves to be the only people in America with protection.\"",
+    context: "Posted on X, December 11, 2026, at 3:48 p.m. CT \u2014 roughly two and a half hours after a gunman attacked the Milwaukee Islamic Dawah Center during Friday prayer, killing one person and injuring another before dying himself (302 likes, 109 reposts, 12,985 impressions at direct API read). Her stated basis for the mosque claim, in her own earlier posts that day, was screenshots from that one center's Instagram.",
+    reality: "There are four Muslim members of Congress \u2014 Reps. Carson, Omar, Tlaib and Simon \u2014 and while all four support gun-control measures (Tlaib has called to \"ban assault rifles like AR-15s\" and expand background checks; Omar, Simon and Tlaib co-sponsored a bill barring defense contractors from selling military-grade assault weapons to civilians), none has introduced or co-sponsored a constitutional amendment to repeal the Second Amendment, the only way to \"ban\" it, and none has proposed confiscating Americans' guns generally. The U.S. Mosque Survey 2020 counted 2,769 mosques in the United States; no news organization reporting the Milwaukee shooting (AP, Reuters, CNN, USA Today, WISN) has reported weapons training at the Dawah Center or any other mosque, and the only firearm the day's reporting places in the center's defense belonged to its armed security guard, who shot the man in fatigues who tried to enter \u2014 the center was the attack's target, not its source. Loomer's November 2026 claim that mosques nationwide were stockpiling military weapons was likewise found by The Crosscheck (Nov. 15, 2026) to have no supporting investigation, court record, or verified news report. This is Laura Loomer's 6th entry on the Lie Counter.",
+    sources: [
+      { label: "U.S. Mosque Survey 2020", url: "https://www.ispu.org" },
+      { label: "Associated Press \u2014 Milwaukee coverage", url: "https://apnews.com" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 11, 2026",
     claim: "Sen. Mark Kelly was punished \"after he told troops to ignore orders from President Trump and Pete Hegseth.\"",
