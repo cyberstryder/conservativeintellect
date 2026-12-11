@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Donald Trump",
+    date: "December 10, 2026",
+    claim: "\"Two percent of the population commits 90% of the crime. In a study of the prison population of 34 states, there were more inmates with OVER 30 arrests, than there were inmates with just ONE arrest.\" \u2014 posted by the official White House account. The president's own spoken versions (2026): \"Two percent of the people create 91 percent of the crime\" (July speech); \"2% of the people create 90% of the crime\" (The Dan Bongino Show).",
+    context: "Posted on X by @WhiteHouse on December 10, 2026 (1,084 likes and 52,039 impressions at direct API read), repeating a claim the president has made in his own voice throughout 2026, citing no source in the post.",
+    reality: "The only source the White House has offered for the 2 percent figure is the Prison Policy Initiative's count of about 5.6 million people booked into local jails each year \u2014 a bookings count, not a measure of crime committed, whose authors published a September 15, 2026 rebuttal calling the claim bogus; 79 million Americans have a criminal record. The 34-state study is the BJS report on persons admitted to state prison in 2014 (369,200 people, median nine prior arrests, 77 percent with five or more), whose published prior-arrest distribution stops at \"5 or more\" and contains no \"over 30 arrests\" category \u2014 and which measures prison admissions' histories, not any population's share of all crime. Real concentration findings are narrower: about 6 percent of Wolfgang's Philadelphia cohort accounted for about half its arrests, and about 1 percent of Sweden's population accounted for 63.2 percent of its violent crime convictions. This is Donald Trump's 7th entry on the Lie Counter.",
+    sources: [
+      { label: "Prison Policy Initiative \u2014 Note to President Trump", url: "https://www.prisonpolicy.org" },
+      { label: "Bureau of Justice Statistics \u2014 2014 state prison admissions study", url: "https://bjs.ojp.gov" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 10, 2026",
     claim: "\"The percentage of violent offenders in NYC being kids more than DOUBLED in just the last few years. 2018: 9.8% 2025: 23.3%\"",

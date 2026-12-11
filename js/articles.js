@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "whitehouse-two-percent-crime",
+    kicker: "The Receipts Desk",
+    title: "\"Two Percent of the Population Commits 90% of the Crime,\" the White House Announces; the Only Source Ever Offered for the 2 Percent Is a Count of Jail Bookings Whose Own Authors Call the Claim Bogus, and the 34-State Study It Cites Has No \"Over 30 Arrests\" Category in It",
+    excerpt: "The White House says 2 percent of the population commits 90 percent of the crime. The 2 percent is the Prison Policy Initiative's jail-bookings count, which its own authors call bogus for this use, and the cited 34-state study has no \"over 30 arrests\" category in it.",
+    author: "Chip Hollister",
+    date: "December 10, 2026",
+    art: "art-navy",
+    glyph: "\u{1F4CA}",
+    tags: ["white house", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-nyc-violent-offenders-kids",
     kicker: "The Receipts Desk",
     title: "Share of NYC \"Violent Offenders\" Who Are Kids \"More Than Doubled,\" Account Announces, Citing 9.8% in 2018 and 23.3% in 2025; the City's Own Report Shows Those Figures Cover Only Murder, Attempted Murder and First-Degree Assault Arrests \u2014 for Violent Felonies in General the Youth Share Fell, and the Report's Headline Finding Is That It Did Not Change at All",
