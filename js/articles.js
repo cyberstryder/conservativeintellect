@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-notre-dame-upside-down-christ",
+    kicker: "Cathedral Desk",
+    title: "\"The New Stained-Glass Windows Feature Christ Crucified Upside Down,\" Broadcaster Announces of Notre-Dame; the Six Windows Unveiled December 7 Depict Pentecost \u2014 the Holy Spirit Descending on the Apostles \u2014 and Contain No Crucifixion at All, Though the Undamaged 19th-Century Glass They Replaced Really Was Removed Over a Unanimous Heritage Rejection",
+    excerpt: "Alex Jones says Notre-Dame's new stained-glass windows show Christ crucified upside down. The six windows unveiled December 7 depict Pentecost \u2014 the Holy Spirit descending on the apostles, Mary at the center. There is no crucifixion in them at all.",
+    author: "Chip Hollister",
+    date: "December 11, 2026",
+    art: "art-violet",
+    glyph: "\u{26EA}",
+    tags: ["alex jones", "fact check"],
+    sample: false
+  },
+  {
     slug: "whitehouse-two-percent-crime",
     kicker: "The Receipts Desk",
     title: "\"Two Percent of the Population Commits 90% of the Crime,\" the White House Announces; the Only Source Ever Offered for the 2 Percent Is a Count of Jail Bookings Whose Own Authors Call the Claim Bogus, and the 34-State Study It Cites Has No \"Over 30 Arrests\" Category in It",

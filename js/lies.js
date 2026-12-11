@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 11, 2026",
+    claim: "\"The new stained-glass windows feature Christ crucified upside down.\"",
+    context: "Posted on X, December 11, 2026, about the six new Claire Tabouret windows unveiled at Notre-Dame Cathedral on December 7, 2026.",
+    reality: "The six windows depict Pentecost \u2014 the Holy Spirit descending on the apostles, with the Virgin Mary at the center \u2014 as every published description of the unveiled works (Smithsonian Magazine, OSV News, the Catholic Herald) confirms. No crucifixion appears in them in any orientation. The post's companion claim is true and is credited in the article: the 19th-century Viollet-le-Duc windows the new glass replaced survived the 2019 fire largely undamaged and were removed over a unanimous rejection by France's National Commission for Heritage and Architecture and a petition of more than 355,000 signatures. This is Alex Jones's 15th entry on the Lie Counter.",
+    sources: [
+      { label: "Smithsonian Magazine \u2014 Notre-Dame's new windows", url: "https://www.smithsonianmag.com" },
+      { label: "OSV News \u2014 Notre-Dame windows", url: "https://www.osvnews.com" }
+    ]
+  },
+  {
     who: "Donald Trump",
     date: "December 10, 2026",
     claim: "\"Two percent of the population commits 90% of the crime. In a study of the prison population of 34 states, there were more inmates with OVER 30 arrests, than there were inmates with just ONE arrest.\" \u2014 posted by the official White House account. The president's own spoken versions (2026): \"Two percent of the people create 91 percent of the crime\" (July speech); \"2% of the people create 90% of the crime\" (The Dan Bongino Show).",
