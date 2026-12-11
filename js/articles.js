@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-michelle-obama-bar-exam",
+    kicker: "The Ledger Desk",
+    title: "Forum Explains Michelle Obama \"Failed the Illinois Bar Exam\" Back When You Could \"Bring a Stack of Law Books Into the Exam Room\"; the Board of Admissions Bans Books as Contraband, and She Was Admitted in 1989",
+    excerpt: "Michelle Obama did fail the Illinois bar on her first attempt \u2014 she wrote about it in Becoming. But the exam was never open-book (the Board of Admissions bans books as contraband), passing is 266 of 400 scaled points, not 95%, and she retook it, passed, and was admitted in 1989.",
+    author: "Chip Hollister",
+    date: "December 11, 2026",
+    art: "art-violet",
+    glyph: "\u{2696}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "loomer-every-mosque-weapons-training",
     kicker: "The Receipts Desk",
     title: "\"Every Single Mosque in America Is Doing Weapons Training,\" Laura Loomer Announces, Two and a Half Hours After a Gunman Attacked One; the United States Has 2,769 Mosques, Her Evidence Is Screenshots From One Center's Instagram, and the Only Gun in the Day's Reporting at That Center Belonged to the Security Guard Who Shot the Attacker",
