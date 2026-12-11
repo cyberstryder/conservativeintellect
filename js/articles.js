@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-uk-banned-guns-crossbows-whistle",
+    kicker: "The Ledger Desk",
+    title: "Britain \"Banned Guns\" and \"Crossbows Are Banned,\" Forum Explains; 510,717 Britons Hold Gun Certificates, a Crossbow Needs No Licence at All, and the Crossbow Ban Is Still a Public Consultation",
+    excerpt: "Britain did ban handguns in 1997 \u2014 and still has over 510,000 gun certificates covering about 1.96 million legal guns. Crossbows were never banned: adults need no licence, and the ban is still a consultation. Pepper spray is illegal \u2014 the whistle just isn't the only legal option left.",
+    author: "Chip Hollister",
+    date: "December 11, 2026",
+    art: "art-slate",
+    glyph: "\u{1F511}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-kelly-ignore-orders",
     kicker: "The Receipts Desk",
     title: "Sen. Kelly \"Told Troops to Ignore Orders From President Trump and Pete Hegseth,\" Account Announces; Kelly's Actual Line, on Tape, Was \"You Can Refuse Illegal Orders\" \u2014 and the Appeals Court That Ruled for Him Today Called That Message \"an Accurate Statement of Military Policy and the Law\" and Said the Contrary Account \"Mischaracterizes Kelly's Statements\"",
