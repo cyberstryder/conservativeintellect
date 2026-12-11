@@ -15,6 +15,16 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 11, 2026",
+    claim: "Sen. Mark Kelly was punished \"after he told troops to ignore orders from President Trump and Pete Hegseth.\"",
+    context: "Posted on X, December 11, 2026, reporting the D.C. Circuit's 2\u20131 decision that day in Kelly v. Hegseth (878 likes, 281 reposts, 30,264 impressions at direct API read).",
+    reality: "Kelly's line in the November 18, 2025 video was \"Our laws are clear. You can refuse illegal orders\" \u2014 repeated as \"You must refuse illegal orders\" and \"No one has to carry out orders that violate the law or our Constitution.\" The post deletes the qualifier \"illegal\" and substitutes a blanket instruction to ignore orders from two named men, which the video never contained. The very ruling the post reports rejects that characterization: Judge Pan's majority opinion holds the video's message is \"an accurate statement of military policy and the law,\" that Kelly's words were the opposite of counseling disobedience to lawful orders, and that the contrary position \"mischaracterizes Kelly's statements.\" Judge Henderson's dissent \u2014 that the video implicitly called for resistance to the president's orders \u2014 and the preliminary, appealable posture of the injunction are credited in the article; neither converts the implication argument into the quote the post published. This is Libs of TikTok's 15th entry on the Lie Counter.",
+    sources: [
+      { label: "D.C. Circuit \u2014 Kelly v. Hegseth, Dec 11, 2026", url: "https://www.cadc.uscourts.gov" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "December 11, 2026",
     claim: "\"Average rent for a two-bedroom apartment in Mamdani's New York just hit a new all-time high of $8,746 a month, up 18% from a year ago. Studios averaged $4,063 (+13%) and one-bedrooms hit $5,454 (+10%). Available listings dropped 21% year-over-year to 4,714.\"",

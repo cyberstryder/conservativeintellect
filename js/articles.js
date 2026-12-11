@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-kelly-ignore-orders",
+    kicker: "The Receipts Desk",
+    title: "Sen. Kelly \"Told Troops to Ignore Orders From President Trump and Pete Hegseth,\" Account Announces; Kelly's Actual Line, on Tape, Was \"You Can Refuse Illegal Orders\" \u2014 and the Appeals Court That Ruled for Him Today Called That Message \"an Accurate Statement of Military Policy and the Law\" and Said the Contrary Account \"Mischaracterizes Kelly's Statements\"",
+    excerpt: "Libs of TikTok says Sen. Kelly told troops to ignore orders from Trump and Hegseth. His line was \"You can refuse illegal orders\" \u2014 and the D.C. Circuit ruling she was reporting calls that message an accurate statement of military policy and the law.",
+    author: "Chip Hollister",
+    date: "December 11, 2026",
+    art: "art-navy",
+    glyph: "\u{2696}",
+    tags: ["libs of tiktok", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-canada-out-of-pocket-share",
     kicker: "The Ledger Desk",
     title: "\"Data Shows Canadians Pay More Out of Pocket Than Americans,\" Forum Announces; the OECD's Own Dollar Figures Are $1,108 a Person in Canada and $1,637 in the United States",
