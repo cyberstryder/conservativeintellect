@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-canada-out-of-pocket-share",
+    kicker: "The Ledger Desk",
+    title: "\"Data Shows Canadians Pay More Out of Pocket Than Americans,\" Forum Announces; the OECD's Own Dollar Figures Are $1,108 a Person in Canada and $1,637 in the United States",
+    excerpt: "A viral thread says Canadians pay more out of pocket for healthcare than Americans. OECD data says the reverse: $1,108 per person in Canada vs $1,637 in the U.S., and total spending of $7,301 vs $14,885. Americans pay more on every layer.",
+    author: "Biff Carrington",
+    date: "December 11, 2026",
+    art: "art-teal",
+    glyph: "\u{1F4B0}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-manhattan-rent-new-york",
     kicker: "New York Desk",
     title: "\"Average Rent for a Two-Bedroom Apartment in Mamdani's New York Just Hit a New All-Time High of $8,746,\" Announcer Reports; the Figure Is The Corcoran Report's Average for Manhattan Alone \u2014 the Citywide Median Two-Bedroom Asked $4,559 in November, and Even Manhattan's Own Median Was $6,300",
