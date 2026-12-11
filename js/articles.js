@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-manhattan-rent-new-york",
+    kicker: "New York Desk",
+    title: "\"Average Rent for a Two-Bedroom Apartment in Mamdani's New York Just Hit a New All-Time High of $8,746,\" Announcer Reports; the Figure Is The Corcoran Report's Average for Manhattan Alone \u2014 the Citywide Median Two-Bedroom Asked $4,559 in November, and Even Manhattan's Own Median Was $6,300",
+    excerpt: "Benny Johnson says a two-bedroom in \"Mamdani's New York\" averages $8,746 a month. Every figure is The Corcoran Report's average for Manhattan alone; citywide, the median two-bedroom asked $4,559 in November, and even Manhattan's own median was $6,300.",
+    author: "Biff Carrington",
+    date: "December 11, 2026",
+    art: "art-amber",
+    glyph: "\u{1F3E0}",
+    tags: ["benny johnson", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-notre-dame-upside-down-christ",
     kicker: "Cathedral Desk",
     title: "\"The New Stained-Glass Windows Feature Christ Crucified Upside Down,\" Broadcaster Announces of Notre-Dame; the Six Windows Unveiled December 7 Depict Pentecost \u2014 the Holy Spirit Descending on the Apostles \u2014 and Contain No Crucifixion at All, Though the Undamaged 19th-Century Glass They Replaced Really Was Removed Over a Unanimous Heritage Rejection",

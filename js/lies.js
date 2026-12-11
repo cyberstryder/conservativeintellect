@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 11, 2026",
+    claim: "\"Average rent for a two-bedroom apartment in Mamdani's New York just hit a new all-time high of $8,746 a month, up 18% from a year ago. Studios averaged $4,063 (+13%) and one-bedrooms hit $5,454 (+10%). Available listings dropped 21% year-over-year to 4,714.\"",
+    context: "Posted on X, December 11, 2026, with two attached photos: a portrait of Mayor Zohran Mamdani and a page of The Corcoran Report, November 2026, headed \"MANHATTAN | RENTAL MARKET.\"",
+    reality: "Every figure is The Corcoran Report's for Manhattan \u2014 one of the city's five boroughs \u2014 presented as the rent for \"New York.\" Citywide, RentReboot's December 2026 index (10,858 November listings across all five boroughs) puts the median two-bedroom asking rent at $4,559, the studio median at $3,662 and the one-bedroom median at $4,197; Apartments.com's December 2026 citywide average two-bedroom rent is $5,858. Even within Manhattan, the $8,746 is a luxury-skewed average: the Elliman Report's November 2026 median Manhattan two-bedroom rent was $6,300 (a record, +4.7%), with the luxury tier's $13,500 median pulling the average up. Manhattan's market is genuinely at record levels with the thinnest inventory since early 2022 \u2014 but that climb predates the mayor in the caption: the median first hit $5,000 in July 2025, inventory has fallen year over year every month since, and the +18% is measured from November 2025, when Mamdani was mayor-elect. This is Benny Johnson's 15th entry on the Lie Counter.",
+    sources: [
+      { label: "The Corcoran Report \u2014 Manhattan Rental Market, November 2026", url: "https://www.corcoran.com" },
+      { label: "Elliman Report \u2014 Manhattan Rentals, November 2026", url: "https://www.elliman.com" },
+      { label: "RentReboot \u2014 NYC Rent Index, December 2026", url: "https://rentrends.rentreboot.com" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 11, 2026",
     claim: "\"The new stained-glass windows feature Christ crucified upside down.\"",
