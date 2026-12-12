@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-all-swing-states-senate",
+    kicker: "The Ledger Desk",
+    title: "\"All the Swing States That Voted for Trump Voted for Democrats in the Senate,\" Forum Explains; Pennsylvania Elected a Republican, and Georgia and North Carolina Didn't Hold a Senate Race",
+    excerpt: "A highly-ranked r/Conservative comment says every swing state that voted for Trump in 2024 elected a Democratic senator to obstruct him. Pennsylvania elected a Republican, and Georgia and North Carolina didn't hold a Senate race at all.",
+    author: "Chip Hollister",
+    date: "December 12, 2026",
+    art: "art-slate",
+    glyph: "\u{1F4CA}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "loomer-el-sayed-refused-to-condemn",
     kicker: "The Receipts Desk",
     title: "Synagogue Attacker Was \"a Muslim Supporter\" of Abdul El-Sayed Who \"Refused to Condemn\" Him, Laura Loomer Announces; the FBI, Records Show, Called the Attacker Hezbollah-Inspired and Acting on His Family's Deaths in Lebanon, No Source Links Him to El-Sayed, and El-Sayed Condemned the Attack as \"Heinous\" Before Apologizing for Adding \"Hurt People Hurt People\"",
