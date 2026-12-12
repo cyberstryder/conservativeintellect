@@ -21,6 +21,30 @@
 
 const ARTICLES = [
   {
+    slug: "loomer-el-sayed-refused-to-condemn",
+    kicker: "The Receipts Desk",
+    title: "Synagogue Attacker Was \"a Muslim Supporter\" of Abdul El-Sayed Who \"Refused to Condemn\" Him, Laura Loomer Announces; the FBI, Records Show, Called the Attacker Hezbollah-Inspired and Acting on His Family's Deaths in Lebanon, No Source Links Him to El-Sayed, and El-Sayed Condemned the Attack as \"Heinous\" Before Apologizing for Adding \"Hurt People Hurt People\"",
+    excerpt: "Loomer says a Muslim supporter of Abdul El-Sayed rammed a truck into a Jewish day school and El-Sayed refused to condemn him. No record links the attacker to El-Sayed; the building is a synagogue; and El-Sayed condemned the attack as \"heinous\" \u2014 then apologized for the context he added.",
+    author: "Chip Hollister",
+    date: "December 11, 2026",
+    art: "art-navy",
+    glyph: "\u{2696}",
+    tags: ["laura loomer", "fact check"],
+    sample: false
+  },
+  {
+    slug: "catturd-kirk-gun-control-none",
+    kicker: "The Receipts Desk",
+    title: "\"When Charlie Kirk Was Shot, None of the Democrat Politicians Called for Gun Control,\" Catturd Announces; a Democrat Shouted \"Pass Some Gun Laws!\" During Kirk's Own Moment of Silence, AOC Took to the Capitol Steps the Same Day, and Even the Gun Industry's Own Trade Group Wrote the Calls Up",
+    excerpt: "Catturd says no Democrat called for gun control when Charlie Kirk was shot. That same evening, Rep. Hayes shouted \"Pass some gun laws!\" during the House moment of silence \u2014 and AOC, Warren, Moulton and Thompson all called for gun laws that day.",
+    author: "Chip Hollister",
+    date: "December 11, 2026",
+    art: "art-slate",
+    glyph: "\u{1F4DA}",
+    tags: ["catturd", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-michelle-obama-bar-exam",
     kicker: "The Ledger Desk",
     title: "Forum Explains Michelle Obama \"Failed the Illinois Bar Exam\" Back When You Could \"Bring a Stack of Law Books Into the Exam Room\"; the Board of Admissions Bans Books as Contraband, and She Was Admitted in 1989",
