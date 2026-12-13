@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 13, 2026",
+    claim: "\"The FBI raided Mar-a-Lago and four days later a judge unsealed the search warrant\u2026 But a judge ruled Ilhan Omar's search warrant will stay sealed to protect her \"privacy\"??\"",
+    context: "Posted on X, December 13, 2026, at 11:04 a.m. CT (2,739 likes, 541 reposts, 94 replies, 52,766 impressions at direct API read), contrasting the sealing of the Omar warrant records with the August 2022 unsealing of the Mar-a-Lago warrant.",
+    reality: "The judge's stated deciding reason was not Omar's privacy. In his 21-page opinion of December 11, 2026, Chief Judge James Boasberg called the prejudice to the government \"the weightiest factor in this case\" and wrote that \"[t]he active nature of the Government's investigation into Omar is therefore dispositive,\" repeating the holding that \"[t]he public enjoys no constitutional right to obtain warrant materials relating to an ongoing investigation.\" He described Omar's privacy interest as \"undoubtedly 'attenuated'\"; Omar never intervened in the case to object to disclosure, and the party that asked to keep the records sealed was the Trump Justice Department (December 3, 2026 filing), against applications by Judicial Watch, The New York Times, and 14 news organizations. Nor is the file simply sealed: Boasberg ordered 169 pages of filings released on November 23, 2026, and on December 11 ordered Attachment C \u2014 the search protocol \u2014 unsealed, writing that \"nobody \u2013 not even Omar herself \u2013 has a plausible privacy interest in it.\" What remains sealed is the 67-page probable-cause affidavit, the statutes under investigation, execution details, and the seized-property inventory. The Mar-a-Lago comparison also omits the operative distinction: the warrant and property receipt unsealed on August 12, 2022, four days after the search, were documents Trump's lawyers already held, unsealed at the DOJ's request after Trump announced the search himself; the Mar-a-Lago probable-cause affidavit \u2014 the equivalent of the document sealed in Omar's case \u2014 stayed sealed on the DOJ's ongoing-investigation rationale and was released, heavily redacted, on August 26, 2022, eighteen days after the search. The breadth of the Omar sealing is genuinely open to criticism \u2014 103 of the 169 released pages were fully redacted, and Boasberg conceded the public interest was \"powerful\" \u2014 but the reason the judge gave was the live investigation, not a privacy favor for Omar. This is Libs of TikTok's 16th entry on the Lie Counter.",
+    sources: [
+      { label: "Associated Press \u2014 Omar warrant filings", url: "https://apnews.com" },
+      { label: "USA Today \u2014 Omar search warrant coverage", url: "https://www.usatoday.com" },
+      { label: "Washington Times \u2014 Boasberg opinion, Dec 11", url: "https://www.washingtontimes.com" }
+    ]
+  },
+  {
     who: "Laura Loomer",
     date: "December 13, 2026",
     claim: "\"I hate to say it, but we have 100 million illegal aliens living in America and barely any of them have been deported.\"",

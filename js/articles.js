@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-omar-warrant-sealed-privacy",
+    kicker: "The Receipts Desk",
+    title: "Omar's Warrant \"Will Stay Sealed to Protect Her Privacy,\" Libs of TikTok Announces; the Judge Called the Ongoing Investigation \"Dispositive,\" Omar Never Asked for Anything, and the Mar-a-Lago Affidavit Stayed Sealed for 18 Days on the Same Rationale",
+    excerpt: "Libs of TikTok says Omar's search warrant 'will stay sealed to protect her privacy.' Judge Boasberg called the ongoing investigation 'dispositive' \u2014 Omar never asked for anything, and the Mar-a-Lago probable-cause affidavit stayed sealed 18 days on the same rationale.",
+    author: "Chip Hollister",
+    date: "December 13, 2026",
+    art: "art-navy",
+    glyph: "\u{2696}",
+    tags: ["libs of tiktok", "lie counter"],
+    sample: false
+  },
+  {
     slug: "reddit-mamdani-liang-not-a-crime",
     kicker: "The Receipts Desk",
     title: "\"Mamdani Says Jacky Liang's Subway Killing Was Not a Crime,\" Forum Announces; the Mayor Said \"Not a Hate Crime,\" the DA Agrees So Far, and the Killing Is Being Prosecuted as Murder",
