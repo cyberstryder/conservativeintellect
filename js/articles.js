@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-raman-homeless-five-dollars",
+    kicker: "The Receipts Desk",
+    title: "Mayor-Elect Raman \"Had the Homeless Vote for Her for $5,\" Forum Announces; the $5 Video Was About Her Opponent, the Woman in It Was Registered in Another City, Skid Row Voted for Bass, and Raman Won by 111,069 Votes",
+    excerpt: "A top r/Conservative comment says LA Mayor-Elect Nithya Raman 'had the homeless vote for her for $5.' The $5 video was about her opponent, the woman in it was registered in another city, Skid Row voted for Bass, and Raman won by 111,069 votes.",
+    author: "Chip Hollister",
+    date: "December 13, 2026",
+    art: "art-teal",
+    glyph: "\u{1F3D9}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-omar-warrant-sealed-privacy",
     kicker: "The Receipts Desk",
     title: "Omar's Warrant \"Will Stay Sealed to Protect Her Privacy,\" Libs of TikTok Announces; the Judge Called the Ongoing Investigation \"Dispositive,\" Omar Never Asked for Anything, and the Mar-a-Lago Affidavit Stayed Sealed for 18 Days on the Same Rationale",
