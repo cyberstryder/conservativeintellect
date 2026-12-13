@@ -16,6 +16,18 @@
 const LIES = [
   {
     who: "Laura Loomer",
+    date: "December 13, 2026",
+    claim: "\"I hate to say it, but we have 100 million illegal aliens living in America and barely any of them have been deported.\"",
+    context: "Posted on X, December 13, 2026, at 8:27 a.m. CT (404 likes, 101 reposts, 76 replies, 15,795 impressions at direct API read), in a post calling for the military to round up and mass deport unauthorized immigrants \"to restore sovereignty.\"",
+    reality: "No published estimate places the U.S. unauthorized population anywhere near 100 million. Pew Research Center estimated a record 14.0 million in 2023 (August 21, 2025), and the Congressional Research Service (IF11806, updated September 22, 2026) summarizes the 2024 estimates as ranging from 14.6 million (Center for Migration Studies) to 15.8 million (Migration Policy Institute), with the restriction-leaning Center for Immigration Studies at 13.5 million for 2026. The claim is impossible on its own terms: the Census Bureau's 2024 American Community Survey counted 50.2 million foreign-born residents in total \u2014 every immigrant of every status, including 25.8 million naturalized U.S. citizens \u2014 out of a total population of 340.1 million, so 100 million unauthorized immigrants would be roughly double everyone born abroad and 29.4% of the country. The unauthorized population is genuinely at a record high after the fastest two-year growth in Pew's series (up 3.5 million from 2021 to 2023), and that record is credited in the article; the other 84-plus million people in the claim do not exist in any source. This is Laura Loomer's 8th entry on the Lie Counter.",
+    sources: [
+      { label: "Pew Research Center \u2014 unauthorized population, Aug 2025", url: "https://www.pewresearch.org" },
+      { label: "Congressional Research Service IF11806", url: "https://www.congress.gov" },
+      { label: "U.S. Census Bureau \u2014 2024 ACS", url: "https://www.census.gov" }
+    ]
+  },
+  {
+    who: "Laura Loomer",
     date: "December 11, 2026",
     claim: "\"When a Muslim supporter of @AbdulElSayed rammed a car through a Jewish day school, Abdul refused to condemn the Islamic terrorist and said: 'Hurt people hurt people.'\"",
     context: "Posted on X, December 11, 2026, at 6:50 p.m. CT (734 likes, 270 reposts, 22,212 impressions at direct API read), reviving the March 12, 2026 attack on Temple Israel in West Bloomfield Township, Michigan, in which Ayman Mohamed Ghazali rammed a truck into the synagogue and died by suicide after exchanging fire with security guards.",

@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "loomer-100-million-illegal-aliens",
+    kicker: "The Receipts Desk",
+    title: "America Has \"100 Million Illegal Aliens,\" Laura Loomer Announces; the Census Bureau Counts 50.2 Million Foreign-Born Residents in Total \u2014 Citizens Included \u2014 and the Highest Published Estimate of the Unauthorized Population Is 15.8 Million",
+    excerpt: "Laura Loomer says 100 million illegal aliens live in America. The Census Bureau counted 50.2 million foreign-born residents in total \u2014 every immigrant of every status \u2014 and the highest published estimate of the unauthorized population is 15.8 million.",
+    author: "Biff Carrington",
+    date: "December 13, 2026",
+    art: "art-slate",
+    glyph: "\u{1F4CA}",
+    tags: ["laura loomer", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-j6-overall-not-violent",
     kicker: "The Ledger Desk",
     title: "January 6 \"Overall Was Not Violent,\" Forum Explains; 140 Officers Were Assaulted, 608 People Were Charged With Assaulting or Impeding Police, and 172 Pleaded Guilty to Assaulting Law Enforcement",
