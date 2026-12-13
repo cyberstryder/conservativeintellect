@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-j6-overall-not-violent",
+    kicker: "The Ledger Desk",
+    title: "January 6 \"Overall Was Not Violent,\" Forum Explains; 140 Officers Were Assaulted, 608 People Were Charged With Assaulting or Impeding Police, and 172 Pleaded Guilty to Assaulting Law Enforcement",
+    excerpt: "A highly-ranked r/Conservative comment says January 6 overall was not violent. The Justice Department record: about 140 officers assaulted, 608 people charged with assaulting or impeding police, 172 guilty pleas to assaulting law enforcement.",
+    author: "Biff Carrington",
+    date: "December 12, 2026",
+    art: "art-navy",
+    glyph: "\u{2696}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-all-swing-states-senate",
     kicker: "The Ledger Desk",
     title: "\"All the Swing States That Voted for Trump Voted for Democrats in the Senate,\" Forum Explains; Pennsylvania Elected a Republican, and Georgia and North Carolina Didn't Hold a Senate Race",
