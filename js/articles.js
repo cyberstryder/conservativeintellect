@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-mamdani-liang-not-a-crime",
+    kicker: "The Receipts Desk",
+    title: "\"Mamdani Says Jacky Liang's Subway Killing Was Not a Crime,\" Forum Announces; the Mayor Said \"Not a Hate Crime,\" the DA Agrees So Far, and the Killing Is Being Prosecuted as Murder",
+    excerpt: "An r/Conservative thread title says Mamdani called the Jacky Liang subway killing 'not a crime.' He said 'not a hate crime' \u2014 and the Brooklyn DA's assessment matches so far, while the killing is prosecuted as second-degree murder.",
+    author: "Chip Hollister",
+    date: "December 13, 2026",
+    art: "art-slate",
+    glyph: "\u{1F4DA}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-title-vii-men-too",
     kicker: "The Ledger Desk",
     title: "\"There Is Not a Legal Equivalent for Not Hiring Enough Men,\" Forum Explains; Title VII, a Unanimous Supreme Court, and the $1,025,000 Lawry's Paid for Not Hiring Men Beg to Differ",
