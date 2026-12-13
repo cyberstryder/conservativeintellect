@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-title-vii-men-too",
+    kicker: "The Ledger Desk",
+    title: "\"There Is Not a Legal Equivalent for Not Hiring Enough Men,\" Forum Explains; Title VII, a Unanimous Supreme Court, and the $1,025,000 Lawry's Paid for Not Hiring Men Beg to Differ",
+    excerpt: "A highly-ranked r/Conservative comment says there is no legal equivalent for not hiring enough men. Title VII protects men too \u2014 the Supreme Court said so unanimously in Ames v. Ohio (2025), and the EEOC won a $1,025,000 settlement from Lawry's for refusing to hire men.",
+    author: "Biff Carrington",
+    date: "December 13, 2026",
+    art: "art-slate",
+    glyph: "\u{1F4DA}",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "loomer-100-million-illegal-aliens",
     kicker: "The Receipts Desk",
     title: "America Has \"100 Million Illegal Aliens,\" Laura Loomer Announces; the Census Bureau Counts 50.2 Million Foreign-Born Residents in Total \u2014 Citizens Included \u2014 and the Highest Published Estimate of the Unauthorized Population Is 15.8 Million",
