@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 14, 2026",
+    claim: "\"Thousands Of Judges Caught In Encrypted Chats Working With Globalist-Funded NGO That Helped Them Rig Cases To Empower Fake Environmentalists!\" and \"Thousands Of Judges CAUGHT Having An Encrypted Chat, Funded Through USAID And Other NGO's Exposing Their SECRET Coordination To Lord Over Implementing The UN Agenda 2030!\"",
+    context: "Posted on X, December 14, 2026, at 11:28 a.m. CT (81 likes, 39 reposts, 17,154 impressions at direct API read) and again at 12:14 p.m. CT (42 likes, 12 reposts, 9,344 impressions), presenting the AAAS's proposed SciJustice program as a completed scandal in which thousands of judges were caught secretly coordinating to rig climate cases.",
+    reality: "The Washington Free Beacon's reporting, from internal documents obtained through public-records requests, establishes a proposal, not a practice: during 2026 the American Association for the Advancement of Science developed SciJustice, a program whose March slide deck pitched judges a \"rapid response service\" promising \"anonymous, secure consultations\" with \"complete confidentiality,\" reaching an April pilot design \u2014 with no consultation shown ever to have taken place. The judges named in the documents are a handful: Utah Court of Appeals Judge Kate Appleby, Colorado Supreme Court Justice Maria Berkenkotter (an email recipient), and Washington Supreme Court Justice Debra Stephens and New Mexico Supreme Court Justice C. Shannon Bacon, who called a pilot \"worth pursuing.\" The \"thousands of judges\" figure belongs to a different program \u2014 the Environmental Law Institute's Climate Judiciary Project, described as having \"trained\" thousands of judges \u2014 not to any encrypted chat. No case is identified as rigged, influenced, or consulted on. The pilot's documented funding ran through the National Judicial College, not USAID, and no document in the reporting mentions the UN Agenda 2030. AAAS has since said on the record that the program has been scaled back and that \"judges will not consult experts anonymously nor will the program tackle specific cases.\" The underlying proposal raised real ethics questions \u2014 anonymous, confidential, case-shaped advice to judges with no stated notice to litigants \u2014 and those questions are credited in the article; the caught-and-rigging thousands are not in the record. This is Alex Jones's 16th entry on the Lie Counter.",
+    sources: [
+      { label: "Washington Free Beacon \u2014 AAAS SciJustice reporting", url: "https://freebeacon.com" },
+      { label: "AAAS statement via the Washington Free Beacon", url: "https://freebeacon.com" },
+      { label: "X \u2014 source posts by @RealAlexJones", url: "https://x.com/RealAlexJones/status/2132528168862965967" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 14, 2026",
     claim: "\"For 19 straight months NOT A SINGLE MIGRANT was released into our country. In that same time frame, the Biden regime released over 4 million migrants.\"",

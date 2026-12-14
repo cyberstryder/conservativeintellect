@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-thousands-judges-encrypted-chats",
+    kicker: "The Receipts Desk",
+    title: "\"Thousands Of Judges Caught In Encrypted Chats\" Rigging Climate Cases, Broadcaster Announces; the Documents Show a Proposed Program, a Handful of Named Judges, a Pilot That Never Had a Consultation on the Record, Funding Through a Judicial College \u2014 and a Science Association That Has Already Said, in Public, That the Anonymous Version Is Dead",
+    excerpt: "@RealAlexJones says thousands of judges were caught in encrypted chats rigging climate cases, funded by USAID. The documents show a proposed AAAS program, four named judges, no consultation ever shown, funding through a judicial college \u2014 and AAAS has already abandoned the anonymous version. His 16th Lie Counter entry.",
+    author: "Biff Carrington",
+    date: "December 14, 2026",
+    art: "art-gold",
+    glyph: "⚖",
+    tags: ["alex jones", "lie counter"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-not-a-single-migrant-released",
     kicker: "The Receipts Desk",
     title: "\"For 19 Straight Months NOT A SINGLE MIGRANT Was Released Into Our Country,\" Account Announces; CBP's Own Release Says the Border Patrol \u2014 One Agency, One Kind of Release, at the Border \u2014 While the Ports Paroled, ICE Released at 3%, and 179,991 People Sat on Monitoring in February Alone",
