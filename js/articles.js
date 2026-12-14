@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-every-conflict-islam",
+    kicker: "The Ledger Desk",
+    title: "\"Almost Every Conflict in the World Has Islam at Its Core,\" Forum Explains; the Deadliest War on Earth Is Russia Invading Ukraine, the Third Is Two Sudanese Generals Fighting Over Money and Power, and the Fourth Started With a Coup in Buddhist-Majority Myanmar",
+    excerpt: "A top comment in r/Conservative says almost every conflict in the world has Islam at its core. The IISS counted ~240,000 conflict deaths last year: the deadliest war is Russia invading Ukraine, the third is two Sudanese generals fighting over power, the fourth began with a coup in Myanmar. Half the dying is in wars with no conversion at their core.",
+    author: "Chip Hollister",
+    date: "December 14, 2026",
+    art: "art-navy",
+    glyph: "⚖",
+    tags: ["reddit", "world"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-nyc-abortion-pills-state-health-12",
     kicker: "The Receipts Desk",
     title: "NYC \"Passed a Bill Requiring the State's Department of Health\" to Hand Out Free Abortion Pills to 12-Year-Olds, Libs of TikTok Announces; the Bill Is a City Council Measure Binding the City's Own Health Department, It Adds Two Clinics to a Program Running Since 2022, It Takes Effect June 1, 2028, and the Age-12, No-Parental-Consent Rules Aren't in It \u2014 They Predate It",
