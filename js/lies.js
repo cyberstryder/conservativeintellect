@@ -16,6 +16,18 @@
 const LIES = [
   {
     who: "Libs of TikTok",
+    date: "December 14, 2026",
+    claim: "\"For 19 straight months NOT A SINGLE MIGRANT was released into our country. In that same time frame, the Biden regime released over 4 million migrants.\"",
+    context: "Posted on X, December 14, 2026, at 10:23 a.m. CT (513 likes, 123 reposts, 33 replies, 3 quotes, 15 bookmarks, 23,450 impressions at direct API read), presenting CBP's announcement of 19 consecutive months of zero Border Patrol releases as a whole-of-government claim that no migrant was released anywhere in the country, and pairing it with a 4-million release figure for a comparable Biden-era period.",
+    reality: "CBP's December 14, 2026 announcement is specific: the *Border Patrol* has gone 19 consecutive months (May 2025\u2013November 2026) with zero *parole releases* at the border \u2014 its November bullet reads \"0 parole releases in November,\" and Fox News noted \"the figures are specific to Border Patrol custody.\" Releases through every other door continued inside the streak window: CBP's Office of Field Operations paroled up to roughly 3,000 people a month at the southwest border ports in February\u2013May 2025, including the streak's first month (GAO); ICE's release rate within 60 days of booking fell from 16% to 3% \u2014 a collapse, not zero (Deportation Data Project, FOIA ICE data; corroborated by the Migration Policy Institute); and 179,991 people were in the country on ICE's Alternatives to Detention monitoring program as of February 2026 (TRAC). People also kept entering: 8,867 southwest-border apprehensions in November 2026 alone and 17,973 known got-aways from May 2025 to May 2026 (CBP). The other side of the claim overshoots in the opposite direction: \"over 4 million\" Biden releases \"in that same time frame\" (19 months) exceeds FactCheck.org's count of 3.2 million people released or paroled after border encounters in the *entire four-year* Biden term, the Center for Immigration Studies' tally of ~2.86 million Biden-era DHS paroles, and the GAO's ~2.3 million Biden-era southwest-border paroles. The underlying achievement is real \u2014 encounters are at record lows, down 88% from the Biden monthly average, and the Border Patrol streak is CBP's own uncontradicted figure \u2014 but the post's whole-country \"not a single\" and its 19-month 4 million are not what the record says. This is Libs of TikTok's 18th entry on the Lie Counter.",
+    sources: [
+      { label: "U.S. Customs and Border Protection \u2014 release statistics", url: "https://www.cbp.gov" },
+      { label: "GAO \u2014 southwest border paroles", url: "https://www.gao.gov" },
+      { label: "FactCheck.org \u2014 Biden-era releases", url: "https://www.factcheck.org" }
+    ]
+  },
+  {
+    who: "Libs of TikTok",
     date: "December 13, 2026",
     claim: "\"Cook County prosecutors didn't even ASK a judge to hold 36,944 people charged with jailable crimes\u2026 they just let them walk. That's 58% of all people arrested. This is why Chicago is a lawless hellhole.\"",
     context: "Posted on X, December 13, 2026, at 5:55 p.m. CT (759 likes, 222 reposts, 39 replies, 10 quotes, 28,207 impressions at direct API read), presenting a figure from Cook County's pretrial data as a share of all arrests in the county.",

@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-not-a-single-migrant-released",
+    kicker: "The Receipts Desk",
+    title: "\"For 19 Straight Months NOT A SINGLE MIGRANT Was Released Into Our Country,\" Account Announces; CBP's Own Release Says the Border Patrol \u2014 One Agency, One Kind of Release, at the Border \u2014 While the Ports Paroled, ICE Released at 3%, and 179,991 People Sat on Monitoring in February Alone",
+    excerpt: "@libsoftiktok says not a single migrant was released for 19 straight months. CBP's streak is Border Patrol parole releases only \u2014 port paroles ran ~3,000 a month, ICE still released ~3%, and 179,991 people were on monitoring. Biden's full-term releases were ~3.2M, not 4M in 19 months.",
+    author: "Chip Hollister",
+    date: "December 13, 2026",
+    art: "art-navy",
+    glyph: "\u{2696}",
+    tags: ["libs of tiktok", "lie counter"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-cook-county-58-percent-arrested",
     kicker: "The Receipts Desk",
     title: "\"58% of All People Arrested\" in Cook County Were Just Let Walk, Libs of TikTok Announces; the Court's Own Dashboard Puts 58% on a Subset of a Subset \u2014 About 18% of Cases Filed \u2014 and Records the Releases as \"With Conditions,\" at a 92% Appearance Rate, in a City Whose Homicide Count Just Hit a 60-Year Low",
