@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-cook-county-58-percent-arrested",
+    kicker: "The Receipts Desk",
+    title: "\"58% of All People Arrested\" in Cook County Were Just Let Walk, Libs of TikTok Announces; the Court's Own Dashboard Puts 58% on a Subset of a Subset \u2014 About 18% of Cases Filed \u2014 and Records the Releases as \"With Conditions,\" at a 92% Appearance Rate, in a City Whose Homicide Count Just Hit a 60-Year Low",
+    excerpt: "@libsoftiktok says Cook County prosecutors didn't ask to hold 58% of everyone arrested. The 58% is a share of detention-eligible held cases only \u2014 against all cases filed it's ~18%. The released showed up for 92% of court dates, and Chicago's 416 homicides in 2025 were the fewest since 1965.",
+    author: "Biff Carrington",
+    date: "December 13, 2026",
+    art: "art-navy",
+    glyph: "\u{2696}",
+    tags: ["libs of tiktok", "lie counter"],
+    sample: false
+  },
+  {
     slug: "reddit-raman-homeless-five-dollars",
     kicker: "The Receipts Desk",
     title: "Mayor-Elect Raman \"Had the Homeless Vote for Her for $5,\" Forum Announces; the $5 Video Was About Her Opponent, the Woman in It Was Registered in Another City, Skid Row Voted for Bass, and Raman Won by 111,069 Votes",
