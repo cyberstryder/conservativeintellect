@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 14, 2026",
+    claim: "\"NYC passed a bill REQUIRING the state's Department of Health to provide FREE abortion pills to all city-operated s*xual health clinics. The services are available to girls as young as 12 WITHOUT parental consent or notification.\"",
+    context: "Posted on X, December 14, 2026, at 1:05 p.m. CT (181 likes, 60 reposts, 33 replies, 2 quotes, 18,672 impressions at direct API read), presenting the New York City Council's December 3, 2026 passage of Introduction 953-B as a state mandate taking present effect and as the source of the clinics' age-12, no-parental-consent rules.",
+    reality: "Int. 953-B is a New York City Council bill. It amends \u00a717-184.1 of the city Administrative Code and directs the city's Department of Health and Mental Hygiene \u2014 not the New York State Department of Health \u2014 to maintain FDA-approved medication abortion at no cost at all of its sexual health clinics, \"subject to sufficient appropriations.\" It expands a requirement in place since Local Law 78 of 2022: four of the city's six sexual health clinics (Morrisania, Fort Greene, Central Harlem, Jamaica) already provide no-cost medication abortion, and the bill adds the remaining two (Chelsea and Corona). Section 2 of the bill sets its effective date as June 1, 2028, and as of December 10, 2026 it had passed the Council (44\u20137, December 3) and awaited mayoral action \u2014 nothing in it is in effect now. The bill contains no provision about patient age, parental consent, or notification: the clinics' practice of serving anyone age 12 and older without requiring parental consent is the city health department's standing clinic policy, and New York State law has long permitted minors to obtain abortion care confidentially without parental consent or notification; both predate the bill, and medication abortion is provided after a medical evaluation to clinically eligible patients. The underlying program and consent rules are real and fairly debated \u2014 but the post named the wrong government and agency, erased the 2028 effective date, and attributed pre-existing rules to a bill that does not contain them. This is Libs of TikTok's 19th entry on the Lie Counter.",
+    sources: [
+      { label: "NYC Council Legistar \u2014 Int. 953-B", url: "https://legistar.council.nyc.gov" },
+      { label: "NYC Health \u2014 Sexual Health Clinics", url: "https://www.nyc.gov/health" },
+      { label: "NYC311 \u2014 Sexual and Reproductive Health", url: "https://portal.311.nyc.gov" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 14, 2026",
     claim: "\"Thousands Of Judges Caught In Encrypted Chats Working With Globalist-Funded NGO That Helped Them Rig Cases To Empower Fake Environmentalists!\" and \"Thousands Of Judges CAUGHT Having An Encrypted Chat, Funded Through USAID And Other NGO's Exposing Their SECRET Coordination To Lord Over Implementing The UN Agenda 2030!\"",

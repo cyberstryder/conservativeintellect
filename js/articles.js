@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-nyc-abortion-pills-state-health-12",
+    kicker: "The Receipts Desk",
+    title: "NYC \"Passed a Bill Requiring the State's Department of Health\" to Hand Out Free Abortion Pills to 12-Year-Olds, Libs of TikTok Announces; the Bill Is a City Council Measure Binding the City's Own Health Department, It Adds Two Clinics to a Program Running Since 2022, It Takes Effect June 1, 2028, and the Age-12, No-Parental-Consent Rules Aren't in It \u2014 They Predate It",
+    excerpt: "@libsoftiktok says NYC's bill requires the state's health department to give free abortion pills to 12-year-olds without parental consent. The bill is a city measure binding the city health department, adds two clinics to a 2022 program, takes effect June 1, 2028 \u2014 and the age-12 and consent rules aren't in it. Her 19th Lie Counter entry.",
+    author: "Chip Hollister",
+    date: "December 14, 2026",
+    art: "art-rose",
+    glyph: "⚖",
+    tags: ["libs of tiktok", "lie counter"],
+    sample: false
+  },
+  {
     slug: "jones-thousands-judges-encrypted-chats",
     kicker: "The Receipts Desk",
     title: "\"Thousands Of Judges Caught In Encrypted Chats\" Rigging Climate Cases, Broadcaster Announces; the Documents Show a Proposed Program, a Handful of Named Judges, a Pilot That Never Had a Consultation on the Record, Funding Through a Judicial College \u2014 and a Science Association That Has Already Said, in Public, That the Anonymous Version Is Dead",
