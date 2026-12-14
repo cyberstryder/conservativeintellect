@@ -26,7 +26,7 @@ const ARTICLES = [
     title: "\"For 19 Straight Months NOT A SINGLE MIGRANT Was Released Into Our Country,\" Account Announces; CBP's Own Release Says the Border Patrol \u2014 One Agency, One Kind of Release, at the Border \u2014 While the Ports Paroled, ICE Released at 3%, and 179,991 People Sat on Monitoring in February Alone",
     excerpt: "@libsoftiktok says not a single migrant was released for 19 straight months. CBP's streak is Border Patrol parole releases only \u2014 port paroles ran ~3,000 a month, ICE still released ~3%, and 179,991 people were on monitoring. Biden's full-term releases were ~3.2M, not 4M in 19 months.",
     author: "Chip Hollister",
-    date: "December 13, 2026",
+    date: "December 14, 2026",
     art: "art-navy",
     glyph: "\u{2696}",
     tags: ["libs of tiktok", "lie counter"],
