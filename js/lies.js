@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Laura Loomer",
+    date: "December 15, 2026",
+    claim: "\"This will effectively ban Halal slaughter in America since Muslims don't stun the animal before they torture [them].\"",
+    context: "Posted on X, December 15, 2026, at 11:17 a.m. CT (156 likes, 41 reposts, 11 replies, 3 quotes, 5 bookmarks, 8,385 impressions at direct API read), proposing that the Trump administration sign an executive order requiring all animals to be stunned and unconscious before slaughter for meat consumption in America.",
+    reality: "The premise is the opposite of the halal industry's own account. The Halal Food Standards Alliance of America states that \"the percentage of non-stunned Halal meat is extremely low and the overwhelming vast majority of Halal meat is stunned\" \u2014 almost all halal chickens are stunned, most halal beef plants use a captive bolt, and most imported halal lamb and goat arrives from New Zealand and Australia already stunned under those countries' rules. The UK Humane Slaughter Association, citing Food Standards Agency 2024 data, reports over 80% of animals slaughtered as halal are stunned beforehand, and a 2021 Translational Animal Science review records that a majority of Muslim countries have issued fatwas approving (reversible) stunning, a position going back to Al-Azhar (1978) and the Makkah Fiqh Council (1987). A mandate requiring what the overwhelming majority of halal slaughter already does cannot \"effectively ban Halal slaughter\"; it would affect only the non-stunned minority (whose existence, and whose certifiers' rejection of stunning, the article credits). The one tradition the proposed order would ban in full is kosher shechita, which permits no pre-slaughter stunning at all \u2014 Jewish law requires the animal alive, healthy and uninjured at the cut, and no stunning method has satisfied Jewish authorities \u2014 and the post never mentions it. Federal law adds a further obstacle the post skips: the Humane Methods of Slaughter Act expressly exempts ritual slaughter from the stunning requirement, which an executive order cannot repeal. This is Laura Loomer's 9th entry on the Lie Counter.",
+    sources: [
+      { label: "Halal Food Standards Alliance \u2014 Stunning Animals", url: "https://hfsaa.org" },
+      { label: "Humane Slaughter Association \u2014 Religious Slaughter", url: "https://www.hsa.org.uk" },
+      { label: "Humane Methods of Slaughter Act, 7 U.S.C. \u00a71902", url: "https://www.law.cornell.edu/uscode/text/7/1902" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 14, 2026",
     claim: "\"NYC passed a bill REQUIRING the state's Department of Health to provide FREE abortion pills to all city-operated s*xual health clinics. The services are available to girls as young as 12 WITHOUT parental consent or notification.\"",

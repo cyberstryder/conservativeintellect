@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "loomer-halal-stunning-ban",
+    kicker: "The Receipts Desk",
+    title: "A Stunning Mandate \"Will Effectively Ban Halal Slaughter,\" Laura Loomer Announces; the Halal Industry's Own Standards Body Says the Overwhelming Vast Majority of Halal Meat Is Already Stunned \u2014 and the One Ritual Slaughter a Stun-First Order Would Ban Entirely Is Kosher",
+    excerpt: "@LauraLoomer says a stun-first order would effectively ban halal slaughter because Muslims don't stun. The halal industry's own standards body says the overwhelming vast majority of halal meat is already stunned \u2014 and the slaughter a stun order would ban entirely is kosher. Her 9th Lie Counter entry.",
+    author: "Chip Hollister",
+    date: "December 15, 2026",
+    art: "art-gold",
+    glyph: "⚖",
+    tags: ["laura loomer", "lie counter"],
+    sample: false
+  },
+  {
     slug: "reddit-every-conflict-islam",
     kicker: "The Ledger Desk",
     title: "\"Almost Every Conflict in the World Has Islam at Its Core,\" Forum Explains; the Deadliest War on Earth Is Russia Invading Ukraine, the Third Is Two Sudanese Generals Fighting Over Money and Power, and the Fourth Started With a Coup in Buddhist-Majority Myanmar",
