@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-visas-never-released-12-million",
+    kicker: "The Receipts Desk",
+    title: "\"The Report Was Never Released to the Public,\" Benny Johnson Announces of the Inspector General Report Posted on the Inspector General's Own Website \u2014 the Public One, Whose Highlights Page Contains the 12 Million Figure He Is Quoting",
+    excerpt: "@bennyjohnson calls the DHS IG report on 12M interview-waived visas 'never released to the public.' It's posted on the IG's own website \u2014 and the 12M figure he's quoting is in its public Highlights. His 17th Lie Counter entry.",
+    author: "Chip Hollister",
+    date: "December 15, 2026",
+    art: "art-red",
+    glyph: "⚖",
+    tags: ["benny johnson", "lie counter"],
+    sample: false
+  },
+  {
     slug: "benny-whoopi-legal-work-permit",
     kicker: "The Receipts Desk",
     title: "Whoopi Goldberg \"ADMITS She Was Employing an Illegal Alien,\" Benny Johnson Announces; What Goldberg Actually Said, On Camera, in a Clarification She Added for Exactly This Reason, Was \"He Was Legal. He Had a Work Permit\"",
