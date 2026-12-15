@@ -15,6 +15,17 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 15, 2026",
+    claim: "\"Whoopi Goldberg ADMITS she was employing an illegal alien. He was deported to his home country three weeks ago.\"",
+    context: "Posted on X, December 15, 2026, at 12:32 p.m. CT (326 likes, 77 reposts, 62 replies, 9 quotes, 8 bookmarks, 13,510 impressions at direct API read), over a clip from that day's episode of ABC's *The View*, in which Goldberg described an employee of hers being taken by ICE three weeks earlier and removed to his home country.",
+    reality: "Goldberg made the opposite statement, expressly and in advance. On the broadcast she said of the man: \"Before y'all go looking to see who's working for me and who is not, he was legal. He had a work permit, which is my point. They just take folks away, and they're not really asking them a lot of questions\" \u2014 a clarification she added after a commercial break \u2014 and she said he was \"not a criminal\" (TheWrap and TV Insider, both quoting the December 15, 2026 episode). What she admitted was employing a man who was detained and removed; the characterization of him as an \"illegal alien\" is the one she took airtime to deny. Stated plainly in the other direction: the man's status rests on Goldberg's own account \u2014 he is unnamed, ICE has not commented, and no documentation is public \u2014 and a work permit is not in all circumstances proof a removal was unlawful, since authorizations tied to parole or temporary status can be revoked. A post pressing her for documentation would be fair comment. This post instead fabricated a confession: the word \"ADMITS\" reports something she said, and what she said was the reverse. This is Benny Johnson's 16th entry on the Lie Counter.",
+    sources: [
+      { label: "TheWrap \u2014 Whoopi Reveals Employee 'Disappeared' by ICE", url: "https://www.thewrap.com" },
+      { label: "TV Insider \u2014 Whoopi Goldberg Reveals Employee Disappeared by ICE", url: "https://www.tvinsider.com" }
+    ]
+  },
+  {
     who: "Laura Loomer",
     date: "December 15, 2026",
     claim: "\"This will effectively ban Halal slaughter in America since Muslims don't stun the animal before they torture [them].\"",

@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-whoopi-legal-work-permit",
+    kicker: "The Receipts Desk",
+    title: "Whoopi Goldberg \"ADMITS She Was Employing an Illegal Alien,\" Benny Johnson Announces; What Goldberg Actually Said, On Camera, in a Clarification She Added for Exactly This Reason, Was \"He Was Legal. He Had a Work Permit\"",
+    excerpt: "@bennyjohnson says Whoopi Goldberg ADMITS she was employing an illegal alien. What she actually said on camera, in a clarification added for exactly this reason: 'He was legal. He had a work permit.' His 16th Lie Counter entry.",
+    author: "Biff Carrington",
+    date: "December 15, 2026",
+    art: "art-navy",
+    glyph: "⚖",
+    tags: ["benny johnson", "lie counter"],
+    sample: false
+  },
+  {
     slug: "loomer-halal-stunning-ban",
     kicker: "The Receipts Desk",
     title: "A Stunning Mandate \"Will Effectively Ban Halal Slaughter,\" Laura Loomer Announces; the Halal Industry's Own Standards Body Says the Overwhelming Vast Majority of Halal Meat Is Already Stunned \u2014 and the One Ritual Slaughter a Stun-First Order Would Ban Entirely Is Kosher",
