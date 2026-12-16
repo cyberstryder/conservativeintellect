@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-pipe-bombs-federal-shop",
+    kicker: "The Receipts Desk",
+    title: "\"J6 Pipebombs Were Inoperable Teaching Devices Created In Federal Shop \u2014 Bomb Techs Confirm!\" Alex Jones Announces; the Justice Department Says the Parts Were Bought at Retail Stores in Virginia, and the FBI Assessed the Devices as Viable Bombs That Could Have Killed Bystanders",
+    excerpt: "The FBI assessed the devices as viable bombs that could have killed bystanders; the Justice Department says the parts were bought at retail stores in northern Virginia \u2014 not a federal shop.",
+    author: "Chip Hollister",
+    date: "December 16, 2026",
+    art: "art-red",
+    glyph: "\u{1F4A3}",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "reddit-malaysia-drivers-license-islamic-centers",
     kicker: "The Receipts Desk",
     title: "In Malaysia \"You Pay Your Taxes\" to \"the Islamic Religion\" and Muslims \"Get Your Driver's License From the Islamic Centers,\" Forum Commenter Announces; the Licenses, Government Records Show, Come From the Road Transport Department, the Taxes Go to the Finance Ministry's Revenue Board, and Women Hold Roughly 47% of the Licenses in Question",

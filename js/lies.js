@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 16, 2026",
+    claim: "\"J6 Pipebombs Were Inoperable Teaching Devices Created In Federal Shop- Bomb Techs Confirm!\" \u2014 and their components \"Could Not Be Purchased Commercially.\"",
+    context: "Posted on X, December 16, 2026, at 4:52 p.m. CT (91 likes, 30 reposts, 5 replies, 4 quotes, 15,744 impressions at direct API read), relaying Steve Baker's pipe-bomb reporting; a companion Jones post the same afternoon said the devices used \"Components Exclusively Sourced From Federal Shop.\"",
+    reality: "The components claim is refuted by the investigation itself: the Justice Department says the December 2025 complaint alleges Cole bought the components in 2019\u20132020 at several northern Virginia retailers \u2014 reporting on the FBI affidavit names Home Depot, Walmart, Lowe's and Micro Center \u2014 and investigators traced the devices' end caps through roughly 233,000 retail purchases. No filing or agency statement says any federal shop created the devices; the indicted man is a Woodbridge, Virginia resident prosecutors say built them himself from those retail parts (he has pleaded not guilty). On viability, the FBI assessed the devices as \"viable devices that could have been detonated, resulting in serious injury or death.\" Stated plainly in the other direction: a defense expert, former ATF officer Brennan Phillips, reported in January 2026 that the filler could not explode and the battery could not ignite it, Reuters reported both sides' positions, and no court has ruled \u2014 so \"inoperable\" is a contested defense theory, not a confirmed fact, and neither it nor any expert supports the federal-shop origin or the unpurchasable-parts claim the post announced as BREAKING. This is Alex Jones's 18th entry on the Lie Counter.",
+    sources: [
+      { label: "U.S. Department of Justice \u2014 Cole indictment release", url: "https://www.justice.gov/usao-dc/pr/brian-cole-jr-charged-indictment-planting-explosive-devices-outside-rnc-and-dnc-jan-5" },
+      { label: "FBI Washington Field Office \u2014 pipe bomb investigation release", url: "https://www.fbi.gov/contact-us/fieldoffices/washingtondc/news/press-releases/fbi-washington-field-office-releases-video-and-additional-informationregarding-the-pipe-bomb-investigation-090821" },
+      { label: "U.S. Department of Justice \u2014 Cole arrest release", url: "https://www.justice.gov/usao-dc/pr/man-charged-planting-explosive-devices-outside-rnc-and-dnc-january-5-2021" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "December 16, 2026",
     claim: "\"The Supreme Court just handed Christians a MASSIVE Victory REQUIRING the Ten Commandments to Hang in EVERY Texas Classroom.\"",
