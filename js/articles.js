@@ -21,6 +21,30 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-malaysia-drivers-license-islamic-centers",
+    kicker: "The Receipts Desk",
+    title: "In Malaysia \"You Pay Your Taxes\" to \"the Islamic Religion\" and Muslims \"Get Your Driver's License From the Islamic Centers,\" Forum Commenter Announces; the Licenses, Government Records Show, Come From the Road Transport Department, the Taxes Go to the Finance Ministry's Revenue Board, and Women Hold Roughly 47% of the Licenses in Question",
+    excerpt: "A top r/Conservative comment says Malaysians pay taxes to 'the Islamic religion' and get driver's licenses from 'Islamic centers.' Licenses come from the Road Transport Department, taxes from the Finance Ministry's revenue board \u2014 and women hold roughly 47% of the licenses.",
+    author: "Chip Hollister",
+    date: "December 16, 2026",
+    art: "art-green",
+    glyph: "\uD83D\uDE97",
+    tags: ["reddit", "world"],
+    sample: false
+  },
+  {
+    slug: "reddit-noncitizen-registration-only-attestation",
+    kicker: "The Receipts Desk",
+    title: "Citizenship \"IS NOT VERIFIED\" at Voter Registration and States Are \"Not Allowed\" to Check, Forum Commenter Announces, Citing a Supreme Court Case That Expressly Preserves States' Power to Deny Registration on Eligibility Evidence",
+    excerpt: "A top r/Conservative comment says citizenship 'IS NOT VERIFIED' at voter registration and states are 'not allowed' to check, citing Arizona v. Inter Tribal Council \u2014 a case whose syllabus expressly preserves states' power to deny registration on eligibility evidence in their possession. Election offices verify with DMV documents, federal SAVE checks in 23 states, and jury records.",
+    author: "Biff Carrington",
+    date: "December 16, 2026",
+    art: "art-navy",
+    glyph: "\u2696",
+    tags: ["reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-supreme-court-ten-commandments",
     kicker: "The Receipts Desk",
     title: "\"The Supreme Court Just Handed Christians a MASSIVE Victory REQUIRING the Ten Commandments to Hang in EVERY Texas Classroom,\" Benny Johnson Announces; the Supreme Court Actually Refused to Hear the Case, Issued No Opinion, and the Texas Law Only Applies When Someone Donates a Poster",
