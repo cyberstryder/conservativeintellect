@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-bahrain-too-hot-wife",
+    kicker: "The Receipts Desk",
+    title: "A Bahrain Migrant Beat Deportation Because Bahrain Would Be \"Too Hot for His Wife\" and the Child Images Were an \"Accident,\" Libs of TikTok Announces; the Tribunal's Decision Opens, at Paragraph 2, \"This Is Not a Deportation Case\"",
+    excerpt: "Libs of TikTok says a Bahrain migrant beat deportation because Bahrain would be 'too hot for his wife' and the child images were an 'accident.' The tribunal's decision opens, at paragraph 2: 'This is not a deportation case.'",
+    author: "Chip Hollister",
+    date: "December 16, 2026",
+    art: "art-slate",
+    glyph: "⚖",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "loomer-muslim-caucus-2018-brotherhood",
     kicker: "The Receipts Desk",
     title: "Omar and Tlaib \"Proposed\" a Muslim Caucus in 2018 and \"Worked With the Muslim Brotherhood to Create It,\" Laura Loomer Announces; Congress Is Getting Its First Muslim Caucus \u2014 Announced December 9 by Andr\u00E9 Carson, Forming in January \u2014 and Even the Brotherhood-Influence Report Concedes Neither Woman Has a Documented Brotherhood Affiliation",

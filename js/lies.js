@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 16, 2026",
+    claim: "\"UK Judge Hugo Norton-Taylor just ruled that a Bahrain migrant who pleaded GUILTY to child p*rn can STAY in Britain\u2026 Because it would 'too hot for his wife' if they were deported back to Bahrain and the child p*rn was just an 'accident.'\"",
+    context: "Posted on X, December 16, 2026, at 10:31 a.m. CT (519 likes, 126 reposts, 32 replies, 5 quotes, 12 bookmarks, 28,386 impressions at direct API read), presenting the Upper Tribunal's 25 November 2026 decision in Abdulghaffar (UI-2025-000154) as a deportation defeated by weather and a shrug.",
+    reality: "The decision's paragraph 2 states \"This is not a deportation case\": the Home Office never sought deportation, and the appeal concerned refusal of leave to remain for a Bahraini citizen who arrived in 2015 as a British citizen's fianc\u00e9, married her, and held two periods of spouse leave. The \"too hot\" line is a preserved finding \u2014 unchallenged by the Home Office before this judge and, at paragraph 64, \"supported by medical evidence\" \u2014 that his British wife's postural tachycardia syndrome becomes significantly worse in hot weather; it was one element of the insurmountable-obstacles test, not the stated reason for the outcome, which rested on the Home Office's suitability grounds failing (paragraphs 77\u201390), a finding of low current risk (paragraph 57), and Article 8 (section 6, Human Rights Act 1998). The scare-quoted \"accident\" misdescribes the paragraph-34 finding that he did not intend to download, and was unaware of, the images \u2014 a finding built on forensic evidence of bulk-downloading software that copied images without preview, and police confirmation of no relevant search terms or dark-web activity \u2014 in a case involving 352 Category C stills, 3 Category C videos, 762 prohibited stills and 6 prohibited videos (1,123 total) among more than seven million downloads. Stated plainly in the other direction: the underlying outcome is legitimately debatable \u2014 the judge set aside a pre-sentence report's \"sexual attraction to children\" conclusion and a psychologist's medium-risk assessment in favour of a treating psychiatrist's low-risk evidence, over the Home Office's \"inherently serious\" argument \u2014 and this entry takes no position on whether the appeal should have succeeded. It rests on the post's conversion of a leave-to-remain appeal into a deportation, of an agreed medical finding into the judge's reason, and of a forensic finding into an \"accident.\" This is Libs of TikTok's 22nd entry on the Lie Counter.",
+    sources: [
+      { label: "Upper Tribunal \u2014 Abdulghaffar v. Secretary of State for the Home Department, UI-2025-000154 (Nov. 25, 2026)", url: "https://tribunalsdecisions.service.gov.uk/utiac/ui-2025-000154" },
+      { label: "Libs of TikTok \u2014 source post on X, Dec. 16, 2026", url: "https://x.com/libsoftiktok/status/2133238719737987319" },
+      { label: "Daily Mail \u2014 reporting on the Abdulghaffar ruling, Dec. 16, 2026", url: "https://www.dailymail.co.uk" }
+    ]
+  },
+  {
     who: "Laura Loomer",
     date: "December 16, 2026",
     claim: "\"This caucus was proposed in 2018 when Ilhan Omar and Rashida Talib were elected to office. They worked with the Muslim Brotherhood to create it.\"",
