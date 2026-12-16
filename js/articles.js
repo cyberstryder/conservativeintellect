@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "walsh-muslims-contributed-nothing",
+    kicker: "The Receipts Desk",
+    title: "\"Muslims Have Quite Literally Contributed Nothing at All of Significance to This Country,\" Matt Walsh Announces; the Engineer of the Sears Tower, the Winner of the 1999 Nobel Prize in Chemistry, the Geologist Who Helped Pick Apollo's Landing Sites, the Inventor of the Ommaya Reservoir and a Forbes 400 Billionaire Were All Muslim \u2014 and the U.S. Senate Has a Resolution Listing Them",
+    excerpt: "Matt Walsh says Muslims contributed nothing of significance to America. The Sears Tower's engineer, a Nobel-winning chemist, Apollo's landing-site geologist, the inventor of the Ommaya reservoir and a Forbes 400 billionaire were all Muslim \u2014 and the Senate has a resolution listing them.",
+    author: "Chip Hollister",
+    date: "December 16, 2026",
+    art: "art-navy",
+    glyph: "\u{1F3D9}",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "catturd-pretti-domestic-terrorist",
     kicker: "The Receipts Desk",
     title: "\"Alex Pretti Was a Domestic Terrorist,\" Catturd Announces \u2014 \"I've Seen the Video\"; the Video Shows a Nurse Holding a Phone While Agents Took His Holstered Gun, a Medical Examiner Ruled the Death a Homicide, and Yesterday a Prosecutor Charged the Agent Who Fired Eight of the Ten Shots With Murder",

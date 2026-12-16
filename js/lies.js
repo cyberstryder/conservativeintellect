@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Matt Walsh",
+    date: "December 16, 2026",
+    claim: "\"There is not a single major American invention, advancement, or innovation made by Muslims. Not a single great American pioneer or leader was Muslim. Not a single great American artist, thinker, or entrepreneur. Muslims have quite literally contributed nothing at all of significance to this country. And that is a matter of plain historical record.\"",
+    context: "Posted on X, December 16, 2026, at 10:06 a.m. CT (1,005 likes, 152 reposts, 77 replies, 2 quotes, 47 bookmarks, 20,871 impressions at direct API read), as a long-form post quote-posting a post by @EndWokeness.",
+    reality: "Every absolute in the post is refuted by named, documented counterexamples. Fazlur Rahman Khan, a Muslim engineer and naturalized U.S. citizen (1967), is Britannica's \"father of tubular designs\" and designed Chicago's John Hancock Center and the Sears Tower, the world's tallest building from 1973 to 1998. Ahmed Zewail, an Egyptian-American Caltech professor, won the sole Nobel Prize in Chemistry in 1999 for founding femtochemistry. Farouk El-Baz, an Egyptian-American geologist and U.S. citizen since 1970, served NASA's Apollo program (1967\u20131972) as secretary of the Landing Site Selection Committee and chairman of the Astronaut Training Group. Ayub Khan Ommaya, a Pakistani-American NIH neurosurgeon, invented the Ommaya reservoir in 1963, the first subcutaneous port for delivering chemotherapy to the brain. Shahid Khan, a Pakistani-American Muslim immigrant, built Flex-N-Gate into a leading U.S. auto-parts supplier and ranks No. 70 on Forbes' 2026 Forbes 400 at an estimated $16.5 billion. The U.S. Senate's Resolution 214 (116th Congress) formally recognizes these same men, among others, as Muslim contributors to the United States. Stated plainly in the other direction: most of these men were immigrants who naturalized rather than native-born citizens \u2014 a fact that does not rescue a claim denying that Muslims made any significant American contribution, since the work was done in America as Americans. This is Matt Walsh's 3rd entry on the Lie Counter.",
+    sources: [
+      { label: "Britannica \u2014 Fazlur Khan, father of tubular designs", url: "https://www.britannica.com/biography/Fazlur-Khan" },
+      { label: "NobelPrize.org \u2014 Ahmed Zewail, Chemistry 1999", url: "https://www.nobelprize.org/prizes/chemistry/1999/zewail/facts/" },
+      { label: "Congress.gov \u2014 S.Res.214, Recognizing the history and contributions of Muslims of the United States", url: "https://www.congress.gov/bill/116th-congress/senate-resolution/214/text" }
+    ]
+  },
+  {
     who: "Catturd",
     date: "December 16, 2026",
     claim: "\"Alex Pretti was a domestic terrorist. And save your breath telling me otherwise, I've seen the video.\"",
