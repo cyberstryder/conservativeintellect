@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "catturd-pretti-domestic-terrorist",
+    kicker: "The Receipts Desk",
+    title: "\"Alex Pretti Was a Domestic Terrorist,\" Catturd Announces \u2014 \"I've Seen the Video\"; the Video Shows a Nurse Holding a Phone While Agents Took His Holstered Gun, a Medical Examiner Ruled the Death a Homicide, and Yesterday a Prosecutor Charged the Agent Who Fired Eight of the Ten Shots With Murder",
+    excerpt: "Catturd cites the video. It shows a nurse holding a phone, disarmed and pinned, shot ten times \u2014 and the agent who fired eight of the shots was charged with murder the day before the post.",
+    author: "Biff Carrington",
+    date: "December 16, 2026",
+    art: "art-red",
+    glyph: "⚖",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "doj-triumphal-arch-military-complex",
     kicker: "The Receipts Desk",
     title: "Washington Is \"Totally Vulnerable to Attack\" Without a 250-Foot Triumphal Arch, the Justice Department Tells a Federal Court; the Judge Who Blocked the Arch Called the Security Claims Vague and Unsupported, the November Approval Papers Never Mentioned Security at All, and by Page 26 the Filing Itself Says Only That the Arch \"May Help\"",

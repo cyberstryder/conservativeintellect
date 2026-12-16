@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Catturd",
+    date: "December 16, 2026",
+    claim: "\"Alex Pretti was a domestic terrorist. And save your breath telling me otherwise, I've seen the video.\"",
+    context: "Posted on X, December 16, 2026, at 7:02 a.m. CT (607 likes, 79 reposts, 36 replies, 3 quotes, 3 bookmarks, 14,128 impressions at direct API read), the morning after Hennepin County charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder in Pretti's January 24, 2026 killing, and days after PolitiFact named the domestic-terrorist labeling of Pretti its 2026 Lie of the Year.",
+    reality: "The video the post cites as its authority shows the opposite of the label. Alex Pretti, 37, a VA intensive-care nurse and U.S. citizen with a valid Minnesota carry permit and no criminal record, was filming agents in Minneapolis on January 24, 2026, when he stepped toward a woman an agent had pushed down; video analyses by the New York Times, Wall Street Journal, Washington Post, CNN, Reuters, the BBC and The Guardian show him holding a cellphone, his other hand empty, never drawing or reaching for his holstered gun, which an agent removed from his waistband before roughly ten shots were fired in about five seconds while he was pinned. The Hennepin County Medical Examiner ruled the death a homicide (Feb. 2, 2026). The \"domestic terrorist\" label originated with Secretary Noem and adviser Stephen Miller within hours of the shooting, was contradicted by the video, and was named PolitiFact's 2026 Lie of the Year; no evidence that Pretti committed any act of terrorism \u2014 a violent, illegal act intended to coerce through mass destruction, assassination or kidnapping \u2014 has ever been produced. On December 15, 2026, the day before this post, Hennepin County charged the agent who fired eight of the ten shots, Jesus Ochoa, with two counts of second-degree murder, on a complaint stating Pretti was restrained, disarmed, on his knees holding his phone and glasses when the first shot was fired at near-contact range, and that his last words were \"We didn't do anything.\" Stated plainly in the other direction: Pretti was legally armed with a loaded gun and spare ammunition and did physically intervene in the operation, which officials cited in January and readers may call reckless \u2014 but he never drew the weapon, and recklessness is not terrorism under any definition on the books; and the charges against Ochoa are allegations awaiting trial, which Ochoa and the Justice Department contest \u2014 a dispute about the shooter's culpability that supplies no evidence for the post's label on the dead man. This is Catturd's 2nd entry on the Lie Counter.",
+    sources: [
+      { label: "PolitiFact \u2014 2026 Lie of the Year: officials falsely labeled Pretti a domestic terrorist", url: "https://www.politifact.com" },
+      { label: "CNN \u2014 Border Patrol agent charged with murder in Alex Pretti shooting, Dec. 15, 2026", url: "https://www.cnn.com" },
+      { label: "USA Today \u2014 Border Patrol agent charged with murder in Alex Pretti's death, Dec. 15, 2026", url: "https://www.usatoday.com" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 15, 2026",
     claim: "\"Russia Moves Hypersonic Missiles With Nuclear Warheads To Kaliningrad Region, Cutting The Flight Time To London In Half!\"",
