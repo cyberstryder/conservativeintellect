@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-supreme-court-ten-commandments",
+    kicker: "The Receipts Desk",
+    title: "\"The Supreme Court Just Handed Christians a MASSIVE Victory REQUIRING the Ten Commandments to Hang in EVERY Texas Classroom,\" Benny Johnson Announces; the Supreme Court Actually Refused to Hear the Case, Issued No Opinion, and the Texas Law Only Applies When Someone Donates a Poster",
+    excerpt: "The Court denied review in Nathan v. Alamo Heights and issued no opinion; the display requirement is Texas SB 10, and it only applies when a poster is donated.",
+    author: "Biff Carrington",
+    date: "December 16, 2026",
+    art: "art-navy",
+    glyph: "\u2696",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "benny-hinojosa-pardon-petition-board",
     kicker: "The Receipts Desk",
     title: "\"Could Texas' New Democrat Governor PARDON Murderer Karmelo Anthony?\" Benny Johnson Asks; the Texas Constitution Answers: Not Without a Written Majority Recommendation From the Board of Pardons and Paroles \u2014 and 11,000 Petition Signatures Are Not One",
