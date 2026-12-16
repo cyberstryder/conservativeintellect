@@ -21,6 +21,54 @@
 
 const ARTICLES = [
   {
+    slug: "doj-triumphal-arch-military-complex",
+    kicker: "The Receipts Desk",
+    title: "Washington Is \"Totally Vulnerable to Attack\" Without a 250-Foot Triumphal Arch, the Justice Department Tells a Federal Court; the Judge Who Blocked the Arch Called the Security Claims Vague and Unsupported, the November Approval Papers Never Mentioned Security at All, and by Page 26 the Filing Itself Says Only That the Arch \"May Help\"",
+    excerpt: "The Justice Department tells a federal court Washington is 'totally vulnerable to attack' without a 250-foot triumphal arch the military 'must have' for drone and countersniper fire. The judge who blocked it called the security claims vague and unsupported.",
+    author: "Biff Carrington",
+    date: "December 15, 2026",
+    art: "art-navy",
+    glyph: "⚖",
+    tags: ["doj", "trump arch", "court filing"],
+    sample: false
+  },
+  {
+    slug: "jones-kaliningrad-london-flight-time",
+    kicker: "The Receipts Desk",
+    title: "Russia \"Moves Hypersonic Missiles With Nuclear Warheads To Kaliningrad, Cutting The Flight Time To London In Half,\" Alex Jones Announces; Kaliningrad's Missiles, the Record Shows, Are Iskanders That Have Sat There Since 2018 With a 500 km Range \u2014 and London Is 1,413 km Away",
+    excerpt: "@RealAlexJones says Russia moved nuclear hypersonic missiles to Kaliningrad, halving the flight time to London. Kaliningrad's Iskanders reach 500 km; London is 1,413 km away. Alex Jones's 17th Lie Counter entry.",
+    author: "Chip Hollister",
+    date: "December 15, 2026",
+    art: "art-gold",
+    glyph: "⚖",
+    tags: ["alex jones", "lie counter"],
+    sample: false
+  },
+  {
+    slug: "libsoftiktok-usps-88-percent-ballots",
+    kicker: "The Receipts Desk",
+    title: "88% of Mail Trucks Run by Drivers Who \"Never Went Through Full Vetting,\" Libs of TikTok Warns, Ballots Implied; the Inspector General Counted 78 Trips at 12 Facilities, Wrote \"Emergency Process,\" and Never Mentioned a Ballot",
+    excerpt: "@libsoftiktok warns drivers on 88% of USPS mail trips were never fully vetted, ballots implied. The IG counted 78 observed trips at 12 facilities and never mentioned a ballot. Libs of TikTok's 21st Lie Counter entry.",
+    author: "Chip Hollister",
+    date: "December 15, 2026",
+    art: "art-red",
+    glyph: "⚖",
+    tags: ["libs of tiktok", "lie counter"],
+    sample: false
+  },
+  {
+    slug: "libsoftiktok-mamdani-paid-28-rally",
+    kicker: "The Receipts Desk",
+    title: "Mamdani Paid People $28 to Attend His Rally, Libs of TikTok Announces; the People Paid $28 an Hour Were Standing Outside Protesting Prediction Markets, Hired by an Agency for a Trading App, Which Is Not the Mayor",
+    excerpt: "@libsoftiktok says Mamdani paid people $28 to attend his rally. The people paid $28 an hour were outside protesting prediction markets, hired by an agency for a trading app. Libs of TikTok's 20th Lie Counter entry.",
+    author: "Biff Carrington",
+    date: "December 15, 2026",
+    art: "art-navy",
+    glyph: "⚖",
+    tags: ["libs of tiktok", "lie counter"],
+    sample: false
+  },
+  {
     slug: "benny-visas-never-released-12-million",
     kicker: "The Receipts Desk",
     title: "\"The Report Was Never Released to the Public,\" Benny Johnson Announces of the Inspector General Report Posted on the Inspector General's Own Website \u2014 the Public One, Whose Highlights Page Contains the 12 Million Figure He Is Quoting",
