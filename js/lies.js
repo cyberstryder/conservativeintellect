@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 16, 2026",
+    claim: "\"Could Texas' New Democrat Governor PARDON Murderer Karmelo Anthony? A new petition now has 11,000 signatures demanding Anthony's release. Governor-elect Gina Hinojosa hasn't even publicly commented on the case. Karmelo admitted to murdering Austin Metcalf.\"",
+    context: "Posted on X, December 16, 2026, at 1:47 p.m. CT (27 likes, 8 reposts, 5 replies, 0 quotes, 1 bookmark, 8,589 impressions at direct API read), over a video link, as an 11,000-signature Change.org petition asked Texas Gov.-elect Gina Hinojosa to pursue clemency for Karmelo Anthony, convicted June 9, 2026 of murdering Austin Metcalf and serving 35 years.",
+    reality: "A Texas governor cannot pardon anyone alone. Article IV, Section 11(b) of the Texas Constitution grants the pardon power only \"on the written signed recommendation and advice of the Board of Pardons and Paroles, or a majority thereof\" \u2014 no board recommendation exists or has been reported in this case, and it was not immediately clear a formal clemency application had even been filed. The petition the post describes does not simply demand \"Anthony's release\": launched November 6 by Tiffney Billions, it asks Hinojosa to review the case after taking office, request consideration by the Board of Pardons and Paroles, let the appeal proceed without interference, and consider a reduced sentence or other clemency if a full pardon is not granted; and per the Dallas Morning News, \"neither online petition can change Anthony's conviction or sentence, and reaching a particular number of signatures does not require state officials to act.\" Nor did Anthony \"admit to murdering\" Metcalf: he admitted the stabbing to police while asking whether it was self-defense, pleaded not guilty, argued self-defense at trial and did not testify; a Collin County jury convicted him of murder on June 9, 2026 and sentenced him to 35 years, his new-trial motion was denied in August, and his appeal is pending. Stated plainly in the other direction: the headline is a question; the petition is real and its count roughly as stated (nearly 12,000 by December 15, per USA Today); Hinojosa has genuinely not commented; and \"murderer\" fairly describes a man convicted of murder. The entry rests on the deleted constitutional gate, the petition's misdescription, and the plea upgraded to a confession. This is Benny Johnson's 18th entry on the Lie Counter.",
+    sources: [
+      { label: "Texas Constitution, Article IV, Section 11(b) - Texas Legislature statutes site", url: "https://statutes.capitol.texas.gov/Docs/CN/htm/CN.4.htm" },
+      { label: "USA Today - Thousands sign petition seeking pardon for Karmelo Anthony in TX killing (Dec. 15, 2026)", url: "https://www.usatoday.com/story/news/crime/2026/12/15/petition-pardon-karmelo-anthony-austin-metcalf/93243151007/" },
+      { label: "Benny Johnson - source post on X, Dec. 16, 2026", url: "https://x.com/bennyjohnson/status/2133287815794573432" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 16, 2026",
     claim: "\"UK Judge Hugo Norton-Taylor just ruled that a Bahrain migrant who pleaded GUILTY to child p*rn can STAY in Britain\u2026 Because it would 'too hot for his wife' if they were deported back to Bahrain and the child p*rn was just an 'accident.'\"",

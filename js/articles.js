@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-hinojosa-pardon-petition-board",
+    kicker: "The Receipts Desk",
+    title: "\"Could Texas' New Democrat Governor PARDON Murderer Karmelo Anthony?\" Benny Johnson Asks; the Texas Constitution Answers: Not Without a Written Majority Recommendation From the Board of Pardons and Paroles \u2014 and 11,000 Petition Signatures Are Not One",
+    excerpt: "Texas Constitution, Article IV, Section 11(b): no written majority recommendation from the Board of Pardons and Paroles, no pardon - and 11,000 petition signatures are not one.",
+    author: "Chip Hollister",
+    date: "December 16, 2026",
+    art: "art-red",
+    glyph: "\u2696",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-bahrain-too-hot-wife",
     kicker: "The Receipts Desk",
     title: "A Bahrain Migrant Beat Deportation Because Bahrain Would Be \"Too Hot for His Wife\" and the Child Images Were an \"Accident,\" Libs of TikTok Announces; the Tribunal's Decision Opens, at Paragraph 2, \"This Is Not a Deportation Case\"",
