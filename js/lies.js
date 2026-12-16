@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Laura Loomer",
+    date: "December 16, 2026",
+    claim: "\"This caucus was proposed in 2018 when Ilhan Omar and Rashida Talib were elected to office. They worked with the Muslim Brotherhood to create it.\"",
+    context: "Posted on X, December 16, 2026, at 10:23 a.m. CT (455 likes, 147 reposts, 45 replies, 8 quotes, 8 bookmarks, 13,576 impressions at direct API read), reacting to news coverage of the newly announced Congressional Muslim Caucus.",
+    reality: "The Congressional Muslim Caucus is the first of its kind and was announced on December 9, 2026 \u2014 by Rep. Andr\u00e9 Carson, not by Omar or Tlaib \u2014 to formally organize in the 120th Congress in January 2027, after a record eight Muslims were elected to serve (Religion News Service, December 9, 2026). Carson described it as making long-standing informal cooperation official for the first time; Rep. Tlaib herself called it \"the first ever Congressional Muslim Caucus\" (WCMU, December 13, 2026), and the members' joint statement via Rep. Omar's office calls it \"the incoming Congressional Muslim Caucus.\" No 2018 proposal exists in the record: Omar and Tlaib were not sworn in until January 3, 2019, and the Muslim membership of Congress in 2018 was three. As for the Brotherhood partnership, no announcement, statement or report on the caucus mentions the Muslim Brotherhood, whose stated objectives for the caucus are combating Islamophobia, representation and interfaith collaboration; and ISGAP, the institute arguing the Brotherhood-influence case, concedes neither Omar nor Tlaib has a documented formal Brotherhood affiliation, its claim resting on \"shared positions, event appearances and donors\" \u2014 while a review of that case finds no document, testimony or court finding showing a Brotherhood body directing any of the people involved (CommandEleven, December 7, 2026). Stated plainly in the other direction: an outside advocacy nonprofit also named the Muslim Caucus held a first national conference in July 2019 at which Omar spoke and Tlaib was scheduled to appear, and both women have documented adjacency to organizations critics call Brotherhood-aligned \u2014 a real name collision and a real adjacency case, neither of which is a 2018 congressional caucus or a Brotherhood partnership. This is Laura Loomer's 10th entry on the Lie Counter.",
+    sources: [
+      { label: "Religion News Service \u2014 Congress to get its first Muslim Caucus, Dec. 9, 2026", url: "https://religionnews.com/2026/12/09/muslims-members-congress-create-muslim-caucus/" },
+      { label: "CAIR \u2014 Welcomes Historic Formation of Congressional Muslim Caucus, Dec. 2026", url: "https://www.cair.com/press_releases/cair-welcomes-historic-formation-of-congressional-muslim-caucus/" },
+      { label: "CommandEleven \u2014 How Much of the Brotherhood Influence Case Does the Record Support? Part 3, Dec. 7, 2026", url: "https://commandeleven.com/mb-part-3-policy-and-law/" }
+    ]
+  },
+  {
     who: "Matt Walsh",
     date: "December 16, 2026",
     claim: "\"There is not a single major American invention, advancement, or innovation made by Muslims. Not a single great American pioneer or leader was Muslim. Not a single great American artist, thinker, or entrepreneur. Muslims have quite literally contributed nothing at all of significance to this country. And that is a matter of plain historical record.\"",

@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "loomer-muslim-caucus-2018-brotherhood",
+    kicker: "The Receipts Desk",
+    title: "Omar and Tlaib \"Proposed\" a Muslim Caucus in 2018 and \"Worked With the Muslim Brotherhood to Create It,\" Laura Loomer Announces; Congress Is Getting Its First Muslim Caucus \u2014 Announced December 9 by Andr\u00E9 Carson, Forming in January \u2014 and Even the Brotherhood-Influence Report Concedes Neither Woman Has a Documented Brotherhood Affiliation",
+    excerpt: "Laura Loomer says Omar and Tlaib proposed a Congressional Muslim Caucus in 2018 and built it with the Muslim Brotherhood. It is the first one ever \u2014 announced December 9 by Andr\u00E9 Carson, forming in January \u2014 and even the Brotherhood-influence report concedes neither woman has a documented affiliation.",
+    author: "Biff Carrington",
+    date: "December 16, 2026",
+    art: "art-gold",
+    glyph: "⚖",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "walsh-muslims-contributed-nothing",
     kicker: "The Receipts Desk",
     title: "\"Muslims Have Quite Literally Contributed Nothing at All of Significance to This Country,\" Matt Walsh Announces; the Engineer of the Sears Tower, the Winner of the 1999 Nobel Prize in Chemistry, the Geologist Who Helped Pick Apollo's Landing Sites, the Inventor of the Ommaya Reservoir and a Forbes 400 Billionaire Were All Muslim \u2014 and the U.S. Senate Has a Resolution Listing Them",
