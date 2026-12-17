@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Donald Trump",
+    date: "December 17, 2026",
+    claim: "\"I will VETO again and again if it is resubmitted\" \u2014 vowing, in a Truth Social post of December 17, 2026, to repeatedly veto the Epstein Files Transparency Act II if his (in his word, \"rather courageous\") veto of it \"is overturned.\"",
+    context: "Posted on Truth Social on the morning of December 17, 2026, hours after Trump vetoed the bill minutes before its midnight December 16 deadline and hours before the House voted 415\u20135 to override; amplified on X by Alex Jones the same afternoon (\"Trump Threatens To Block It Again & Again,\" 113 likes, 15,162 impressions at direct API read).",
+    reality: "The Constitution gives a president one veto per bill. Under Article I, Section 7, Clause 2, a vetoed bill returned with the president's objections becomes law if two-thirds of each chamber votes to pass it on reconsideration \u2014 \"it shall become a Law\" \u2014 and it is not presented to the president again; as Reuters put it on December 17, \"the president does not have a second veto,\" and he \"also does not have the power to unilaterally repeal a law,\" a point the Constitution Annotated grounds in Supreme Court precedent. The House overrode this veto 415\u20135 on December 17 (after passing the bill 419\u20134 on December 1; the Senate passed it unanimously on December 2 and its override vote followed the House's), and the bill's sponsor, Rep. Thomas Massie, stated the rule on the floor: the president \"can't veto it twice.\" Stated plainly in the other direction: Trump retains a full veto over any genuinely new bill a future (or this) Congress presents to him, and his substantive objections to this bill \u2014 victims' privacy, per his veto message, and unconstitutionality, per the Justice Department's December 17 statement \u2014 are real arguments about a bill that would let survivors, state attorneys general, local prosecutors and members of Congress sue the Attorney General over withheld or redacted Epstein records; courts would judge those arguments if the law takes effect. This entry takes no position on the bill's merits. It rests on the checkable constitutional point the vow denies: once Congress overrides, this bill becomes law without returning to his desk, and there is no second \u2014 let alone repeated \u2014 veto of it for him to cast. This is Donald Trump's 9th entry on the Lie Counter.",
+    sources: [
+      { label: "Reuters \u2014 Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't", url: "https://www.reuters.com" },
+      { label: "Constitution Annotated (Congress.gov) \u2014 Article I, Section 7: presentment, veto and override", url: "https://www.congress.gov" },
+      { label: "CNN \u2014 House votes 415\u20135 to override Trump's Epstein files veto", url: "https://www.cnn.com" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 17, 2026",
     claim: "\"Democrats just BLOCKED a Constitutional Amendment stating that only US citizens can vote in federal elections\u2026 Why would anyone be against ensuring only citizens can vote??\"",

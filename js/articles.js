@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "trump-veto-again-and-again-epstein",
+    kicker: "The Receipts Desk",
+    title: "\"I Will VETO Again and Again,\" Trump Vows Over the Epstein Files Bill; the Constitution Gives a President Exactly One Veto Per Bill \u2014 After a Two-Thirds Override \"It Shall Become a Law,\" and It Never Returns to His Desk",
+    excerpt: "Article I gives a president exactly one veto per bill: after a two-thirds override the bill 'shall become a Law' and never returns to his desk. The House has already overridden this one, 415\u20135.",
+    author: "Biff Carrington",
+    date: "December 17, 2026",
+    art: "art-navy",
+    glyph: "\u{2696}",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-citizens-only-amendment-blocked",
     kicker: "The Receipts Desk",
     title: "\"Democrats Just BLOCKED\" a Citizens-Only Voting Amendment, Libs of TikTok Announces; the House Voted 250\u2013173 For It, 34 Democrats Included, and Noncitizen Voting in Federal Elections Has Been a Federal Crime Since 1996",
