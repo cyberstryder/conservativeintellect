@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 17, 2026",
+    claim: "\"BREAKING: U.S. net international migration is NEGATIVE for the first time since 1954 due to mass deportations. More people are leaving the U.S. than coming in.\"",
+    context: "Posted on X, December 17, 2026, at 1:13 p.m. CT (385 likes, 47 reposts, 69 replies, 13 quotes, 4 bookmarks, 15,991 impressions at direct API read), hours after the Census Bureau released its Vintage 2026 population estimates showing negative net international migration for the year ending June 30, 2026.",
+    reality: "The figure is real: Census puts NIM at \u221228,344 for July 1, 2025\u2013June 30, 2026, the first negative reading in 72 years on its series that includes removals (excluding removals, the last negative year was 1933). The stated cause is backwards. The Census Bureau attributes the shift to policies that \"slowed in-migration and increased deportations,\" and the Brookings/AEI flow analysis (December 1, 2026) finds the collapse \"driven far more by a dramatic reduction in inflows than by a rise in departures\": total entries fell from 4.7 million in 2024 to about 2.6 million in 2025, total exits rose only from 2.5 million to 2.6\u20132.8 million, and removals ran 284,000 to 308,000 \u2014 about a tenth of the roughly 2.76-million NIM swing from +2,734,459 (2024) to \u221228,344 (2026). The counted leavers also include U.S.-born citizens emigrating, since NIM covers both the foreign-born and U.S.-born populations, and the U.S. population still grew by 507,881 over the year. Stated plainly in the other direction: the negative reading is historic, restrictive policy caused it, enforcement-driven departures rose, and removals are a real component of the Bureau's NIM methodology for this period \u2014 a post crediting closed doors first and removals second would have been accurate. This entry rests on the post's assignment of the whole effect to \"mass deportations,\" the smallest major component of the change. This is Libs of TikTok's 25th entry on the Lie Counter.",
+    sources: [
+      { label: "U.S. Census Bureau \u2014 28,000 more people emigrated than immigrated, 2025 to 2026 (Dec. 17, 2026)", url: "https://www.census.gov" },
+      { label: "Brookings Institution \u2014 Macroeconomic implications of immigration flows, December 2026 update", url: "https://www.brookings.edu" },
+      { label: "U.S. Census Bureau \u2014 Vintage 2026 national estimates (NIM \u221228,344; population 342,294,771)", url: "https://www.census.gov" }
+    ]
+  },
+  {
     who: "Donald Trump",
     date: "December 17, 2026",
     claim: "\"I will VETO again and again if it is resubmitted\" \u2014 vowing, in a Truth Social post of December 17, 2026, to repeatedly veto the Epstein Files Transparency Act II if his (in his word, \"rather courageous\") veto of it \"is overturned.\"",

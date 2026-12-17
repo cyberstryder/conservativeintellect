@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-net-migration-mass-deportations",
+    kicker: "The Receipts Desk",
+    title: "\"Net International Migration Is NEGATIVE for the First Time Since 1954 Due to Mass Deportations,\" Libs of TikTok Announces; the Census Number Is Real and the Cause Is Backwards \u2014 Arrivals Fell by 2.1 Million While Removals Ran About 300,000",
+    excerpt: "Net migration did turn negative \u2014 by 28,344 people. But arrivals collapsing drove it: entries fell from 4.7 million in 2024 to about 2.6 million in 2025, while removals ran about 300,000.",
+    author: "Biff Carrington",
+    date: "December 17, 2026",
+    art: "art-gold",
+    glyph: "\u{1F6AA}",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "trump-veto-again-and-again-epstein",
     kicker: "The Receipts Desk",
     title: "\"I Will VETO Again and Again,\" Trump Vows Over the Epstein Files Bill; the Constitution Gives a President Exactly One Veto Per Bill \u2014 After a Two-Thirds Override \"It Shall Become a Law,\" and It Never Returns to His Desk",
