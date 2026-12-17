@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-dalilah-law-illegals",
+    kicker: "The Receipts Desk",
+    title: "\"Senate Democrats Just BLOCKED Dalilah's Law,\" a Bill to Stop CDLs for \"Illegals,\" Libs of TikTok Announces; One Senator Objected to Skipping Committee, the Bill Never Came to a Vote, and Its Own First Line Bars Licenses for Everyone Who Isn't a Citizen, a Green-Card Holder, or One of Three Visa Holders \u2014 190,000 Lawful Workers Included",
+    excerpt: "Sen. Banks asked unanimous consent to pass the Dalilah Law on the spot; Sen. Schiff objected \u2014 no vote was taken, and the bill sits in committee, where it has been since February. Its own title bars CDLs for everyone who is not a citizen, a green-card holder, or one of three visa holders \u2014 an estimated 190,000 lawful workers included.",
+    author: "Biff Carrington",
+    date: "December 17, 2026",
+    art: "art-gold",
+    glyph: "\u{1F69B}",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "jones-pipe-bombs-federal-shop",
     kicker: "The Receipts Desk",
     title: "\"J6 Pipebombs Were Inoperable Teaching Devices Created In Federal Shop \u2014 Bomb Techs Confirm!\" Alex Jones Announces; the Justice Department Says the Parts Were Bought at Retail Stores in Virginia, and the FBI Assessed the Devices as Viable Bombs That Could Have Killed Bystanders",

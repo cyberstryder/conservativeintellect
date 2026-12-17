@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 16, 2026",
+    claim: "\"Senate Democrats just BLOCKED Dalilah's Law which would prohibit states from issuing commercial driver's licenses to illegals.\"",
+    context: "Posted on X, December 16, 2026, at 11:07 p.m. CT (4,966 likes, 1,453 reposts, 556 replies, 71 quotes, 236 bookmarks, 176,012 impressions at direct API read), hours after Sen. Adam Schiff objected on the Senate floor to Sen. Jim Banks's unanimous-consent request to pass S. 3917 without committee review.",
+    reality: "No vote occurred and no caucus acted: Banks asked unanimous consent to pass the bill by shortcut, Schiff alone objected \u2014 as both senators' own press releases describe it \u2014 and S. 3917 remains in the Senate Commerce Committee, where it has sat since its introduction on February 25, 2026. And the bill is not confined to \"illegals\": its official title limits CDL eligibility to citizens, lawful permanent residents, and holders of certain work visas (E-2, H-2A, H-2B per its text), and its Section 2(d) requires every current CDL holder to be recertified within 180 days \u2014 status, English proficiency, English-language examinations \u2014 with revocation for those who fail. The population it removes is estimated at 190,000\u2013200,000 nondomiciled CDL holders, many of them lawfully work-authorized DACA recipients, TPS holders, and asylum seekers, per the objecting senator's floor statement and FreightWaves. Stated plainly in the other direction: the post's emotional core is factual \u2014 Dalilah Coleman, 5, was catastrophically injured on June 20, 2024, by a truck driver, Partap Singh, who had entered the U.S. illegally in 2022 and held a California-issued CDL, a failure the bill was written to answer, and the argument for the bill's broader sweep is a real policy argument its sponsor makes openly. This entry takes no position on whether S. 3917 should pass. It rests on the post's two checkable distortions: a single objection to a procedural shortcut rendered as \"Senate Democrats just BLOCKED\" a bill, and a citizens-green-cards-three-visas eligibility regime \u2014 with an every-driver recertification mandate \u2014 rendered as a law about \"illegals.\" This is Libs of TikTok's 23rd entry on the Lie Counter.",
+    sources: [
+      { label: "S. 3917, The Dalilah Law \u2014 bill text (govinfo)", url: "https://www.govinfo.gov/content/pkg/BILLS-119s3917is/html/BILLS-119s3917is.htm" },
+      { label: "Sen. Jim Banks press release, Dec. 16, 2026", url: "https://www.banks.senate.gov/news/press-releases/democrats-object-to-banks-dalilah-law/" },
+      { label: "FreightWaves, Schiff Blocks The Dalilah Law, Dec. 2026", url: "https://www.freightwaves.com/news/schiff-blocks-the-dalilah-law-a-bill-to-pull-commercial-licenses-from-drivers-in-the-country-illegally" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 16, 2026",
     claim: "\"J6 Pipebombs Were Inoperable Teaching Devices Created In Federal Shop- Bomb Techs Confirm!\" \u2014 and their components \"Could Not Be Purchased Commercially.\"",
