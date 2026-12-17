@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "whitehouse-biden-did-nothing-epstein",
+    kicker: "The Receipts Desk",
+    title: "\"For 4 Years, the Biden Admin Did NOTHING on Epstein,\" the White House Announces; the Biden Justice Department Convicted Ghislaine Maxwell, Got Her 20 Years, and Beat Her Appeal \u2014 the One Successful Trafficking Prosecution in the Entire Case",
+    excerpt: "The Biden Justice Department convicted Ghislaine Maxwell on December 29, 2021, got her 20 years on June 28, 2022, and beat her appeal in 2024 \u2014 the only successful federal sex-trafficking prosecution in the entire Epstein case.",
+    author: "Chip Hollister",
+    date: "December 17, 2026",
+    art: "art-navy",
+    glyph: "\u{1F3DB}",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-dalilah-law-illegals",
     kicker: "The Receipts Desk",
     title: "\"Senate Democrats Just BLOCKED Dalilah's Law,\" a Bill to Stop CDLs for \"Illegals,\" Libs of TikTok Announces; One Senator Objected to Skipping Committee, the Bill Never Came to a Vote, and Its Own First Line Bars Licenses for Everyone Who Isn't a Citizen, a Green-Card Holder, or One of Three Visa Holders \u2014 190,000 Lawful Workers Included",

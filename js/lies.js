@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Donald Trump",
+    date: "December 17, 2026",
+    claim: "\"For 4 years, the Biden Admin did NOTHING on Epstein, primarily because his friends were all Democrats.\"",
+    context: "Posted on X by the official @WhiteHouse account, December 17, 2026, at 7:41 a.m. CT (1,675 likes, 453 reposts, 1,404 replies, 136 quotes, 112 bookmarks, 167,636 impressions at direct API read), quoting the President's veto-day statement on the Epstein Files Transparency Act II; the identical text ran on his Truth Social account.",
+    reality: "The Biden Justice Department prosecuted Epstein's accomplice Ghislaine Maxwell: convicted by a federal jury on December 29, 2021 on five counts including sex trafficking of a minor, sentenced June 28, 2022 to 240 months (20 years) and a $750,000 fine, with the conviction and sentence affirmed by the Second Circuit on September 17, 2024 in an appeal the department defended \u2014 the only successful federal sex-trafficking prosecution in the Epstein case. The department's Inspector General also published, on June 27, 2023, its investigation into the prison failures surrounding Epstein's 2019 death. No source is offered for the motive clause, and Epstein's documented associates spanned both parties, including Trump himself. Stated plainly in the other direction: the Biden administration did release none of the DOJ's Epstein investigative files voluntarily, its FBI successfully defended withholding 11,571 pages in FOIA litigation in June 2024 while Maxwell's appeal was pending, the January 2024 unsealing was a judge's order in a civil case rather than an administration act, and no other co-conspirators were prosecuted \u2014 a disclosure record that is fairly criticized. The entry rests on the claim as written: an administration that convicted Epstein's accomplice and sent her to prison for twenty years did not do \"NOTHING on Epstein.\" This is Donald Trump's 8th entry on the Lie Counter.",
+    sources: [
+      { label: "U.S. Department of Justice \u2014 Ghislaine Maxwell sentenced to 20 years", url: "https://www.justice.gov" },
+      { label: "DOJ Office of the Inspector General \u2014 Epstein custody investigation", url: "https://oig.justice.gov" },
+      { label: "CNN \u2014 Trump vetoes new Epstein files bill", url: "https://www.cnn.com" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 16, 2026",
     claim: "\"Senate Democrats just BLOCKED Dalilah's Law which would prohibit states from issuing commercial driver's licenses to illegals.\"",
