@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-palestine-500-years-after-jesus",
+    kicker: "The Receipts Desk",
+    title: "\"Palestine\" Only Started to Appear About 500 Years After Jesus Was Born, Forum Commenter Announces; Herodotus, Records Show, Wrote It in the 5th Century BCE, and Rome Renamed Judaea Syria Palaestina Around 135 CE",
+    excerpt: "Herodotus wrote Palaistine in the 5th century BCE \u2014 about 450 years before Jesus was born \u2014 and Rome renamed Judaea Syria Palaestina around 135 CE, not 500 years after. The top comment's calendar is off by roughly 950 years.",
+    author: "Chip Hollister",
+    date: "December 17, 2026",
+    art: "art-gold",
+    glyph: "\u{1F4DC}",
+    tags: ["history", "reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "whitehouse-biden-did-nothing-epstein",
     kicker: "The Receipts Desk",
     title: "\"For 4 Years, the Biden Admin Did NOTHING on Epstein,\" the White House Announces; the Biden Justice Department Convicted Ghislaine Maxwell, Got Her 20 Years, and Beat Her Appeal \u2014 the One Successful Trafficking Prosecution in the Entire Case",
