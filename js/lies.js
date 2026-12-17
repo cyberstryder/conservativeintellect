@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 17, 2026",
+    claim: "\"Democrats just BLOCKED a Constitutional Amendment stating that only US citizens can vote in federal elections\u2026 Why would anyone be against ensuring only citizens can vote??\"",
+    context: "Posted on X, December 17, 2026, at 11:21 a.m. CT (1,707 likes, 498 reposts, 225 replies, 62 quotes, 80 bookmarks, 48,229 impressions at direct API read), the morning after the House voted on H.J.Res. 152; a companion post at 11:51 a.m. CT repeated the question about Rep. Jamie Raskin.",
+    reality: "The House did not vote the amendment down; it voted for it, 250\u2013173 (Roll Call 372, December 16, 2026), with Republicans 215\u20130, Democrats 34\u2013173 and one independent in favour \u2014 a 77-vote majority that failed only because the suspension-of-the-rules motion required two-thirds, 282 votes, falling 32 short. And the post's question \u2014 why anyone would oppose ensuring only citizens can vote \u2014 omits the answer given on the floor: noncitizen voting in federal elections has been a federal crime since September 30, 1996 under 18 U.S.C. \u00a7 611 (fine and up to one year in prison), and Raskin, the opponent the companion post names, called the amendment redundant on that basis while stating that no one wants noncitizens to vote, as they are not members of the national political community. Stated plainly in the other direction: the Constitution's text does not itself expressly require citizenship for federal voting \u2014 the sponsor's own rationale \u2014 and \u00a7 611 is under genuine legal attack after United States v. Cox (S.D. Fla., Oct. 1, 2026) and the December 2026 Wisconsin dismissals held or reasoned that Congress lacked authority to enact it, rulings DOJ has appealed and which do not legalize noncitizen voting while state citizenship requirements stand. The case for entrenching the rule in the Constitution is a real case. This entry takes no position on whether H.J.Res. 152 should pass. It rests on the post's two checkable distortions: a majority-yes vote rendered as \"Democrats just BLOCKED,\" with the 34 Democratic yes votes erased, and a rhetorical question about opponents' motives that deletes the opponents' stated, statute-based reason. This is Libs of TikTok's 24th entry on the Lie Counter.",
+    sources: [
+      { label: "Office of the Clerk, U.S. House \u2014 Roll Call 372, Dec. 16, 2026", url: "https://clerk.house.gov/Votes/2026372" },
+      { label: "18 U.S.C. \u00a7 611 \u2014 unlawful for an alien to vote in a federal election (Cornell LII)", url: "https://www.law.cornell.edu/uscode/text/18/611" },
+      { label: "CRS Legal Sidebar LSB11500 \u2014 United States v. Cox and \u00a7 611", url: "https://www.congress.gov/crs-product/LSB11500" }
+    ]
+  },
+  {
     who: "Donald Trump",
     date: "December 17, 2026",
     claim: "\"For 4 years, the Biden Admin did NOTHING on Epstein, primarily because his friends were all Democrats.\"",

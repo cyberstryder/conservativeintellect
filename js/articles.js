@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-citizens-only-amendment-blocked",
+    kicker: "The Receipts Desk",
+    title: "\"Democrats Just BLOCKED\" a Citizens-Only Voting Amendment, Libs of TikTok Announces; the House Voted 250\u2013173 For It, 34 Democrats Included, and Noncitizen Voting in Federal Elections Has Been a Federal Crime Since 1996",
+    excerpt: "The House voted 250\u2013173 for the citizens-only amendment \u2014 34 Democrats included \u2014 and it failed only the two-thirds suspension threshold; noncitizen voting in federal elections has been a federal crime since 1996.",
+    author: "Chip Hollister",
+    date: "December 17, 2026",
+    art: "art-red",
+    glyph: "\u{1F5F3}",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "reddit-palestine-500-years-after-jesus",
     kicker: "The Receipts Desk",
     title: "\"Palestine\" Only Started to Appear About 500 Years After Jesus Was Born, Forum Commenter Announces; Herodotus, Records Show, Wrote It in the 5th Century BCE, and Rome Renamed Judaea Syria Palaestina Around 135 CE",
