@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-liang-teen-not-murder-charge",
+    kicker: "The Receipts Desk",
+    title: "\"A Judge Is Releasing the 15-Year-Old Charged in Jacky Liang's Murder,\" Libs of TikTok Announces; She Is Not Charged With Murder and Is Not Accused of the Beating \u2014 the Teen Charged With Murder Is Still in Custody, and Her Charges Are Attempted Assault, Menacing, and Jumping the Turnstile",
+    excerpt: "The 15-year-old is not charged with murder and is not accused of the beating; her charges are attempted assault, menacing and fare evasion, she is on supervised home custody, and the teen charged with murder is still in custody.",
+    author: "Chip Hollister",
+    date: "December 17, 2026",
+    art: "art-red",
+    glyph: "\uD83D\uDE87",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-net-migration-mass-deportations",
     kicker: "The Receipts Desk",
     title: "\"Net International Migration Is NEGATIVE for the First Time Since 1954 Due to Mass Deportations,\" Libs of TikTok Announces; the Census Number Is Real and the Cause Is Backwards \u2014 Arrivals Fell by 2.1 Million While Removals Ran About 300,000",
