@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "catturd-covid-vaccine-cancer-skyrocketing",
+    kicker: "The Receipts Desk",
+    title: "\"Cancer Rates Are Skyrocketing,\" Catturd Announces, Listing Seven Percentages From \"2 Studies\"; the Numbers Are Cherry-Picked From Two Different Papers \u2014 One Under an Editorial Alert Since October, the Other's Own Authors Call Their Results Preliminary and Found the Vaccinated Dying 58% Less",
+    excerpt: "Catturd says cancer rates are skyrocketing, listing seven percentages from \"2 studies.\" The numbers are cherry-picked from two different papers \u2014 one under an editorial alert since October, the other disowned as preliminary by its own authors, who found the vaccinated dying 58% less.",
+    author: "Chip Hollister",
+    date: "December 18, 2026",
+    art: "art-red",
+    glyph: "\uD83D\uDCC8",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-liang-teen-not-murder-charge",
     kicker: "The Receipts Desk",
     title: "\"A Judge Is Releasing the 15-Year-Old Charged in Jacky Liang's Murder,\" Libs of TikTok Announces; She Is Not Charged With Murder and Is Not Accused of the Beating \u2014 the Teen Charged With Murder Is Still in Custody, and Her Charges Are Attempted Assault, Menacing, and Jumping the Turnstile",
