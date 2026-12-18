@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-mamdani-5000-jobs-amazon",
+    kicker: "The Receipts Desk",
+    title: "\"Mamdani Literally Just Lost 5,000 Jobs for NYC and Made Every Amazon Order More Expensive,\" Libs of TikTok Announces; the 5,000 Jobs Are Amazon's Warning About a Law That Starts 360 Days After Signing, the Workers Belong to 40 Small Businesses \u2014 Not Amazon \u2014 and No Order Costs a Cent More Today",
+    excerpt: "The Council passed the Delivery Protection Act 41\u20138 and sent it to the mayor's desk; the 5,000 figure is Amazon's conditional warning about partner-company jobs under a law that starts 360 days after signing, and no Amazon order costs a cent more today.",
+    author: "Chip Hollister",
+    date: "December 18, 2026",
+    art: "art-red",
+    glyph: "\uD83D\uDCE6",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "catturd-covid-vaccine-cancer-skyrocketing",
     kicker: "The Receipts Desk",
     title: "\"Cancer Rates Are Skyrocketing,\" Catturd Announces, Listing Seven Percentages From \"2 Studies\"; the Numbers Are Cherry-Picked From Two Different Papers \u2014 One Under an Editorial Alert Since October, the Other's Own Authors Call Their Results Preliminary and Found the Vaccinated Dying 58% Less",

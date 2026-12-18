@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 18, 2026",
+    claim: "\"Mamdani literally just lost 5,000 jobs for NYC and made every Amazon order more expensive for New Yorkers and he's actually celebrating.\"",
+    context: "Posted on X, December 18, 2026, at 9:28 a.m. CT (1,456 likes, 155 reposts, 123 replies, 8 quotes, 21 bookmarks, 51,120 impressions at direct API read), the morning after the New York City Council passed the Delivery Protection Act 41\u20138 and sent it to Mayor Mamdani's desk.",
+    reality: "Nothing the post reports in the past tense had happened. The 5,000 figure is Amazon's own conditional lobbying warning \u2014 \"the 5,000 employees who will lose their jobs if it becomes law\" (Amazon blog, December 16) and \"this bill will almost surely\u2026 put 5,000 people out of work\" (Amazon spokeswoman Kelly Nantel, after the vote) \u2014 about workers employed not by Amazon but by more than 40 independent delivery-service partner businesses. The law's licensing regime takes effect 360 days after signing, with a 360-day transition and extensions into December 2028 for some contracts, and the passed bill gives operators four compliance options, including hiring the drivers directly. The per-order figure is likewise a warning \u2014 the legislation \"could add up to $5 per order,\" per the notices Amazon placed in checkout carts \u2014 on which analysts are publicly split, and no surcharge has been imposed on any order. Mamdani did celebrate the passage, and Amazon's forecast may yet prove right; whether the Act ultimately costs jobs or raises prices is a contested question about 2027\u20132028. The entry rests on the post's conversion of that conditional, future-tense warning into accomplished fact \u2014 \"literally just lost,\" \"made every Amazon order more expensive\" \u2014 on a morning when zero of the 5,000 jobs had been lost and zero orders cost more. This is Libs of TikTok's 27th entry on the Lie Counter.",
+    sources: [
+      { label: "CNN \u2014 NYC Council passes Mamdani-backed Amazon delivery bill", url: "https://www.cnn.com/2026/12/17/economy/amazon-delivery-new-york" },
+      { label: "Fox Business \u2014 NYC Council passes delivery bill targeting Amazon", url: "https://foxbusiness.com/politics/nyc-council-passes-delivery-bill-targeting-amazon-warnings-extra-fees-job-losses" },
+      { label: "Insurance Journal (Reuters) \u2014 NY City safety bill could disrupt Amazon\u2019s delivery model", url: "https://www.insurancejournal.com/news/east/2026/12/17/896170.htm" }
+    ]
+  },
+  {
     who: "Catturd",
     date: "December 18, 2026",
     claim: "\"2 studies raise explosive questions about the COVID \ud83d\udc89 They will go down in history as one of the largest carcinogenic exposures ever recorded. Cancer rates are skyrocketing: BREAST: +54% PROSTATE: +69% COLON: +35% BLADDER: +62% STOMACH: +34% LUNG: +53% THYROID: +35%!!\"",
