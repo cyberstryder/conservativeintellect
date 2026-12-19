@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-somalia-remittances-deploying-immigrants",
+    kicker: "The Receipts Desk",
+    title: "Somalia's Government Is \"Deploying Illegal Immigrants\" to America to Farm Remittances, Top Comment Announces; the 25%-of-GDP Figure Counts Money Sent From Every Country on Earth, and the Deployment Program Exists in No Record Anywhere",
+    excerpt: "A top r/Conservative comment says US remittances are 25% of Somalia's GDP and Mogadishu is 'deploying illegal immigrants' to grow them. The 19.8\u201324% figure counts the entire worldwide diaspora \u2014 no by-country breakdown exists \u2014 and the deployment program appears in no record anywhere.",
+    author: "Biff Carrington",
+    date: "December 19, 2026",
+    art: "art-teal",
+    glyph: "\uD83D\uDCB8",
+    tags: ["reddit", "somalia", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-rubio-deport-4400-somalis",
     kicker: "The Receipts Desk",
     title: "\"Rubio Just Invoked Federal Law to Clear the Way to DEPORT 4,400 Somalis Who Failed to Integrate,\" Benny Johnson Announces; Rubio Signed a Determination That Lets DHS Begin Proceedings, No One Has Been Ordered Deported, and State Offered No Evidence Against Any Individual",
