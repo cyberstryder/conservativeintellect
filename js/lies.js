@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 18, 2026",
+    claim: "\"Only 40% of Christian's voted in the midterms. 39% of Atheists voted. 89% of Muslims voted\u2026 If Christians voted in real numbers. We would flip California red.\"",
+    context: "Posted on X, December 18, 2026, at 5:51 p.m. CT (22 likes, 15 reposts, 4 replies, 1 quote, 4 bookmarks, 5,477 impressions at direct API read minutes after posting), six weeks after the November 3, 2026 midterms, from AmericaFest.",
+    reality: "All three statistics mislabel what they measure. The 40% is the SSRS/NBC exit poll's finding that Protestant and other Christian voters were 40% *of the electorate* \u2014 a share of voters, not a turnout rate; the Cultural Research Center's post-election study (Barna, December 2, 2026) measured actual turnout among self-identified Christians at 47%, above the 45% voting-age average and the 37% of adults with no religious faith. The 39% is Pew Research Center's records-checked 2022 turnout for *all* religiously unaffiliated citizens; Pew states atheists and agnostics voted at rates similar to the religiously affiliated, with the low turnout concentrated among \"nothing in particular\" respondents (32%). No source reports 89% Muslim turnout: the closest figures are CAIR's 2026 exit survey, in which 93% of 522 surveyed *registered* Muslim voters said they had voted, and the NBC exit poll's ~86% Democratic vote *choice* among Muslim voters, who were about 1% of the electorate (Christians were about 60%). The conclusion fails separately: California's certified margin for governor was 4,172,448 votes (Becerra 65.7%, Hilton 34.3%), and CRC found the Christians who voted in 2026 split 47% Republican / 50% Democratic. Conservative Christian turnout did fall sharply from 2024 (SAGE Cons 99%\u219271%; evangelical attenders 65%\u219244%) \u2014 inside a ~14-point presidential-to-midterm drop across the whole voting-age population. This is Benny Johnson's 20th entry on the Lie Counter.",
+    sources: [
+      { label: "Cultural Research Center (via Christian Post) \u2014 Christian voter turnout plunged in 2026, CRC post-election study", url: "https://www.christianpost.com/news/voter-turnout-among-engaged-christian-voters-plunged-in-2026.html" },
+      { label: "Pew Research Center \u2014 Are religious 'nones' less involved in civic life than the affiliated? (Jan. 24, 2024)", url: "https://www.pewresearch.org/religion/2024/01/24/are-nones-less-involved-in-civic-life-than-people-who-identify-with-a-religion/" },
+      { label: "Religion Unplugged \u2014 Millions of Christians abandoned Republican candidates during midterms", url: "https://religionunplugged.com/news/millions-of-christians-abandoned-republicans-in-midterms" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 18, 2026",
     claim: "\"Bill Gates whose poison shots are directly connected to the death of more than 40 million people.\"",

@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-christians-40-percent-voted",
+    kicker: "The Receipts Desk",
+    title: "\"Only 40% of Christians Voted in the Midterms\" and \"89% of Muslims Voted,\" Benny Johnson Announces; the 40% Is the Christians' Share of the Electorate, Their Measured Turnout Was 47%, Atheists Vote at About the Affiliated Rate \u2014 and Muslims Were 1% of Voters",
+    excerpt: "Benny Johnson's three turnout numbers are real figures wearing the wrong labels: 40% is Christians' share of the electorate (their measured turnout was 47%), 39% belongs to all unaffiliated 'nones,' and no source reports 89% Muslim turnout \u2014 Muslims were 1% of voters.",
+    author: "Biff Carrington",
+    date: "December 18, 2026",
+    art: "art-teal",
+    glyph: "\uD83D\uDDF3",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "jones-gates-poison-shots-40-million",
     kicker: "The Receipts Desk",
     title: "Bill Gates's \"Poison Shots\" Are \"Directly Connected to the Death of More Than 40 Million People,\" Alex Jones Announces; the Entire Pandemic's Excess Death Toll, From All Causes on Earth, Was 14.9 Million \u2014 and the Shots Are Credited With Preventing 19.8 Million Deaths in Their First Year",
