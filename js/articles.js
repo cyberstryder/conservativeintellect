@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-mlb-pride-night-uniforms",
+    kicker: "The Receipts Desk",
+    title: "\"MLB Is Officially ENDING 'Pride Night' Uniforms Across ALL 30 Teams,\" Benny Johnson Announces; Only 2 Teams Ever Wore Them \u2014 and Pride Nights Aren't Ending, Manfred's Memo Encourages Clubs to Keep Hosting Them",
+    excerpt: "Benny Johnson says MLB is ending Pride Night uniforms across all 30 teams. Only the Dodgers and Giants ever wore them, under a 2023 exception \u2014 and Pride Nights aren't ending; Manfred's memo encourages clubs to keep hosting them.",
+    author: "Chip Hollister",
+    date: "December 19, 2026",
+    art: "art-red",
+    glyph: "\u26BE",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "reddit-farm-bill-china-farmland-prices",
     kicker: "The Receipts Desk",
     title: "88 Senators \"Voted to Let China Keep Driving Up Our Property Prices,\" Top Comment Announces; China Holds 247,659 Farm Acres \u2014 Half of One Percent of Foreign Holdings \u2014 and the Bill Delays the SNAP Cost-Share Two Years Rather Than Blocking Anything",

@@ -16,6 +16,18 @@
 const LIES = [
   {
     who: "Benny Johnson",
+    date: "December 19, 2026",
+    claim: "\"MLB is Officially ENDING \u2018Pride Night\u2019 uniforms, rainbow caps, and patches across ALL 30 teams. Commissioner Rob Manfred announced the decision in a memo. Nature is healing.\"",
+    context: "Posted on X, December 19, 2026, at 11:28 a.m. CT (1,018 likes, 67 reposts, 51 replies, 3 quotes, 11 bookmarks, 25,530 impressions at direct API read about an hour after posting), the morning after Manfred's memo was reported by the Associated Press and Reuters.",
+    reality: "The uniform decision is real but the post inflates its scope and buries its limit. Manfred's memo (AP, December 19, 2026) ended the club-specific exceptions under which only the Los Angeles Dodgers and San Francisco Giants had been allowed to wear special Pride uniforms, caps or patches since 2023; the other 28 teams never wore them. And Pride Nights themselves are not ending: Manfred wrote that MLB remains \"supportive of Clubs hosting Pride Nights\" and encouraged clubs to continue hosting them via giveaways, group ticket discounts, scoreboard videos, broadcast enhancements, first-pitch ceremonies and other non-uniform activations, and the Giants confirmed they are planning \"Pride Night this June and beyond.\" The memo's stated reason \u2014 that the exceptions caused \"needless, counterproductive controversy\" after Giants pitchers added Bible verses to rainbow caps in June, and that players should not be compelled to wear modified uniform elements \u2014 is accurately reflected in the coverage and is credited in the article. This is Benny Johnson's 22nd entry on the Lie Counter.",
+    sources: [
+      { label: "Associated Press (via NBC Sports)", url: "https://www.nbcsports.com/mlb/news/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed" },
+      { label: "Reuters", url: "https://www.reuters.com/sports/mlb-no-longer-allowing-special-pride-night-uniforms--flm-2026-12-19/" },
+      { label: "USA TODAY", url: "https://www.usatoday.com/story/sports/mlb/2026/12/18/major-league-baseball-bans-teams-wearing-lgbtq-pride-uniforms/93301517007/" }
+    ]
+  },
+  {
+    who: "Benny Johnson",
     date: "December 18, 2026",
     claim: "\"Marco Rubio just invoked federal law to clear the way to DEPORT 4,400 Somalis who failed to integrate into American society.\"",
     context: "Posted on X, December 18, 2026, at 6:49 p.m. CT (139 likes, 26 reposts, 7 replies, 1 quote, 6 bookmarks, 7,238 impressions at direct API read minutes after posting), linking a Fox News Digital report on the State Department's announcement of the same evening.",
