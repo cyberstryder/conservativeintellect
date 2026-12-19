@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-farm-bill-china-farmland-prices",
+    kicker: "The Receipts Desk",
+    title: "88 Senators \"Voted to Let China Keep Driving Up Our Property Prices,\" Top Comment Announces; China Holds 247,659 Farm Acres \u2014 Half of One Percent of Foreign Holdings \u2014 and the Bill Delays the SNAP Cost-Share Two Years Rather Than Blocking Anything",
+    excerpt: "Reddit's top farm-bill take says 88 senators voted to let China keep driving up US property prices and block Trump's SNAP cost-share. China holds 247,659 farm acres \u2014 0.5% of foreign holdings \u2014 and the bill delays the cost-share two years; it blocks nothing.",
+    author: "Chip Hollister",
+    date: "December 19, 2026",
+    art: "art-green",
+    glyph: "\uD83C\uDF3E",
+    tags: ["reddit", "farm bill", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-somalia-remittances-deploying-immigrants",
     kicker: "The Receipts Desk",
     title: "Somalia's Government Is \"Deploying Illegal Immigrants\" to America to Farm Remittances, Top Comment Announces; the 25%-of-GDP Figure Counts Money Sent From Every Country on Earth, and the Deployment Program Exists in No Record Anywhere",
