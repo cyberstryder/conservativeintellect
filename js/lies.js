@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 18, 2026",
+    claim: "\"Bill Gates whose poison shots are directly connected to the death of more than 40 million people.\"",
+    context: "Posted on X, December 18, 2026, at 4:26 p.m. CT (104 likes, 34 reposts, 4 replies, 2 quotes, 6 bookmarks, 13,931 impressions at direct API read), as the second half of a post about Luigi Mangione's 35-year sentence; no source, study or dataset cited for the figure.",
+    reality: "No source reports anything approaching 40 million COVID-19 vaccine deaths, and the global mortality record leaves no room for them: the WHO estimates the full excess death toll associated with the entire pandemic \u2014 all causes, direct and indirect, worldwide \u2014 at approximately 14.9 million (range 13.3\u201316.6 million) for 2020\u20132021, the pandemic's two deadliest years, so Jones's vaccine-only toll is roughly 2.7 times every excess death the planet recorded from everything in that period. The peer-reviewed estimate of the vaccines' effect runs the other way: Watson et al. (The Lancet Infectious Diseases, 2022), modelling 185 countries, found vaccination prevented 14.4 million deaths in its first year on reported-death figures and averted 19.8 million on excess-mortality figures, a 63% reduction in total deaths. Stated plainly in the other direction: the vaccines have real, documented, rare serious adverse effects \u2014 myocarditis/pericarditis after mRNA doses, concentrated in young males, and a rare clotting syndrome after the J&J and AstraZeneca vaccines that led regulators to restrict or withdraw them \u2014 and those harms are tracked case by case precisely because they are rare; no surveillance system anywhere reports vaccine deaths at even a small fraction of the claimed figure. Gates's foundation did fund vaccine development and Gavi/COVAX distribution, making \"Gates's shots\" recognizable shorthand; the entry rests on the specific, sourceless figure of \"more than 40 million people,\" which is arithmetically impossible against the WHO excess-mortality record and opposite in sign to the Lancet estimate. This is Alex Jones's 19th entry on the Lie Counter.",
+    sources: [
+      { label: "WHO \u2014 14.9 million excess deaths associated with the COVID-19 pandemic in 2020 and 2021 (May 5, 2022)", url: "https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-covid-19-pandemic-in-2020-and-2021" },
+      { label: "The Lancet Infectious Diseases \u2014 Watson et al., Global impact of the first year of COVID-19 vaccination (2022)", url: "https://doi.org/10.1016/S1473-3099(22)00320-6" },
+      { label: "CIDRAP \u2014 COVID-19 vaccines saved an estimated 20 million lives in 1 year (June 24, 2022)", url: "https://www.cidrap.umn.edu/covid-19/covid-19-vaccines-saved-estimated-20-million-lives-1-year" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 18, 2026",
     claim: "\"Mamdani literally just lost 5,000 jobs for NYC and made every Amazon order more expensive for New Yorkers and he's actually celebrating.\"",

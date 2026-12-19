@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-gates-poison-shots-40-million",
+    kicker: "The Receipts Desk",
+    title: "Bill Gates's \"Poison Shots\" Are \"Directly Connected to the Death of More Than 40 Million People,\" Alex Jones Announces; the Entire Pandemic's Excess Death Toll, From All Causes on Earth, Was 14.9 Million \u2014 and the Shots Are Credited With Preventing 19.8 Million Deaths in Their First Year",
+    excerpt: "Alex Jones says Gates's 'poison shots' killed more than 40 million people. The WHO puts the entire pandemic's excess death toll at 14.9 million \u2014 and The Lancet credits the shots with preventing 19.8 million deaths in their first year.",
+    author: "Biff Carrington",
+    date: "December 18, 2026",
+    art: "art-purple",
+    glyph: "\uD83D\uDC89",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-mamdani-5000-jobs-amazon",
     kicker: "The Receipts Desk",
     title: "\"Mamdani Literally Just Lost 5,000 Jobs for NYC and Made Every Amazon Order More Expensive,\" Libs of TikTok Announces; the 5,000 Jobs Are Amazon's Warning About a Law That Starts 360 Days After Signing, the Workers Belong to 40 Small Businesses \u2014 Not Amazon \u2014 and No Order Costs a Cent More Today",
