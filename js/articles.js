@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-rubio-deport-4400-somalis",
+    kicker: "The Receipts Desk",
+    title: "\"Rubio Just Invoked Federal Law to Clear the Way to DEPORT 4,400 Somalis Who Failed to Integrate,\" Benny Johnson Announces; Rubio Signed a Determination That Lets DHS Begin Proceedings, No One Has Been Ordered Deported, and State Offered No Evidence Against Any Individual",
+    excerpt: "Rubio signed a determination that lets DHS begin removal proceedings against Somali refugees without green cards. Benny Johnson announced 4,400 deportations of people who 'failed to integrate' \u2014 no one has been ordered deported, and State offered no evidence against any individual.",
+    author: "Chip Hollister",
+    date: "December 18, 2026",
+    art: "art-navy",
+    glyph: "\u2696",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "benny-christians-40-percent-voted",
     kicker: "The Receipts Desk",
     title: "\"Only 40% of Christians Voted in the Midterms\" and \"89% of Muslims Voted,\" Benny Johnson Announces; the 40% Is the Christians' Share of the Electorate, Their Measured Turnout Was 47%, Atheists Vote at About the Affiliated Rate \u2014 and Muslims Were 1% of Voters",
