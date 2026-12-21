@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-due-process-person-not-citizen",
+    kicker: "The Receipts Desk",
+    title: "\"They Don't Deserve 'Due Process' Because They Aren't Citizens,\" Benny Johnson Announces; the Fifth Amendment Says \"Person,\" and the Supreme Court Has Applied It to Aliens \u2014 Lawful or Not \u2014 Since 1886",
+    excerpt: "Benny Johnson says noncitizens don't deserve due process 'because they aren't citizens.' The Fifth Amendment says 'person,' and the Supreme Court has applied it to aliens \u2014 lawful or not \u2014 since 1886, most recently in April 2025, in a case the Trump administration won.",
+    author: "Biff Carrington",
+    date: "December 21, 2026",
+    art: "art-navy",
+    glyph: "🏛",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-klobuchar-somali-police-admission",
     kicker: "The Receipts Desk",
     title: "Amy Klobuchar \"Just Accidentally Admitted\" That Somali Refugees Without Residency Are Working as Police Officers and in Airports, Libs of TikTok Announces; She Said Minnesota's 80,000 Somalis \u2014 About 95 Percent of Them U.S. Citizens \u2014 Include Cops and Nurses, and the Only Refugees Facing Removal Are 4,440 People She Was Not Describing",

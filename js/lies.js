@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Benny Johnson",
+    date: "December 21, 2026",
+    claim: "\"They don't deserve 'due process' because they aren't citizens. They don't belong here. Why should they get the same rights as Americans? Judges are allowing illegal aliens to flood federal courts with habeas\u2026\"",
+    context: "Posted on X, December 21, 2026, at 1:27 p.m. CT (717 likes, 173 reposts, 45 replies, 10 quotes, 9 bookmarks, 19,226 impressions at direct API read about an hour after posting).",
+    reality: "Due process was never a citizens-only right. The Fifth Amendment protects \"person[s],\" and the Supreme Court has applied it to noncitizens for over a century: Yick Wo v. Hopkins (1886) (\"all persons within the territorial jurisdiction, without regard to\u2026 nationality\"), Mathews v. Diaz (1976) (\"even one whose presence in this country is unlawful, involuntary, or transitory is entitled to that constitutional protection\"), and Zadvydas v. Davis (2001) (\"the Due Process Clause applies to all 'persons' within the United States, including aliens, whether their presence here is lawful, unlawful, temporary, or permanent\"). Most recently, in Trump v. J.G.G. (April 7, 2025) \u2014 a ruling that otherwise went the administration's way \u2014 the Court held that even Alien Enemies Act detainees are entitled to notice and a chance to seek habeas relief before removal, with all nine justices agreeing on the notice point; and the habeas petitions the post calls a \"flood\" are the very vehicle that ruling prescribed. Due process does not confer a right to stay \u2014 removal after a hearing is lawful, proceedings are civil, and the process due varies with status \u2014 but its availability does not turn on citizenship. This is Benny Johnson's 23rd entry on the Lie Counter.",
+    sources: [
+      { label: "Constitution Annotated \u2014 Removal of Aliens Who Have Entered the United States (Zadvydas; Mathews v. Diaz)", url: "https://constitution.congress.gov/browse/essay/amdt5-6-2-3/ALDE_00013726/" },
+      { label: "ABA Journal \u2014 Supreme Court vacates Alien Enemies Act orders; all nine justices agree detainees are entitled to notice (Apr. 8, 2025)", url: "https://www.abajournal.com/web/article/judge-labeled-radical-left-lunatic-by-trump-shouldnt-be-hearing-deportation-case-supreme-court-says" },
+      { label: "Trump v. J.G.G., 604 U.S. ___ (per curiam, Apr. 7, 2025) \u2014 Supreme Court opinion", url: "https://www.supremecourt.gov/opinions/24pdf/24a931_2c83.pdf" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 20, 2026",
     claim: "\"Amy Klobuchar just accidentally admitted that Somali 'refugees' who don't even have residency status are working as POLICE OFFICERS and in our AIRPORTS.\"",
