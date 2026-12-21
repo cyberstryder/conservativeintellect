@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-california-free-rent-ab6",
+    kicker: "The Receipts Desk",
+    title: "California Is \"Offering Illegal Immigrants Free Rent,\" Forum Announces; the Offer Is an Unvoted, Unfunded Bill Whose First Partial Subsidy \u2014 Capped at $2,000, Open to Seniors, Veterans and the Disabled on the Same Terms \u2014 Could Not Be Paid Before January 2029",
+    excerpt: "A top r/Conservative thread says California Democrats are offering illegal immigrants free rent. The bill behind the headline \u2014 AB 6 \u2014 has not been voted on or funded, pays only the rent gap up to $2,000, is open to seniors, veterans and the disabled on the same terms, and cannot pay out before January 2029.",
+    author: "Biff Carrington",
+    date: "December 21, 2026",
+    art: "art-gold",
+    glyph: "\u{1F3E0}",
+    tags: ["reddit", "california", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-due-process-person-not-citizen",
     kicker: "The Receipts Desk",
     title: "\"They Don't Deserve 'Due Process' Because They Aren't Citizens,\" Benny Johnson Announces; the Fifth Amendment Says \"Person,\" and the Supreme Court Has Applied It to Aliens \u2014 Lawful or Not \u2014 Since 1886",
