@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 20, 2026",
+    claim: "\"Amy Klobuchar just accidentally admitted that Somali 'refugees' who don't even have residency status are working as POLICE OFFICERS and in our AIRPORTS.\"",
+    context: "Posted on X, December 20, 2026, at 1:43 p.m. CT (371 likes, 115 reposts, 22 replies, 1 quote, 16 bookmarks, 16,721 impressions at direct API read), hours after Klobuchar's \"This Week\" interview responding to the Rubio determination on Somali refugees without green cards.",
+    reality: "Klobuchar made no such admission. In the interview the post clips, she described Minnesota's roughly 80,000 Somalis \u2014 a community the Minnesota State Demographic Center reports is about 95 percent U.S. citizens, and about 60 percent U.S.-born \u2014 as including police officers, firefighters and nurses, and said in the same answer that \"the vast majority of them are legal citizens,\" while treating refugees still seeking green cards as a separate group whose cases differ. The only people Friday's determination reaches are the \"more than 4,440\" Somali refugees without lawful permanent residency named in the White House fact sheet, out of more than 150,000 admitted since 1991; she did not describe that group as holding any job. The post transferred her sentence from the 80,000-person, overwhelmingly citizen community to the 4,440-person non-resident group and reported the transfer as her accidental confession. The underlying determination is real and consequential, and the Minnesota fraud prosecutions she endorsed are real; the entry rests solely on the fabricated \"admission.\" This is Libs of TikTok's 28th entry on the Lie Counter.",
+    sources: [
+      { label: "CNN \u2014 Trump administration clears way to begin deporting thousands of Somali refugees (Dec. 18, 2026)", url: "https://www.cnn.com/2026/12/18/politics/trump-administration-deport-somali-refugees" },
+      { label: "U.S. Department of State \u2014 Statement from Assistant Secretary Dylan Johnson (Dec. 18, 2026)", url: "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states" },
+      { label: "The Times \u2014 ICE prepares to arrest thousands of Somali refugees in the US (Dec. 20, 2026)", url: "https://www.thetimes.com/us/american-politics/article/somali-refugees-deported-trump-administration-marco-rubio-x00ppzh08" }
+    ]
+  },
+  {
     who: "Tucker Carlson",
     date: "December 12, 2026",
     claim: "\"I one time saw an ISIS video, and I will say for ISIS, like, before they executed their prisoners, they looked them right in the eye and said, 'Here's why we're doing this.' \u2026 That's how dignified people behave. They're straightforward about what they're doing. And our rulers are just not.\"",

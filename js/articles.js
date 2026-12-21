@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-klobuchar-somali-police-admission",
+    kicker: "The Receipts Desk",
+    title: "Amy Klobuchar \"Just Accidentally Admitted\" That Somali Refugees Without Residency Are Working as Police Officers and in Airports, Libs of TikTok Announces; She Said Minnesota's 80,000 Somalis \u2014 About 95 Percent of Them U.S. Citizens \u2014 Include Cops and Nurses, and the Only Refugees Facing Removal Are 4,440 People She Was Not Describing",
+    excerpt: "Libs of TikTok says Klobuchar 'accidentally admitted' that Somali refugees without residency work as Minnesota police and in airports. She described the state's roughly 80,000 Somalis \u2014 about 95 percent of them U.S. citizens \u2014 and the only refugees facing removal are 4,440 people she was not describing.",
+    author: "Biff Carrington",
+    date: "December 20, 2026",
+    art: "art-gold",
+    glyph: "\uD83D\uDE94",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "tucker-isis-dignified-people",
     kicker: "The Receipts Desk",
     title: "Tucker Carlson Watched an ISIS Execution Video and Called the Executioners' Conduct \"How Dignified People Behave\"; the United Nations' Term for ISIS's Treatment of Captives Was the War Crime of \"Outrages Upon Personal Dignity\"",
