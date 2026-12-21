@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Tucker Carlson",
+    date: "December 12, 2026",
+    claim: "\"I one time saw an ISIS video, and I will say for ISIS, like, before they executed their prisoners, they looked them right in the eye and said, 'Here's why we're doing this.' \u2026 That's how dignified people behave. They're straightforward about what they're doing. And our rulers are just not.\"",
+    context: "Said on the *Provoked* podcast with Darryl Cooper and Scott Horton (episode 72, published December 12, 2026), arguing that American leaders owe citizens the straight explanations he credited to ISIS executioners. The remark drew cross-spectrum backlash, including from Dan Bongino, and was a top r/Conservative thread on December 20, 2026 (~428 upvotes).",
+    reality: "The scene Carlson praised did not exist as he described it. The ISIS execution videos were staged propaganda: the hostages in them had been beaten, waterboarded, tasered and subjected to repeated mock executions \u2014 ISIS acknowledged running the mock executions until the procedure felt normal, which is why the victims appear calm \u2014 and the on-camera statements were scripts performed for a Western audience, not candid explanations offered to prisoners (U.S. DOJ indictment of \"Beatles\" cell members Kotey and Elsheikh, October 2020). The UN Commission of Inquiry's *Rule of Terror* (November 14, 2014) characterized ISIS's treatment of captives and victims' bodies with the precise inverse of Carlson's word: displays of mutilated bodies \"amounting to the war crimes of outrages upon personal dignity,\" and enforcement brigades perpetrating \"outrages upon personal dignity, torture and cruel treatment.\" Carlson's narrower point \u2014 that American rulers owe the public straight explanations, and his evident non-endorsement of ISIS's aims \u2014 is credited in the article; the entry rests on the factual mischaracterization of the videos and of ISIS's treatment of the people in them. This is Tucker Carlson's 1st entry on the Lie Counter.",
+    sources: [
+      { label: "Jerusalem Post \u2014 Tucker: US-Israeli goals in Iran war 'stupid,' 'absurd' (Dec. 17, 2026)", url: "https://www.jpost.com/international/article-918549" },
+      { label: "UN Commission of Inquiry \u2014 Rule of Terror: Living under ISIS in Syria (Nov. 14, 2014)", url: "https://news.un.org/en/story/2014/11/483642" },
+      { label: "U.S. Department of Justice \u2014 ISIS Militants Charged with Deaths of Americans in Syria (Oct. 7, 2020)", url: "https://www.justice.gov/usao-edva/pr/isis-militants-charged-deaths-americans-syria" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "December 19, 2026",
     claim: "\"MLB is Officially ENDING \u2018Pride Night\u2019 uniforms, rainbow caps, and patches across ALL 30 teams. Commissioner Rob Manfred announced the decision in a memo. Nature is healing.\"",

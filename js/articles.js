@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "tucker-isis-dignified-people",
+    kicker: "The Receipts Desk",
+    title: "Tucker Carlson Watched an ISIS Execution Video and Called the Executioners' Conduct \"How Dignified People Behave\"; the United Nations' Term for ISIS's Treatment of Captives Was the War Crime of \"Outrages Upon Personal Dignity\"",
+    excerpt: "Tucker Carlson called ISIS executioners' on-camera speeches 'how dignified people behave.' The videos were torture-rehearsed propaganda \u2014 and the UN's term for ISIS's treatment of captives was the war crime of 'outrages upon personal dignity.'",
+    author: "Biff Carrington",
+    date: "December 20, 2026",
+    art: "art-purple",
+    glyph: "\uD83C\uDFA4",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "benny-mlb-pride-night-uniforms",
     kicker: "The Receipts Desk",
     title: "\"MLB Is Officially ENDING 'Pride Night' Uniforms Across ALL 30 Teams,\" Benny Johnson Announces; Only 2 Teams Ever Wore Them \u2014 and Pride Nights Aren't Ending, Manfred's Memo Encourages Clubs to Keep Hosting Them",
