@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 22, 2026",
+    claim: "\"DHS just announced that ALL Somalis with refugee status must leave the country by Feb. 15th. Those who self-deport will receive a free flight and $3,000. Those who don't will face immediate deportation and removal.\"",
+    context: "Posted on X, December 22, 2026, at 2:56 p.m. CT (2,767 likes, 370 reposts, 171 replies, 35 quotes, 58,069 impressions at direct API read about an hour later), relaying DHS Secretary Markwayne Mullin's December 22 announcement of a February 15 self-deportation deadline following Secretary of State Marco Rubio's December 19 determination on Somali refugees.",
+    reality: "The determination covers only the roughly 4,440 Somali refugees who have not obtained lawful permanent resident status, out of more than 150,000 Somalis admitted as refugees since 1991; U.S. citizens and green-card holders are not in the class (State Department, December 19, 2026; White House fact sheet, December 19, 2026; NPR, December 21, 2026). The determination, in the White House's own words, \"sets the stage for DHS to begin the process of removing\" that class \u2014 it begins individual removal proceedings and orders no one removed, and a federal court vacated DHS's related detention policy for unadjusted refugees on December 4, 2026 (*Jean A. v. Mullin*). The free flight and $3,000 are the standing Project Homecoming / CBP Home offer made to every nationality since May 2025 \u2014 $1,000 at launch, $3,000 as a holiday rate, $2,600, then $3,000 again \u2014 payable only after a departure is confirmed. \"ALL Somalis with refugee status must leave\" converts a proceedings-opening determination aimed at about three percent of Somali refugees into a population-wide expulsion order that no issued document describes. This is Libs of TikTok's 29th entry on the Lie Counter.",
+    sources: [
+      { label: "U.S. Department of State \u2014 Statement from Assistant Secretary Dylan Johnson (Dec. 2026)", url: "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states" },
+      { label: "Associated Press \u2014 Rubio determines Somali refugees without permanent residence can be deported (Dec. 18, 2026)", url: "https://www.kxl.com/rubio-determines-somali-refugees-without-permanent-residence-can-be-deported/" },
+      { label: "CNN \u2014 Trump administration clears way to begin deporting thousands of Somali refugees (Dec. 18, 2026)", url: "https://www.cnn.com/2026/12/18/politics/trump-administration-deport-somali-refugees" }
+    ]
+  },
+  {
     who: "Laura Loomer",
     date: "December 22, 2026",
     claim: "\"Indians in America overwhelmingly vote Republican.\"",

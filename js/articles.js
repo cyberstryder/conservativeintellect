@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-somalis-refugee-status-feb-15",
+    kicker: "The Receipts Desk",
+    title: "\"ALL Somalis With Refugee Status Must Leave the Country by Feb. 15,\" Libs of TikTok Announces; the Class Is 4,440 People Without Green Cards Out of More Than 150,000 Admitted Since 1991, No One Has Been Ordered Removed, and the $3,000 Is the Standing Offer to Every Nationality \u2014 Paid Only After You Leave",
+    excerpt: "Libs of TikTok says ALL Somalis with refugee status must leave the country by Feb. 15. The actual class is roughly 4,440 refugees without green cards out of more than 150,000 admitted since 1991, no one has been ordered removed, and the $3,000 is the standing self-deport offer to every nationality \u2014 paid only after you leave.",
+    author: "Chip Hollister",
+    date: "December 22, 2026",
+    art: "art-navy",
+    glyph: "\u2708",
+    tags: ["libs of tiktok", "immigration", "fact check"],
+    sample: false
+  },
+  {
     slug: "loomer-indians-vote-republican",
     kicker: "The Receipts Desk",
     title: "\"Indians in America Overwhelmingly Vote Republican,\" Laura Loomer Announces; Carnegie's Latest Survey of Indian Americans Puts Them at 62% Democratic to 19% Republican \u2014 and in 2024 They Broke 61% for Harris to 32% for Trump",
