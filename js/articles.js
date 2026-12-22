@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-musk-millionaires-304-dollars",
+    kicker: "The Receipts Desk",
+    title: "\"Elon Musk Just Made My Children Millionaires,\" Benny Johnson Announces; Each Child Got Two SpaceX Shares Worth About $304, and the $18 Billion \"Landed Today\" Is the Pledge's Ceiling \u2014 $2.8 Billion Landed, Into 9.2 Million Accounts",
+    excerpt: "Benny Johnson says Elon Musk made his children millionaires with $18 billion in shares that 'just landed.' Each child got two SpaceX shares worth about $304; $2.8 billion landed into 9.2 million claimed accounts, and $18 billion is the pledge's ceiling if all 70 million accounts are claimed.",
+    author: "Chip Hollister",
+    date: "December 21, 2026",
+    art: "art-red",
+    glyph: "\uD83D\uDE80",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "reddit-california-free-rent-ab6",
     kicker: "The Receipts Desk",
     title: "California Is \"Offering Illegal Immigrants Free Rent,\" Forum Announces; the Offer Is an Unvoted, Unfunded Bill Whose First Partial Subsidy \u2014 Capped at $2,000, Open to Seniors, Veterans and the Disabled on the Same Terms \u2014 Could Not Be Paid Before January 2029",
