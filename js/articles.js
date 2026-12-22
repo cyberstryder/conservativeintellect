@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-franklin-washington-mosques",
+    kicker: "The Receipts Desk",
+    title: "Ben Franklin Built a Mosque Before the Declaration and George Washington Built One for His Enslaved Muslims, Forum Commenter Announces as \"Historical Fact\"; the First Known American Mosques, Records Show, Date to 1915\u20131925, and the Oldest Surviving One Opened in Iowa in 1934",
+    excerpt: "A top r/Conservative commenter says Ben Franklin built a mosque before the Declaration and George Washington built one for his enslaved Muslims \u2014 'historical fact.' The first known American mosques date to 1915\u20131925, and the oldest surviving one opened in Cedar Rapids in 1934.",
+    author: "Chip Hollister",
+    date: "December 22, 2026",
+    art: "art-navy",
+    glyph: "\uD83D\uDD4C",
+    tags: ["reddit", "history", "fact check"],
+    sample: false
+  },
+  {
     slug: "benny-china-ig-memo-appears-credible",
     kicker: "The Receipts Desk",
     title: "\"Intel Agencies HID Evidence of China's 2020 Election Meddling,\" Benny Johnson Announces; the IG Memo Found Allegations About a Suppressed Minority View \"Appear Credible\" \u2014 the Inspector General's Own Term for \"Worth Congressional Attention,\" Reached in a 14-Day Review That \"Precluded Comprehensive Investigation\"",
