@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Laura Loomer",
+    date: "December 22, 2026",
+    claim: "\"Indians in America overwhelmingly vote Republican.\"",
+    context: "Posted on X, December 22, 2026, at 11:16 a.m. CT (204 likes, 40 reposts, 37 replies, 2 quotes, 9 bookmarks, 14,983 impressions at direct API read about 38 minutes after posting), in a post defending Second Lady Usha Vance against attacks on her Indian heritage and framing her attackers as acting against their own side's voters.",
+    reality: "Indian Americans vote overwhelmingly Democratic, and have in every major survey of them. The Carnegie Endowment's October 2026 Indian American Attitudes Survey (YouGov, 1,000 adults, 861 citizens) found 62% of Indian American citizens intending to vote Democratic for the House against 19% Republican, with party identification at 46% Democratic to 19% Republican. In 2024, Carnegie's survey found 61% of Indian American registered voters for Kamala Harris against 32% for Donald Trump (party ID 47% Democratic, 21% Republican), and the independent AAPI Data/APIAVote 2024 survey found 55% identifying or leaning Democratic against 26% Republican. In 2020 the Carnegie split was 72% Biden to 22% Trump. The genuine trend in the data \u2014 a Republican share rising to roughly one-third in 2024, concentrated among younger men \u2014 makes the claim a distortion as well as an inversion: a growing minority is not an overwhelming majority, and the latest survey shows the Democratic advantage wider, not narrower. This is Laura Loomer's 11th entry on the Lie Counter.",
+    sources: [
+      { label: "Carnegie Endowment / YouGov \u2014 How Indian Americans Plan to Vote in the 2026 Midterms (October 2026 IAAS: 62% Democratic / 19% Republican)", url: "https://m.ceip.org/research/2026/11/indian-american-voting-midterm-election-united-states" },
+      { label: "Carnegie Endowment / YouGov \u2014 Indian Americans in a Time of Turbulence: 2026 Survey Results (IAAS waves incl. 2024: 61% Harris / 32% Trump)", url: "https://m.ceip.org/research/2026/02/indian-americans-in-a-time-of-turbulence-2026-survey-results" },
+      { label: "AAPI Data \u2014 Indian Americans: By the Numbers (2024 Asian American Voter Survey: 55% Dem/lean Dem vs 26% Rep/lean Rep)", url: "https://aapidata.com/featured/indian-americans-by-the-numbers/" }
+    ]
+  },
+  {
     who: "Benny Johnson",
     date: "December 22, 2026",
     claim: "\"BOMBSHELL: Declassified IG memo reveals Intel Agencies HID Evidence of China's 2020 election meddling from Trump and Congress.\"",

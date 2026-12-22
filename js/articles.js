@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "loomer-indians-vote-republican",
+    kicker: "The Receipts Desk",
+    title: "\"Indians in America Overwhelmingly Vote Republican,\" Laura Loomer Announces; Carnegie's Latest Survey of Indian Americans Puts Them at 62% Democratic to 19% Republican \u2014 and in 2024 They Broke 61% for Harris to 32% for Trump",
+    excerpt: "Laura Loomer says Indians in America overwhelmingly vote Republican. Carnegie's newest survey of Indian Americans puts them at 62% Democratic to 19% Republican for the House \u2014 and in 2024 they broke 61% for Harris to 32% for Trump.",
+    author: "Biff Carrington",
+    date: "December 22, 2026",
+    art: "art-red",
+    glyph: "\uD83D\uDDF3",
+    tags: ["laura loomer", "voting", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-franklin-washington-mosques",
     kicker: "The Receipts Desk",
     title: "Ben Franklin Built a Mosque Before the Declaration and George Washington Built One for His Enslaved Muslims, Forum Commenter Announces as \"Historical Fact\"; the First Known American Mosques, Records Show, Date to 1915\u20131925, and the Oldest Surviving One Opened in Iowa in 1934",
