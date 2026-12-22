@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "benny-china-ig-memo-appears-credible",
+    kicker: "The Receipts Desk",
+    title: "\"Intel Agencies HID Evidence of China's 2020 Election Meddling,\" Benny Johnson Announces; the IG Memo Found Allegations About a Suppressed Minority View \"Appear Credible\" \u2014 the Inspector General's Own Term for \"Worth Congressional Attention,\" Reached in a 14-Day Review That \"Precluded Comprehensive Investigation\"",
+    excerpt: "Benny Johnson says a declassified IG memo reveals intel agencies hid evidence of China's 2020 election meddling. The memo found allegations about a suppressed minority view 'appear credible' \u2014 the IG's own threshold term for 'warrants congressional attention,' reached in a 14-day review that precluded comprehensive investigation.",
+    author: "Chip Hollister",
+    date: "December 22, 2026",
+    art: "art-navy",
+    glyph: "\uD83D\uDCDC",
+    tags: ["receipts", "lie-counter"],
+    sample: false
+  },
+  {
     slug: "benny-musk-millionaires-304-dollars",
     kicker: "The Receipts Desk",
     title: "\"Elon Musk Just Made My Children Millionaires,\" Benny Johnson Announces; Each Child Got Two SpaceX Shares Worth About $304, and the $18 Billion \"Landed Today\" Is the Pledge's Ceiling \u2014 $2.8 Billion Landed, Into 9.2 Million Accounts",

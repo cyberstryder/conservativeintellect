@@ -16,6 +16,18 @@
 const LIES = [
   {
     who: "Benny Johnson",
+    date: "December 22, 2026",
+    claim: "\"BOMBSHELL: Declassified IG memo reveals Intel Agencies HID Evidence of China's 2020 election meddling from Trump and Congress.\"",
+    context: "Posted on X, December 22, 2026, at 8:25 a.m. CT (830 likes, 335 reposts, 80 replies, 14 quotes, 41 bookmarks, 21,992 impressions at direct API read about 30 minutes after posting), linking coverage of the Fox determination released by Senator Grassley the day before.",
+    reality: "The memo reveals no such thing, in either direction of the claim. It is a threshold determination that allegations \"appear credible\" \u2014 a standard its author defined as \"a fair probability that the alleged problem exists\" and enough reliability \"to warrant congressional attention,\" reached under a 14-day statutory review that \"precluded comprehensive investigation.\" What allegedly was suppressed was a minority analytical view on possible Chinese influence, not established evidence of meddling: the Intelligence Community's March 2021 assessment judged at high confidence that China \"did not deploy interference efforts and considered but did not deploy influence efforts intended to change the outcome\" of the 2020 election, with the NIO for Cyber's partial dissent being the view at issue. The memo's detailed ruling on the third allegation (reprisal) was \"partially credible,\" not the blanket \"all three appear credible\" of the post's quotation of the summary; the same core complaint was ruled \"not credible\" by the previous inspector general in 2020; and Senator Grassley's response to the memo was to demand an investigation \u2014 the step that decides whether the allegations are true. The underlying allegations are serious and documented enough to warrant that investigation (the IC Ombudsman found attempted politicization and suppression efforts in 2021), and this entry does not judge them false; it judges the post's conversion of them into a revealed, settled fact false. This is Benny Johnson's 25th entry on the Lie Counter.",
+    sources: [
+      { label: "New York Post \u2014 'Widespread' CIA, ODNI 'pressure campaign' kept intel about China's 2020 election interference from Congress: whistleblower (Dec. 14, 2026)", url: "https://nypost.com/2026/12/14/us-news/intelligence-agencies-pressure-campaign-kept-chinas-2020-election-interference-intel-from-congress-whistleblower/" },
+      { label: "National Intelligence Council \u2014 Foreign Threats to the 2020 US Federal Elections, ICA 2020-00078D (Mar. 10, 2021)", url: "https://www.dni.gov/files/ODNI/documents/assessments/ICA-declass-16MAR21.pdf" },
+      { label: "50 U.S.C. \u00a7 3033 \u2014 Inspector General of the Intelligence Community; 14-day 'appears credible' determination, \u00a7 3033(k)(5) (Cornell LII)", url: "https://www.law.cornell.edu/uscode/text/50/3033" }
+    ]
+  },
+  {
+    who: "Benny Johnson",
     date: "December 21, 2026",
     claim: "\"Elon Musk just made my children millionaires\u2026 @elonmusk together with SpaceX have donated over $18 Billion in shares to American children. They just landed in accounts today.\"",
     context: "Posted on X, December 21, 2026, at 4:59 p.m. CT (333 likes, 84 reposts, 37 replies, 28 bookmarks, 17,129 impressions at direct API read about 25 minutes after posting).",
