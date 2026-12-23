@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-national-emergency-overturn-midterms",
+    kicker: "The Receipts Desk",
+    title: "\"Trump Is Very Close to Declaring a National Emergency Designed to Overturn the 2026 Midterm Elections,\" Alex Jones Announces; the Classified DNI Report He Cites Is a Routine Foreign-Interference Assessment the Two Lawmakers Who Read It Say Found Voting Systems Secure \u2014 and the Only Emergency in It Was Declared in 2018, With Sanctions as Its Only Teeth",
+    excerpt: "Alex Jones says Trump is 'very close' to declaring a national emergency to overturn the 2026 midterms, powered by a classified DNI report. The report is the routine foreign-interference assessment required by Trump's own 2018 executive order; the two lawmakers who read it say it found voting systems secure, and its only remedies are sanctions on foreign interferers.",
+    author: "Chip Hollister",
+    date: "December 22, 2026",
+    art: "art-red",
+    glyph: "\u2691",
+    tags: ["alex jones", "elections", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-somalis-refugee-status-feb-15",
     kicker: "The Receipts Desk",
     title: "\"ALL Somalis With Refugee Status Must Leave the Country by Feb. 15,\" Libs of TikTok Announces; the Class Is 4,440 People Without Green Cards Out of More Than 150,000 Admitted Since 1991, No One Has Been Ordered Removed, and the $3,000 Is the Standing Offer to Every Nationality \u2014 Paid Only After You Leave",

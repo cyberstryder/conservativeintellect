@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 22, 2026",
+    claim: "\"Trump Is Very Close To Declaring A National Emergency Designed To Overturn The 2026 Midterm Elections,\" believing \"He Has The Constitutional Authority\" to do so \"After He Received A Classified Report From The Office Of DNI.\"",
+    context: "Posted on X, December 22, 2026, at 7:43 p.m. CT (199 likes, 54 reposts, 63 replies, 1 quote, 30 bookmarks, 24,469 impressions at direct API read about an hour after posting), four days after ODNI transmitted its classified 2026 midterms assessment and two days after President Trump touted that report on Truth Social as proof that \"our Elections are rigged.\"",
+    reality: "The classified report is the routine foreign-interference assessment required after every federal election by Executive Order 13848 \u2014 signed by Trump himself on September 12, 2018 \u2014 and ODNI delivered it December 18, 2026, exactly 45 days after the November 3 election, on the order's own schedule. Its scope is foreign governments and their agents only; it does not audit domestic vote counts or certify winners, and its only remedies are sanctions against foreign interferers. The only national emergency in the matter was declared inside that 2018 order, aimed at foreign interference. The two intelligence-committee leaders who read the 2026 assessment say it found the opposite of a stolen election: Sen. Mark Warner (December 21) said voting systems and election infrastructure \"remained secure\" and the assessment \"should reassure Americans about the integrity of our elections,\" and Rep. Jim Himes, who reviewed it, said of the rigged-election characterization, \"None of this is true. None.\" A congressional official familiar with the document said it found foreign influence efforts but no evidence any foreign actor changed vote totals or outcomes. No statement from the president, the White House, the Pentagon or ODNI announces or prepares an emergency declaration to overturn the midterms, and neither the order nor the emergency-powers statutes it invokes contains any mechanism to decertify state results or unseat a Congress. This is Alex Jones's 20th entry on the Lie Counter.",
+    sources: [
+      { label: "Executive Order 13848 \u2014 Imposing Certain Sanctions in the Event of Foreign Interference in a United States Election (Sept. 12, 2018)", url: "https://www.govinfo.gov/content/pkg/DCPD-201800593/html/DCPD-201800593.htm" },
+      { label: "Sen. Mark Warner \u2014 Statement on 2026 Midterms ICA (Dec. 21, 2026)", url: "https://www.warner.senate.gov/newsroom/press-releases/senate-intel-vice-chairman-warner-statement-on-2026-midterms-ica/" },
+      { label: "News from the States \u2014 Contradicting Trump, 2 top Dems on intel panels say midterm elections were secure (Dec. 22, 2026)", url: "https://northdakotamonitor.com/2026/12/22/repub/contradicting-trump-2-top-dems-on-intel-panels-say-midterm-elections-were-secure/" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 22, 2026",
     claim: "\"DHS just announced that ALL Somalis with refugee status must leave the country by Feb. 15th. Those who self-deport will receive a free flight and $3,000. Those who don't will face immediate deportation and removal.\"",
