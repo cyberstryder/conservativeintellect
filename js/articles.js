@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-does-not-separate-families",
+    kicker: "The Receipts Desk",
+    title: "\"The Trump Admin DOES NOT Separate Families,\" Libs of TikTok Announces; ICE's Own Case File Says \"Interior Separation Is Approved,\" an 8-Year-Old Was Taken at JFK on May 15, 2025 and Placed in Foster Care, and Brookings Counts Roughly 205,000 Children With a Detained Parent",
+    excerpt: "ICE's own case file concludes 'Interior separation is approved.' Maksim, 8, was taken from his parents at JFK on May 15, 2025 and placed in foster care \u2014 and Brookings counts roughly 205,000 children with a detained parent.",
+    author: "Chip Hollister",
+    date: "December 23, 2026",
+    art: "art-slate",
+    glyph: "\uD83E\uDDD2",
+    tags: ["libs of tiktok", "immigration", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-palm-beach-100-million-lost-funding",
     kicker: "The Receipts Desk",
     title: "\"Illegals Cost Taxpayers $100 Million in JUST ONE COUNTY,\" Libs of TikTok Translates; the $100 Million Is Funding the District *Lost* When Nearly 9,000 Foreign-Born Students Left, the District Cannot Legally Know Any Student's Status, and Its Superintendent Names Immigration Enforcement as the Biggest Driver of the Exodus",

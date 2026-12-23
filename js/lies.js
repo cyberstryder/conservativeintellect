@@ -16,6 +16,18 @@
 const LIES = [
   {
     who: "Libs of TikTok",
+    date: "December 23, 2026",
+    claim: "\"I don\u2019t know who needs to hear this but the Trump admin DOES NOT separate families. Illegal aliens can self-deport with their children at any time. Illegal aliens are given the option to take their kids with them when they\u2019re deported. Any illegal alien who\u2019s separated from their children, it\u2019s because they CHOSE that.\"",
+    context: "Posted on X, December 23, 2026, at 12:00 p.m. CT (307 likes, 64 reposts, 29 replies, 2 quotes, 7 bookmarks, 16,179 impressions at direct API read about 25 minutes later), restating DHS's official position that \"ICE does not separate families\" and that separated parents \"willfully choose to not comply.\"",
+    reality: "ICE's own internal case file in a documented second-term case concludes, in writing, \"Interior separation is approved\": on May 15, 2025, 8-year-old Maksim was taken from his parents, Evgeny and Evgeniia, at Kennedy International Airport after they refused deportation to Russia, the country they had fled seeking asylum; his referral form states he \"was separated from his family on 5/15/2025.\" The New York Times documented at least nine such refusal-based separations by August 2025. Maksim's parents later passed their protection screening \u2014 the U.S. determined they cannot be deported to Russia \u2014 yet remained detained while he went to foster care. At scale, nearly 17,900 of ICE's 320,000 fiscal-2026 detention book-ins self-reported being parents of U.S.-citizen children after a July 2025 directive rescinded limits on detaining parents, and Brookings estimated roughly 205,000 children had a detained parent as of May 2026 and about 194,000 had a deported parent through July 2026. The administration separates families as a documented, internally approved practice; the post's \"choice\" is the ultimatum that triggers it. This is Libs of TikTok's 31st entry on the Lie Counter.",
+    sources: [
+      { label: "The New York Times \u2014 Hamed Aleaziz, family separations reporting (Aug. 2025)", url: "https://www.nytimes.com" },
+      { label: "Migration Policy Institute \u2014 Policy Beat, second-term family separation (2026)", url: "https://www.migrationpolicy.org" },
+      { label: "Libs of TikTok \u2014 source post on X, Dec. 23, 2026", url: "https://x.com/libsoftiktok/status/2135797637915853136" }
+    ]
+  },
+  {
+    who: "Libs of TikTok",
     date: "December 22, 2026",
     claim: "\"Translation: Illegals cost taxpayers $100 million in JUST ONE COUNTY in JUST ONE SCHOOL DISTRICT. You are not radicalized enough\"",
     context: "Posted on X, December 22, 2026, at 11:23 p.m. CT (3,437 likes, 612 reposts, 38 replies, 11 quotes, 118 bookmarks, 85,767 impressions at direct API read the next morning), as a \"translation\" of a December 14, 2026 ProPublica and WLRN investigation into the Florida Highway Patrol's immigration enforcement in Palm Beach County, Florida.",
