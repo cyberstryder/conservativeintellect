@@ -17,6 +17,18 @@ const LIES = [
   {
     who: "Libs of TikTok",
     date: "December 23, 2026",
+    claim: "\"You can now attack ICE agents and face 0 consequences thanks to Democrat activist judges\" \u2014 on Judge Rebecca Pennell's overturning of two Spokane ICE-protest convictions.",
+    context: "Posted on X, December 23, 2026, at 2:46 p.m. CT (447 likes, 188 reposts, 62 replies, 12 quotes, 23,393 impressions at direct API read about 40 minutes later).",
+    reality: "No defendant in the Spokane case was charged with or convicted of attacking an ICE agent; the charge was conspiracy under 18 U.S.C. \u00a7 372 to impede federal officers or injure their property over the June 11, 2025 protest. Judge Pennell's acquittal order states there was \"no evidence\" the two acquitted men, Bajun Mavalwalla II and Jac Archer, \"did anything more than agree to or assist in the general goals of the protest,\" which \"did not encompass direct acts of violence or property damage,\" and she faulted the jury instructions. Nor were there zero consequences: six of the nine indicted pleaded guilty, the third trial defendant (Justice Forral) faces a new trial after the judge found evidence of an agreement to disable a transport vehicle, the Justice Department can appeal, and if the acquittals are vacated all three must be retried. This is Libs of TikTok's 33rd entry on the Lie Counter.",
+    sources: [
+      { label: "U.S. Department of Justice \u2014 Eastern Washington jury convicts three defendants of conspiring to impede federal officers (May 28, 2026)", url: "https://www.justice.gov" },
+      { label: "KXLY \u2014 2 of 'Spokane 3' ICE protesters acquitted, third gets new trial (Dec. 23, 2026)", url: "https://www.kxly.com" },
+      { label: "Libs of TikTok \u2014 source post on X, Dec. 23, 2026", url: "https://x.com/libsoftiktok/status/2135839441386344676" }
+    ]
+  },
+  {
+    who: "Libs of TikTok",
+    date: "December 23, 2026",
     claim: "\"Ice cream prices are DOWN 11.1% since Trump took office. What a dumb thing to lie about.\"",
     context: "Posted on X, December 23, 2026, at 1:36 p.m. CT (176 likes, 40 reposts, 20 replies, 4 quotes, 18,329 impressions at direct API read about 20 minutes later), as a rebuttal tagging @CommunityNotes.",
     reality: "The Bureau of Labor Statistics' average price for a half gallon of prepackaged regular ice cream was $6.459 in January 2025, when Trump took office, and $6.138 in November 2025, the latest published month \u2014 down 5.0%, not 11.1%. Year over year the average price is down 4.8%, and the BLS consumer price index for ice cream and related products is down just 1.7% from November 2024. Even the most favorable cherry-pick in the series, from 2025's peak month (August, $6.505) to November, yields 5.6%. Ice cream did get modestly cheaper in 2025; the specific figure in the post is more than double every federal measure, in a post accusing someone else of lying about the same prices. This is Libs of TikTok's 32nd entry on the Lie Counter.",

@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-pennell-attack-ice-zero-consequences",
+    kicker: "The Receipts Desk",
+    title: "\"You Can Now Attack ICE Agents and Face 0 Consequences,\" Posts Libs of TikTok; Nobody in the Case Was Convicted of Attacking Anyone, the Judge Found No Evidence of Violence by the Two Men She Acquitted, Six Co-Defendants Pleaded Guilty, and the Third Faces a New Trial",
+    excerpt: "No defendant in the Spokane case was charged with attacking an ICE agent \u2014 the charge was conspiracy to impede under 18 U.S.C. \u00A7 372. Judge Pennell found no evidence of violence by the two men she acquitted; six of nine pleaded guilty, and the third faces a new trial.",
+    author: "Biff Carrington",
+    date: "December 23, 2026",
+    art: "art-slate",
+    glyph: "\u2696",
+    tags: ["libs of tiktok", "immigration", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-ice-cream-prices-11-percent",
     kicker: "The Receipts Desk",
     title: "\"Ice Cream Prices Are DOWN 11.1% Since Trump Took Office \u2014 What a Dumb Thing to Lie About,\" Posts Libs of TikTok; the Bureau of Labor Statistics Puts the Drop at 5.0% on Its Average Price and 1.7% on Its Ice Cream Index, and No Federal Series Produces Her Number",
