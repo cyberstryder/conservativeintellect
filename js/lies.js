@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 22, 2026",
+    claim: "\"Translation: Illegals cost taxpayers $100 million in JUST ONE COUNTY in JUST ONE SCHOOL DISTRICT. You are not radicalized enough\"",
+    context: "Posted on X, December 22, 2026, at 11:23 p.m. CT (3,437 likes, 612 reposts, 38 replies, 11 quotes, 118 bookmarks, 85,767 impressions at direct API read the next morning), as a \"translation\" of a December 14, 2026 ProPublica and WLRN investigation into the Florida Highway Patrol's immigration enforcement in Palm Beach County, Florida.",
+    reality: "The $100 million in the linked investigation is state funding the School District of Palm Beach County *lost* \u2014 \"a decrease of over $100 million in state funds\" triggered when foreign-born enrollment fell by almost 9,000 students over two school years \u2014 not a cost those students imposed on taxpayers; the loss forced a hiring freeze and the elimination of almost 1,200 positions, about 5% of the district's workforce. The students are counted as foreign-born, a category spanning legal residents, refugees and naturalized citizens, and the district is legally barred from tracking the immigration status of students or parents, so the investigation identifies none of them as \"illegals.\" Superintendent Michael Burke named immigration policy as the biggest driver of the departures, ahead of living costs, birth rates and vouchers. The post inverts the direction of the money, mislabels the population, and reverses the attributed cause of the very figure it cites. This is Libs of TikTok's 30th entry on the Lie Counter.",
+    sources: [
+      { label: "ProPublica and WLRN \u2014 Florida Highway Patrol Turned Its Focus to Immigration Enforcement. The Consequences Have Been Stark. (Dec. 14, 2026)", url: "https://mainstreetindependent.com/articles/2026-12-14-florida-highway-patrol-immigration-arrests-strain-palm-beach-county" },
+      { label: "Florida Politics \u2014 Sunburn, the morning read (Dec. 21, 2026)", url: "https://miamiselect.com/sunburn-the-morning-read-of-whats-hot-in-florida-politics-12-21-26/" },
+      { label: "Libs of TikTok \u2014 source post on X (Dec. 22, 2026)", url: "https://x.com/libsoftiktok/status/2135607103804915774" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 22, 2026",
     claim: "\"Trump Is Very Close To Declaring A National Emergency Designed To Overturn The 2026 Midterm Elections,\" believing \"He Has The Constitutional Authority\" to do so \"After He Received A Classified Report From The Office Of DNI.\"",

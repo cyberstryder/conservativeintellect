@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-palm-beach-100-million-lost-funding",
+    kicker: "The Receipts Desk",
+    title: "\"Illegals Cost Taxpayers $100 Million in JUST ONE COUNTY,\" Libs of TikTok Translates; the $100 Million Is Funding the District *Lost* When Nearly 9,000 Foreign-Born Students Left, the District Cannot Legally Know Any Student's Status, and Its Superintendent Names Immigration Enforcement as the Biggest Driver of the Exodus",
+    excerpt: "Libs of TikTok 'translates' a ProPublica investigation into 'illegals cost taxpayers $100 million.' The $100 million is actually funding the Palm Beach County school district lost when nearly 9,000 foreign-born students left \u2014 a decrease in state funds that eliminated almost 1,200 jobs \u2014 and the district's superintendent names immigration enforcement as the biggest driver of the exodus.",
+    author: "Biff Carrington",
+    date: "December 23, 2026",
+    art: "art-navy",
+    glyph: "\uD83D\uDCB8",
+    tags: ["libs of tiktok", "immigration", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-national-emergency-overturn-midterms",
     kicker: "The Receipts Desk",
     title: "\"Trump Is Very Close to Declaring a National Emergency Designed to Overturn the 2026 Midterm Elections,\" Alex Jones Announces; the Classified DNI Report He Cites Is a Routine Foreign-Interference Assessment the Two Lawmakers Who Read It Say Found Voting Systems Secure \u2014 and the Only Emergency in It Was Declared in 2018, With Sanctions as Its Only Teeth",
