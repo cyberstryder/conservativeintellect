@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-ice-cream-prices-11-percent",
+    kicker: "The Receipts Desk",
+    title: "\"Ice Cream Prices Are DOWN 11.1% Since Trump Took Office \u2014 What a Dumb Thing to Lie About,\" Posts Libs of TikTok; the Bureau of Labor Statistics Puts the Drop at 5.0% on Its Average Price and 1.7% on Its Ice Cream Index, and No Federal Series Produces Her Number",
+    excerpt: "The BLS average price for a half gallon of ice cream fell 5.0% from January to November 2025 \u2014 .459 to .138 \u2014 and its ice cream index is down 1.7% year over year. No federal series produces the claimed 11.1%.",
+    author: "Chip Hollister",
+    date: "December 23, 2026",
+    art: "art-amber",
+    glyph: "\uD83C\uDF66",
+    tags: ["libs of tiktok", "economy", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-does-not-separate-families",
     kicker: "The Receipts Desk",
     title: "\"The Trump Admin DOES NOT Separate Families,\" Libs of TikTok Announces; ICE's Own Case File Says \"Interior Separation Is Approved,\" an 8-Year-Old Was Taken at JFK on May 15, 2025 and Placed in Foster Care, and Brookings Counts Roughly 205,000 Children With a Detained Parent",

@@ -17,6 +17,18 @@ const LIES = [
   {
     who: "Libs of TikTok",
     date: "December 23, 2026",
+    claim: "\"Ice cream prices are DOWN 11.1% since Trump took office. What a dumb thing to lie about.\"",
+    context: "Posted on X, December 23, 2026, at 1:36 p.m. CT (176 likes, 40 reposts, 20 replies, 4 quotes, 18,329 impressions at direct API read about 20 minutes later), as a rebuttal tagging @CommunityNotes.",
+    reality: "The Bureau of Labor Statistics' average price for a half gallon of prepackaged regular ice cream was $6.459 in January 2025, when Trump took office, and $6.138 in November 2025, the latest published month \u2014 down 5.0%, not 11.1%. Year over year the average price is down 4.8%, and the BLS consumer price index for ice cream and related products is down just 1.7% from November 2024. Even the most favorable cherry-pick in the series, from 2025's peak month (August, $6.505) to November, yields 5.6%. Ice cream did get modestly cheaper in 2025; the specific figure in the post is more than double every federal measure, in a post accusing someone else of lying about the same prices. This is Libs of TikTok's 32nd entry on the Lie Counter.",
+    sources: [
+      { label: "Bureau of Labor Statistics \u2014 Average Price Data, series APU0000710411", url: "https://www.bls.gov" },
+      { label: "BLS \u2014 Consumer Price Index, November 2025, ice cream and related products", url: "https://www.bls.gov" },
+      { label: "Libs of TikTok \u2014 source post on X, Dec. 23, 2026", url: "https://x.com/libsoftiktok/status/2135821802060362113" }
+    ]
+  },
+  {
+    who: "Libs of TikTok",
+    date: "December 23, 2026",
     claim: "\"I don\u2019t know who needs to hear this but the Trump admin DOES NOT separate families. Illegal aliens can self-deport with their children at any time. Illegal aliens are given the option to take their kids with them when they\u2019re deported. Any illegal alien who\u2019s separated from their children, it\u2019s because they CHOSE that.\"",
     context: "Posted on X, December 23, 2026, at 12:00 p.m. CT (307 likes, 64 reposts, 29 replies, 2 quotes, 7 bookmarks, 16,179 impressions at direct API read about 25 minutes later), restating DHS's official position that \"ICE does not separate families\" and that separated parents \"willfully choose to not comply.\"",
     reality: "ICE's own internal case file in a documented second-term case concludes, in writing, \"Interior separation is approved\": on May 15, 2025, 8-year-old Maksim was taken from his parents, Evgeny and Evgeniia, at Kennedy International Airport after they refused deportation to Russia, the country they had fled seeking asylum; his referral form states he \"was separated from his family on 5/15/2025.\" The New York Times documented at least nine such refusal-based separations by August 2025. Maksim's parents later passed their protection screening \u2014 the U.S. determined they cannot be deported to Russia \u2014 yet remained detained while he went to foster care. At scale, nearly 17,900 of ICE's 320,000 fiscal-2026 detention book-ins self-reported being parents of U.S.-citizen children after a July 2025 directive rescinded limits on detaining parents, and Brookings estimated roughly 205,000 children had a detained parent as of May 2026 and about 194,000 had a deported parent through July 2026. The administration separates families as a documented, internally approved practice; the post's \"choice\" is the ultimatum that triggers it. This is Libs of TikTok's 31st entry on the Lie Counter.",
