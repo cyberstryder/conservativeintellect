@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-every-republican-sitting-vp",
+    kicker: "The Receipts Desk",
+    title: "\"Every Republican Except Trump Since Nixon Has Been a Sitting VP \u2014 Bush Jr Under Sr,\" Top Comment Explains; George W. Bush Was Never Vice President, Reagan Was Never Vice President, and Exactly One of Six Fits the Pattern",
+    excerpt: "George W. Bush was never vice president \u2014 he was governor of Texas; his father's VP was Dan Quayle and his own was Dick Cheney. Reagan was never a vice president either. Of the six Republican presidents since Nixon, exactly one was a sitting VP elected to the job: George H. W. Bush.",
+    author: "Biff Carrington",
+    date: "December 23, 2026",
+    art: "art-blue",
+    glyph: "\uD83D\uDDF3",
+    tags: ["reddit", "presidents", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-musk-built-ebay",
     kicker: "The Receipts Desk",
     title: "Elon Musk \"Built eBay,\" Forum Commenter's Imaginary Leftist Concedes; eBay Bought Musk's Company for $1.5 Billion in 2002, and the $20 Billion Gift to Children Is So Far Two Shares \u2014 About $304 a Child \u2014 in 9.2 Million Accounts",
