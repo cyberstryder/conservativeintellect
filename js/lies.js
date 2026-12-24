@@ -17,6 +17,18 @@ const LIES = [
   {
     who: "Donald Trump",
     date: "December 23, 2026",
+    claim: "\"SNAP is for those in need, not for criminals and illegal aliens who exploit loopholes and commit fraud. At least 1 in 10 dollars is lost every year to waste, fraud, and abuse.\" \u2014 posted by the official White House account; the same sentence appears in the president's December 23, 2026 executive order: \"At least 1 out of every 10 program dollars is lost each year through waste, fraud, and abuse.\"",
+    context: "Posted on X by @WhiteHouse on December 23, 2026 (767 likes and 41,841 impressions at direct API read), the same day the president signed the SNAP integrity executive order carrying the identical claim.",
+    reality: "The one-in-ten figure is USDA's SNAP payment error rate \u2014 10.93 percent for FY2024, 10.62 percent for FY2025 \u2014 which USDA's Food and Nutrition Service states in its own release is \"not a measure of program fraud.\" The rate measures payment accuracy by state agencies and combines overpayments (9.26 percent) with underpayments (1.67 percent): money eligible families were shorted counts toward the \"lost\" tenth. Fraud is tracked separately: USDA's trafficking study put benefits illegally exchanged for cash at 1.6 percent (2015\u20132017), and of $543.2 million in FY2023 overpayment claims, $68.1 million was fraud, against $375.7 million in household errors and $99.4 million in agency errors. Undocumented immigrants are not eligible for SNAP. The error rate is genuinely high \u2014 about double pre-pandemic levels, and USDA calls it unacceptable state-level waste \u2014 but it is an accuracy statistic, not a theft statistic.",
+    sources: [
+      { label: "USDA Food and Nutrition Service \u2014 SNAP payment error rates for FY 2024 (June 27, 2025)", url: "https://www.fns.usda.gov" },
+      { label: "The White House \u2014 Executive order, Protecting the Integrity of SNAP (Dec. 23, 2026)", url: "https://www.whitehouse.gov" },
+      { label: "White House \u2014 source post on X, Dec. 23, 2026", url: "https://x.com/WhiteHouse/status/2135879240671219805" }
+    ]
+  },
+  {
+    who: "Donald Trump",
+    date: "December 23, 2026",
     claim: "\"Only two presidents in modern history have gotten two farm bills passed during their time in office... And that's President Ronald Reagan and President Donald J. Trump.\"",
     context: "Said at the signing of the 2026 Farm Bill at Mar-a-Lago, December 23, 2026, as quoted by Fox News on X (104 likes at scan read, 3:52 p.m. CT).",
     reality: "Richard Nixon signed the Agricultural Act of 1970 (November 30, 1970) and the Agriculture and Consumer Protection Act of 1973 (August 10, 1973). Franklin D. Roosevelt signed the Agricultural Adjustment Acts of 1933 and 1938, and Harry Truman signed the Agricultural Acts of 1948 and 1949 \u2014 all before Ronald Reagan signed his two (1981, 1985) and Donald Trump signed his (2018, and December 23, 2026). Trump is at least the fifth president to sign two farm bills, not the second; the accurate narrower claim is that he is the first since Reagan to sign two, since George W. Bush's 2008 farm bill was enacted over his veto. In the same claim's December 18 form, Trump added that \"Obama never got it\" \u2014 Obama signed the Agricultural Act of 2014 on February 7, 2014. This is Donald Trump's 10th entry on the Lie Counter.",

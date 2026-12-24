@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "whitehouse-snap-one-in-ten",
+    kicker: "The Receipts Desk",
+    title: "\"At Least 1 in 10 Dollars Is Lost Every Year to Waste, Fraud, and Abuse,\" the White House Announces; the Figure Is USDA's Payment Error Rate, Which USDA Says in the Same Release Is \"Not a Measure of Program Fraud\" \u2014 and Which Counts Underpayments to Eligible Families as Money Lost",
+    excerpt: "The one-in-ten figure is USDA's SNAP payment error rate \u2014 10.93 percent for fiscal 2024 \u2014 which USDA's own release says is 'not a measure of program fraud.' The rate counts underpayments to eligible families; the measured fraud rate, trafficking, is 1.6 percent.",
+    author: "Chip Hollister",
+    date: "December 23, 2026",
+    art: "art-navy",
+    glyph: "\uD83D\uDED2",
+    tags: ["donald trump", "snap", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-every-republican-sitting-vp",
     kicker: "The Receipts Desk",
     title: "\"Every Republican Except Trump Since Nixon Has Been a Sitting VP \u2014 Bush Jr Under Sr,\" Top Comment Explains; George W. Bush Was Never Vice President, Reagan Was Never Vice President, and Exactly One of Six Fits the Pattern",
