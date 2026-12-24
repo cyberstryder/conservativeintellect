@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-musk-built-ebay",
+    kicker: "The Receipts Desk",
+    title: "Elon Musk \"Built eBay,\" Forum Commenter's Imaginary Leftist Concedes; eBay Bought Musk's Company for $1.5 Billion in 2002, and the $20 Billion Gift to Children Is So Far Two Shares \u2014 About $304 a Child \u2014 in 9.2 Million Accounts",
+    excerpt: "Elon Musk did not build eBay \u2014 eBay bought his company, acquiring PayPal for .5 billion in 2002. The SpaceX gift to children is real but so far two shares, about 04 a child, in 9.2 million claimed accounts; the 0 billion is the ceiling if all 70 million eligible accounts are claimed.",
+    author: "Chip Hollister",
+    date: "December 23, 2026",
+    art: "art-violet",
+    glyph: "\uD83D\uDE80",
+    tags: ["reddit", "elon musk", "fact check"],
+    sample: false
+  },
+  {
     slug: "trump-two-farm-bills-only-reagan",
     kicker: "The Receipts Desk",
     title: "\"Only Two Presidents in Modern History Have Gotten Two Farm Bills Passed \u2014 Ronald Reagan and Donald J. Trump,\" the President Announces at His Own Signing; Richard Nixon Signed Farm Bills in 1970 and 1973, Franklin Roosevelt in 1933 and 1938, and Harry Truman in 1948 and 1949",
