@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "trump-two-farm-bills-only-reagan",
+    kicker: "The Receipts Desk",
+    title: "\"Only Two Presidents in Modern History Have Gotten Two Farm Bills Passed \u2014 Ronald Reagan and Donald J. Trump,\" the President Announces at His Own Signing; Richard Nixon Signed Farm Bills in 1970 and 1973, Franklin Roosevelt in 1933 and 1938, and Harry Truman in 1948 and 1949",
+    excerpt: "Richard Nixon signed farm bills in 1970 and 1973, Franklin Roosevelt in 1933 and 1938, and Harry Truman in 1948 and 1949, per the Congressional Research Service. Trump is at least the fifth president to sign two farm bills \u2014 the true claim is that he is the first since Reagan to sign two.",
+    author: "Biff Carrington",
+    date: "December 23, 2026",
+    art: "art-green",
+    glyph: "\uD83C\uDF3E",
+    tags: ["donald trump", "farm bill", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-pennell-attack-ice-zero-consequences",
     kicker: "The Receipts Desk",
     title: "\"You Can Now Attack ICE Agents and Face 0 Consequences,\" Posts Libs of TikTok; Nobody in the Case Was Convicted of Attacking Anyone, the Judge Found No Evidence of Violence by the Two Men She Acquitted, Six Co-Defendants Pleaded Guilty, and the Third Faces a New Trial",
