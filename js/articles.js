@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-entitlements-100-percent-revenue",
+    kicker: "The Receipts Desk",
+    title: "\"Entitlements Consume 100% of Tax Revenue,\" Forum Commenter Declares; the Official Figure Is About 80%, and the Commenter's Own Table Only Gets to 98% by Calling Interest on the Debt an Entitlement",
+    excerpt: "A top forum comment says entitlements eat every tax dollar. The official figure is about 80% \u2014 and the commenter's own table only reaches 98% by counting interest on the debt as an entitlement.",
+    author: "Biff Carrington",
+    date: "December 24, 2026",
+    art: "art-teal",
+    glyph: "\uD83D\uDCB0",
+    tags: ["reddit", "federal budget", "fact check"],
+    sample: false
+  },
+  {
     slug: "whitehouse-snap-one-in-ten",
     kicker: "The Receipts Desk",
     title: "\"At Least 1 in 10 Dollars Is Lost Every Year to Waste, Fraud, and Abuse,\" the White House Announces; the Figure Is USDA's Payment Error Rate, Which USDA Says in the Same Release Is \"Not a Measure of Program Fraud\" \u2014 and Which Counts Underpayments to Eligible Families as Money Lost",
