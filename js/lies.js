@@ -16,6 +16,18 @@
 const LIES = [
   {
     who: "Libs of TikTok",
+    date: "December 27, 2026",
+    claim: "\"Homicides per year in Philadelphia before and after Soros-backed DA Larry Krasner took over. 2013-2017: 271. *Krasner takes over* 2018-2022: 457. 69% jump. We shouldn't have to live like this!\"",
+    context: "Posted on X by Libs of TikTok on December 27, 2026 (496 likes, 130 reposts, 30 replies and 24,443 impressions at direct API read minutes after the scan capture).",
+    reality: "The two figures are unlabeled five-year averages \u2014 no year in either window recorded 271 or 457 homicides \u2014 and as averages they are roughly accurate (about 273 for 2013\u20132017 and 457 for 2018\u20132022 on Philadelphia Police Department totals). The falsity is in the framing. Krasner's pre-pandemic years, 2018\u20132019, averaged about 354; the 457 average is carried by 2020\u20132022, the pandemic years in which the FBI recorded a 29.4% nationwide murder increase in 2020 alone, the largest single-year jump in its records, in cities under every kind of prosecutor. And the window ends in 2022, deleting the rest of the same DA's tenure: 410 homicides in 2023, 269 in 2024 (a 34% fall Pew calls the largest single-year decline in 60 years, 52% below the 2021 peak), and 222 in 2025 \u2014 the lowest total since 1966, per Pew's analysis of PPD year-end data. The omitted 2023\u20132025 years average about 300, below the starting average the post opens with. A scholarly estimate (Hogan, Criminology & Public Policy) does attribute roughly 74 extra homicides a year to Krasner's de-prosecution policies, and the recent decline also tracks national trends and new city leadership \u2014 which is why the entry rests not on Krasner's record being good, but on the chart's method: averages presented as yearly counts, a national spike billed to one local official, and a window closed exactly where the data turn. This is Libs of TikTok's 35th entry on the Lie Counter.",
+    sources: [
+      { label: "Pew Charitable Trusts \u2014 Philadelphia's Homicides at Historic Lows (Dec 15, 2025)", url: "https://www.pew.org/en/research-and-analysis/articles/2025/12/15/philadelphias-homicides-at-historic-lows" },
+      { label: "FBI \u2014 2020 Crime Statistics (murder up 29.4% nationwide)", url: "https://www.fbi.gov/news/press-releases/fbi-releases-2020-crime-statistics" },
+      { label: "Libs of TikTok post, Dec 27, 2026", url: "https://x.com/libsoftiktok/status/2137231628506198262" }
+    ]
+  },
+  {
+    who: "Libs of TikTok",
     date: "December 26, 2026",
     claim: "\"Jasmine Crockett's stock portfolio is up 211% this year as she leaves Congress. She voted AGAINST the stock trading ban just a few weeks ago. Nothing to see here\u2026\"",
     context: "Posted on X by Libs of TikTok on December 26, 2026 (459 likes, 123 reposts, 40 replies and 20,227 impressions at direct API read minutes after the scan capture), the day after the New York Post reported Quiver Quantitative's estimate of Crockett's 2026 portfolio performance.",

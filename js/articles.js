@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-philadelphia-krasner-homicide-window",
+    kicker: "The Receipts Desk",
+    title: "Philadelphia Homicides \"Jumped 69%\" After DA Larry Krasner Took Over, Account Announces; the Window Ends in 2022 \u2014 Under the Same DA, Homicides Then Fell to 222 in 2025, the Lowest Since 1966, and the \"Jump\" Is Mostly a Pandemic That Raised Murder 29.4% Across the Whole Country in One Year",
+    excerpt: "The post's figures are five-year averages with the label removed \u2014 and the window ends in 2022, one year before homicides under the same DA fell to 222, the lowest since 1966.",
+    author: "Biff Carrington",
+    date: "December 27, 2026",
+    art: "art-red",
+    glyph: "\u{1F4CA}",
+    tags: ["libs of tiktok", "philadelphia", "larry krasner", "crime", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-venezuela-fastest-growing",
     kicker: "The Receipts Desk",
     title: "United States Turned Venezuela Into Latin America's Fastest-Growing Economy in 11 Months, Forum Announces; Venezuela, Records Show, Grew Faster Last Year, Before the United States Arrived, and Guyana Grew Three Times Faster This Year",
