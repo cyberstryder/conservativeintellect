@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-venezuela-fastest-growing",
+    kicker: "The Receipts Desk",
+    title: "United States Turned Venezuela Into Latin America's Fastest-Growing Economy in 11 Months, Forum Announces; Venezuela, Records Show, Grew Faster Last Year, Before the United States Arrived, and Guyana Grew Three Times Faster This Year",
+    excerpt: "Guyana grew 21.0% in 2026 to Venezuela's 6.5% \u2014 and Venezuela grew 9% in 2025, before Maduro fell. The recovery predates January.",
+    author: "Chip Hollister",
+    date: "December 27, 2026",
+    art: "art-teal",
+    glyph: "\u{1F4C8}",
+    tags: ["reddit", "venezuela", "economy", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-crockett-211-percent-portfolio",
     kicker: "The Receipts Desk",
     title: "\"Jasmine Crockett's Stock Portfolio Is Up 211% This Year,\" Account Announces, Over a Portfolio of Three Stocks Worth $1,001 to $15,000 Apiece, in Which She Made Zero Trades All Year \u2014 the Gain Is One Vaccine Stock Going Up While She Held It, and the \"Trading Ban\" She Voted Against Bans Buying, Not Holding",
