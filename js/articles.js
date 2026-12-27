@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "trump-somali-scammers-hundreds-of-thousands",
+    kicker: "The Receipts Desk",
+    title: "Biden \"Imported Hundreds of Thousands of Somali SCAMMERS\" Who \"Looted BILLIONS,\" President Announces; the Census Counts 98,079 Somalia-Born People in the Entire United States, Total Somali Refugee Arrivals Since 1991 Are About 151,000, and Every Filed Fraud Case in Minnesota Alleges $442 Million Combined",
+    excerpt: "The Census counts 98,079 Somalia-born people in the entire United States; filed Minnesota fraud cases allege 42 million, not billions; and the terrorism clause was tested by Minnesota's own auditor in 2019 and not substantiated.",
+    author: "Chip Hollister",
+    date: "December 27, 2026",
+    art: "art-navy",
+    glyph: "\u{1F9EE}",
+    tags: ["donald trump", "white house", "somalia", "minnesota", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-philadelphia-krasner-homicide-window",
     kicker: "The Receipts Desk",
     title: "Philadelphia Homicides \"Jumped 69%\" After DA Larry Krasner Took Over, Account Announces; the Window Ends in 2022 \u2014 Under the Same DA, Homicides Then Fell to 222 in 2025, the Lowest Since 1966, and the \"Jump\" Is Mostly a Pandemic That Raised Murder 29.4% Across the Whole Country in One Year",

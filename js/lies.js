@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Donald Trump",
+    date: "December 27, 2026",
+    claim: "\"Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American People, and who are sending this money back to Somalia where it routinely winds up in the hands of criminals, terrorists, and radical jihadists.\"",
+    context: "Statement by President Donald J. Trump posted on Truth Social and carried by the official @WhiteHouse account on X on December 27, 2026, announcing a planned executive order banning U.S.-to-Somalia remittances (3,830 likes, 880 reposts, 422 replies and 105,248 impressions at direct API read within the hour).",
+    reality: "The Census Bureau's 2024 American Community Survey counted 98,079 Somalia-born people in the entire United States \u2014 so \"hundreds of thousands\" of imported Somali scammers cannot exist; the widest Somali population count (259,694 by race) is majority-descendant and, in Minnesota, 58% U.S.-born and roughly 95% citizens per the state demographer. Total Somali refugee resettlement since 1991 is about 151,000 people across five administrations (State Department figures via AP; DHS yearbooks), and the Biden years (fiscal 2021\u20132024) account for roughly 7,000 arrivals. The fraud is real but sized differently in the record: Feeding Our Future was a $250 million scheme (DOJ), all filed Minnesota federal fraud cases allege about $442 million combined with about $256 million proven or admitted, and the only \"billions\" figure is a prosecutor's December 2025 estimate \u2014 \"half or more\" of $18 billion in total Medicaid billing since 2018 \u2014 that he later told Minnesota Public Radio was a generalization with no accounting or financial precision; the largest scheme's convicted ringleader is its U.S.-born founder, Aimee Bock (500 months, $243 million restitution). And Minnesota's Legislative Auditor, reviewing the terrorism-financing version of this claim in 2019, could not substantiate it. The remittances the statement would ban are recorded by the Central Bank of Somalia at $3.134 billion in 2025 from the entire worldwide diaspora \u2014 about 24% of GDP in family support. This is Donald Trump's 12th entry on the Lie Counter.",
+    sources: [
+      { label: "U.S. Census Bureau, ACS 2024 table B05006 \u2014 98,079 Somalia-born residents", url: "https://data.census.gov/table/ACSDT1Y2024.B05006?g=010XX00US$0400000" },
+      { label: "DOJ \u2014 Feeding Our Future ringleader sentenced to 500 months", url: "https://www.justice.gov/opa/pr/feeding-our-future-ringleader-sentenced-500-months" },
+      { label: "White House post carrying the statement, Dec 27, 2026", url: "https://x.com/WhiteHouse/status/2137234060124504459" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 27, 2026",
     claim: "\"Homicides per year in Philadelphia before and after Soros-backed DA Larry Krasner took over. 2013-2017: 271. *Krasner takes over* 2018-2022: 457. 69% jump. We shouldn't have to live like this!\"",
