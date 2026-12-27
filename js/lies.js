@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 26, 2026",
+    claim: "\"Jasmine Crockett's stock portfolio is up 211% this year as she leaves Congress. She voted AGAINST the stock trading ban just a few weeks ago. Nothing to see here\u2026\"",
+    context: "Posted on X by Libs of TikTok on December 26, 2026 (459 likes, 123 reposts, 40 replies and 20,227 impressions at direct API read minutes after the scan capture), the day after the New York Post reported Quiver Quantitative's estimate of Crockett's 2026 portfolio performance.",
+    reality: "The 211% is a modeled estimate, not a trading result. Crockett's entire portfolio was three stocks held since the end of 2025 \u2014 Devon Energy, MGM Resorts International and Moderna \u2014 each disclosed at $1,001\u2013$15,000, and House filings record no trades by her in 2026 at all: she bought nothing and sold nothing. The gain is what happened to that small, untouched portfolio when Moderna rose about 745% on cancer-vaccine hopes; at the disclosure bands, the modeled gain runs from roughly $6,300 to roughly $95,000. The \"stock trading ban\" she voted against \u2014 the Stop Insider Trading Act, passed 296\u2013126 on December 9 \u2014 bans new purchases only and expressly lets members keep and sell existing holdings, which is the stated reason 125 Democrats opposed it and Sen. Merkley blocked the Senate version as too weak. Crockett's gain came wholly from holding, the activity the bill preserves; the bill would not have changed her portfolio by a share. She is leaving Congress because she lost the March Senate primary to James Talarico. The entry rests on the post's arrangement of two true numbers into a false story \u2014 a trading profit that involved no trades, protected by a vote against a bill that would not have affected it. This is Libs of TikTok's 34th entry on the Lie Counter.",
+    sources: [
+      { label: "New York Post, Dec. 25, 2026", url: "https://nypost.com/2026/12/25/us-news/outgoing-lefty-rep-jasmine-crockett-had-a-wildly-successful-year-in-the-stock-market/" },
+      { label: "The claim on X", url: "https://x.com/libsoftiktok/status/2136956396188893477" },
+      { label: "The Federal Examiner, Dec. 26, 2026", url: "https://thefederalexaminer.com/politics/jasmine-crockett-reported-211-percent-stock-surge-patronis-trading-ban" }
+    ]
+  },
+  {
     who: "Donald Trump",
     date: "December 23, 2026",
     claim: "\"SNAP is for those in need, not for criminals and illegal aliens who exploit loopholes and commit fraud. At least 1 in 10 dollars is lost every year to waste, fraud, and abuse.\" \u2014 posted by the official White House account; the same sentence appears in the president's December 23, 2026 executive order: \"At least 1 out of every 10 program dollars is lost each year through waste, fraud, and abuse.\"",

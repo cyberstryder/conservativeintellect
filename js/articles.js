@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-crockett-211-percent-portfolio",
+    kicker: "The Receipts Desk",
+    title: "\"Jasmine Crockett's Stock Portfolio Is Up 211% This Year,\" Account Announces, Over a Portfolio of Three Stocks Worth $1,001 to $15,000 Apiece, in Which She Made Zero Trades All Year \u2014 the Gain Is One Vaccine Stock Going Up While She Held It, and the \"Trading Ban\" She Voted Against Bans Buying, Not Holding",
+    excerpt: "Libs of TikTok announced a 211% portfolio surge and a suspicious vote. The portfolio was three small stocks, the trades all year were zero, and the bill she opposed bans buying \u2014 not the holding that produced the gain.",
+    author: "Chip Hollister",
+    date: "December 26, 2026",
+    art: "art-green",
+    glyph: "\uD83D\uDCC8",
+    tags: ["libs of tiktok", "jasmine crockett", "congress", "stocks", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-entitlements-100-percent-revenue",
     kicker: "The Receipts Desk",
     title: "\"Entitlements Consume 100% of Tax Revenue,\" Forum Commenter Declares; the Official Figure Is About 80%, and the Commenter's Own Table Only Gets to 98% by Calling Interest on the Debt an Entitlement",
