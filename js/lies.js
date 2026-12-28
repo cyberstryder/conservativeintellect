@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 28, 2026",
+    claim: "\"Biden set up a hotline for migrant children to report safety issues with sponsors. 65,000 calls went UNANSWERED. Only ONE person was assigned to answer calls. Kids ended up as s*x slaves. Nobody has gone to prison for this yet.\"",
+    context: "Posted on X by Libs of TikTok on December 28, 2026 as a \"daily reminder\" (431 likes, 119 reposts, 27 replies and 18,876 impressions at direct API read minutes after posting), repeating a claim the account first posted on July 23, 2025 \u2014 this time without the original's \"reportedly\" hedge on the staffing claim.",
+    reality: "HHS's own figure is 65,605 backlogged *reports of concern*, which HHS told Sen. Grassley \"came from UACs, professional staff, the ORR call center, ORR grantees, and other sources\" \u2014 56,591 notifications of concern, 7,346 trafficking reports and 1,688 fraud leads \u2014 not 65,000 unanswered phone calls from children. The \"one person\" claim rests on a single-word answer (\"One\") by witness Ali Hopper at a July 16, 2025 House hearing; the HHS inspector general's September 2026 review describes a contractor-operated National Call Center that handled 1,944 unique safety reports in six months of 2024 and attempted contact in 70 percent of sampled serious cases. The trafficking items were reports to be assessed, not confirmed outcomes. And \"nobody has gone to prison\" is false on HHS's own accounting: by May 6, 2025, backlog processing had yielded 528 investigative leads, 36 prosecutions accepted, 7 indictments, 11 arrests and 3 convictions. This is Libs of TikTok's 36th entry on the Lie Counter.",
+    sources: [
+      { label: "Senate Judiciary: Grassley releases HHS backlog summary, May 29, 2025", url: "https://www.judiciary.senate.gov/press/rep/releases/grassley-exposes-biden-harris-backlog-of-criminal-complaints-in-migrant-children-program" },
+      { label: "Senate Judiciary: HHS data on sponsor vetting", url: "https://www.judiciary.senate.gov/press/rep/releases/new-hhs-data-confirms-biden-harris-admin-placed-tens-of-thousands-of-migrant-children-with-unvetted-sponsors-declined-recommended-home-studies" },
+      { label: "The Libs of TikTok post, Dec 28, 2026", url: "https://x.com/libsoftiktok/status/2137551484736999626" }
+    ]
+  },
+  {
     who: "DC_Draino (Rogan O'Handley)",
     date: "December 28, 2026",
     claim: "\"Bukele removed communist judges who worked alongside the cartels, and now El Salvador hasn't had a single murder in almost a year. Violent cities are a choice. And Democrats choose to maintain them.\"",

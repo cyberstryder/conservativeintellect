@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-hotline-65000-reports-not-calls",
+    kicker: "The Receipts Desk",
+    title: "Libs of TikTok Announces 65,000 Unanswered Hotline Calls, One Person Assigned to Answer Them, and Nobody in Prison; HHS's Own Ledger Says 65,605 Reports From Staff, Grantees and a Call Center \u2014 and 3 Convictions, 11 Arrests and 7 Indictments by May 2025",
+    excerpt: "HHS counted 65,605 backlogged reports of concern from staff, grantees and a call center \u2014 not 65,000 unanswered calls from children \u2014 and backlog processing had produced 3 convictions by May 2025.",
+    author: "Biff Carrington",
+    date: "December 28, 2026",
+    art: "art-red",
+    glyph: "\u{1F4DE}",
+    tags: ["libs of tiktok", "migrant children", "hhs", "hotline", "fact check"],
+    sample: false
+  },
+  {
     slug: "dc-draino-el-salvador-single-murder-year",
     kicker: "The Receipts Desk",
     title: "El Salvador \"Hasn't Had a Single Murder in Almost a Year,\" DC_Draino Announces; the Country's Own Police Counted 61 Murders in 2026 Through December 20 \u2014 Four in November Alone \u2014 and the Judges Bukele's Party Removed in 2021 Were Not Cartel Collaborators but a Court That Had Ruled Against Him and a Prosecutor Investigating His Cabinet",
