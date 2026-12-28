@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-diabetes-more-than-defense",
+    kicker: "The Receipts Desk",
+    title: "Federal Government Spends More Treating Diabetes Than on Defense, Forum Commenter Explains; Federal Data Show $151 Billion Treating Diabetes From Every Payer Combined Against $965 Billion for Defense",
+    excerpt: "Treating diabetes cost 51 billion a year across every payer combined (AHRQ, 2021-22); national defense outlays were 65 billion in fiscal 2026.",
+    author: "Chip Hollister",
+    date: "December 28, 2026",
+    art: "art-navy",
+    glyph: "\u{1F489}",
+    tags: ["diabetes", "defense spending", "reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-mamdani-27-million-contracts",
     kicker: "The Receipts Desk",
     title: "Mamdani \"Caught Funneling $27 Million in Contracts to His Own Team Cronies,\" Headline Announces; the Recipients Were Designated by City Council Members, the $27,093,750 Is a Three-Year Maximum on Five Proposed Contracts With Public Comment Still Open, and the Documented Offense Is a Same-Day Comment Deadline the City Itself Called an Administrative Error",
