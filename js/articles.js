@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-mamdani-27-million-contracts",
+    kicker: "The Receipts Desk",
+    title: "Mamdani \"Caught Funneling $27 Million in Contracts to His Own Team Cronies,\" Headline Announces; the Recipients Were Designated by City Council Members, the $27,093,750 Is a Three-Year Maximum on Five Proposed Contracts With Public Comment Still Open, and the Documented Offense Is a Same-Day Comment Deadline the City Itself Called an Administrative Error",
+    excerpt: "City Council members designated the recipients with Council discretionary funds, the 7,093,750 is a three-year maximum on five proposed contracts, and public comment is still open until January 4.",
+    author: "Chip Hollister",
+    date: "December 28, 2026",
+    art: "art-teal",
+    glyph: "\u{1F3D9}",
+    tags: ["mamdani", "new york", "contracts", "reddit", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-hotline-65000-reports-not-calls",
     kicker: "The Receipts Desk",
     title: "Libs of TikTok Announces 65,000 Unanswered Hotline Calls, One Person Assigned to Answer Them, and Nobody in Prison; HHS's Own Ledger Says 65,605 Reports From Staff, Grantees and a Call Center \u2014 and 3 Convictions, 11 Arrests and 7 Indictments by May 2025",
