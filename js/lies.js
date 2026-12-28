@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 28, 2026",
+    claim: "\"BREAKING: Trump has given the GREEN LIGHT for a GROUND INVASION of CUBA.\"",
+    context: "Post by @RealAlexJones on X on December 28, 2026 (16:05:51 UTC), hours after the U.S. air strike on the Port of Havana (407 likes, 97 reposts, 67 replies and 53,355 impressions at direct API read within the hour). The same account had posted the event as a prediction 72 minutes earlier: \"I called it. A ground invasion is next.\"",
+    reality: "No ground invasion of Cuba has been ordered or announced on any public record. The December 28 operation was an F-35 air strike on a military facility and naval shipyard in the Port of Havana. President Trump told The New York Times no ground troops were involved, told The Wall Street Journal additional strikes were not expected, and U.S. officials told CBS News no further attacks were planned unless Cuba retaliated; his Mar-a-Lago remarks promised a short period of diplomacy followed by unspecified action. Pentagon contingency planning for Cuba exists on paper, with officials stressing no decision had been made \u2014 planning and threats are not a green light, and no outlet reported one. This is Alex Jones's 22nd entry on the Lie Counter.",
+    sources: [
+      { label: "Reuters: US strikes on Cuba \u2014 what we know so far", url: "https://www.reuters.com/world/americas/us-strikes-cuba-what-we-know-so-far-2026-12-28/" },
+      { label: "Reuters: Trump says US military launched precision strike against Cuba", url: "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/" },
+      { label: "The Jones post, Dec 28, 2026", url: "https://x.com/RealAlexJones/status/2137580799826485702" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 28, 2026",
     claim: "\"Biden set up a hotline for migrant children to report safety issues with sponsors. 65,000 calls went UNANSWERED. Only ONE person was assigned to answer calls. Kids ended up as s*x slaves. Nobody has gone to prison for this yet.\"",

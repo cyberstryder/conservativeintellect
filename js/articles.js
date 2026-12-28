@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-cuba-ground-invasion-green-light",
+    kicker: "The Receipts Desk",
+    title: "Trump Has Given the \"GREEN LIGHT for a GROUND INVASION of CUBA,\" Broadcaster Announces; the President Says the Strike Used No Ground Troops and No Further Strikes Are Expected, and No Outlet Anywhere Has Reported an Invasion Order",
+    excerpt: "The December 28 operation was an F-35 air strike; the President told the New York Times no ground troops were involved and told the Wall Street Journal no further strikes are expected. No outlet has reported an invasion order.",
+    author: "Chip Hollister",
+    date: "December 28, 2026",
+    art: "art-navy",
+    glyph: "\u{1F680}",
+    tags: ["alex jones", "cuba", "invasion", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-diabetes-more-than-defense",
     kicker: "The Receipts Desk",
     title: "Federal Government Spends More Treating Diabetes Than on Defense, Forum Commenter Explains; Federal Data Show $151 Billion Treating Diabetes From Every Payer Combined Against $965 Billion for Defense",
