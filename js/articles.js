@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "reddit-maldives-bans-christmas-bikinis",
+    kicker: "The Receipts Desk",
+    title: "Maldives Bans Christmas, Israelis and Bikinis in Series of Announcements, Forum Reports; Government Records Show an Unapproved Circular Its Own Ministry Disowned, a Resort Policy That Never Changed, and a Bikini Rule That Never Applied at Resorts",
+    excerpt: "The Christmas circular was disowned by the ministry that issued it, resorts were told Dec. 26 that policy never changed, and the bikini rule never applied at resorts; the one real ban is a year-old policy made permanent.",
+    author: "Biff Carrington",
+    date: "December 27, 2026",
+    art: "art-teal",
+    glyph: "\u{1F3DD}",
+    tags: ["maldives", "reddit", "christmas", "tourism", "fact check"],
+    sample: false
+  },
+  {
     slug: "trump-cuba-building-missiles-drones",
     kicker: "The Receipts Desk",
     title: "Cuba Is \"Building Missiles and Drones\" and Has Them \"All Over Their Country,\" President Announces; Three Days Earlier He Said \"We Don't Know If They Are Making Weapons or Anything,\" and the Record Shows an Unverified Count of Imported Drones and Soviet Air Defenses From the 1960s",
