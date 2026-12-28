@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "dc-draino-el-salvador-single-murder-year",
+    kicker: "The Receipts Desk",
+    title: "El Salvador \"Hasn't Had a Single Murder in Almost a Year,\" DC_Draino Announces; the Country's Own Police Counted 61 Murders in 2026 Through December 20 \u2014 Four in November Alone \u2014 and the Judges Bukele's Party Removed in 2021 Were Not Cartel Collaborators but a Court That Had Ruled Against Him and a Prosecutor Investigating His Cabinet",
+    excerpt: "El Salvador's own police counted 61 homicides in 2026 through December 20, and the judges removed in 2021 were a court that had ruled against Bukele and a prosecutor investigating his cabinet.",
+    author: "Chip Hollister",
+    date: "December 28, 2026",
+    art: "art-navy",
+    glyph: "\u{1F1F8}\u{1F1FB}",
+    tags: ["dc draino", "el salvador", "bukele", "homicide", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-booster-seat-under-16",
     kicker: "The Receipts Desk",
     title: "California's New Law \"Requires Teenagers Under 16 To Sit In A Booster Seat,\" Broadcaster Announces; the Statute Requires a Seat Belt That Fits, and the Booster Is Only for the Child Whose Belt Doesn't",

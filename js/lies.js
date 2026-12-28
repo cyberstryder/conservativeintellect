@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "DC_Draino (Rogan O'Handley)",
+    date: "December 28, 2026",
+    claim: "\"Bukele removed communist judges who worked alongside the cartels, and now El Salvador hasn't had a single murder in almost a year. Violent cities are a choice. And Democrats choose to maintain them.\"",
+    context: "Posted on X by DC_Draino on December 28, 2026 (67 likes, 23 reposts, 2 replies and 4,088 impressions at direct API read minutes after posting), as a general argument that violent cities are a policy choice maintained by Democrats.",
+    reality: "El Salvador's own police \u2014 the source Bukele's government publicizes daily \u2014 recorded 61 homicides in 2026 through December 20, including four in November 2026, and 82 in all of 2025; the year's 300 homicide-free days by December 22 leave roughly 56 days on which at least one homicide occurred. The real decline, from roughly 6,650 homicides in 2015 to 82 in 2025 (1.3 per 100,000, Latin America's lowest, per InSight Crime), followed the March 2022 state of exception and 90,000-plus arrests, not the judicial purge the post credits \u2014 and the official count excludes police killings, prison deaths and bodies in clandestine graves, so the true toll is higher than 61, not zero. The purge itself is reversed in the post: on May 1, 2021, the Legislative Assembly dominated by Bukele's party dismissed the five Constitutional Chamber magistrates (charged with obstructing the pandemic response) and Attorney General Ra\u00fal Melara, who was investigating corruption in Bukele's cabinet and alleged negotiations between Bukele's government and the gangs; no source describes the removed officials as communists or cartel collaborators, and homicides still totaled 1,152 in 2021 and 495 in 2022. This is DC_Draino's 4th entry on the Lie Counter.",
+    sources: [
+      { label: "CRS: El Salvador \u2014 Authoritarian Actions and U.S. Response (IN11658)", url: "https://www.congress.gov/crs_external_products/IN/PDF/IN11658/IN11658.6.pdf" },
+      { label: "CRS report, HTML edition", url: "https://www.EveryCRSReport.com/files/2021-12-03_IN11658_1bbf546c2e086ce9079f4ed77d75aeaf4ab97d73.html" },
+      { label: "The DC_Draino post, Dec 28, 2026", url: "https://x.com/DC_Draino/status/2137531495807938672" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 27, 2026",
     claim: "\"California's New 2027 Law Requires Teenagers Under 16 To Sit In A Booster Seat!\"",
