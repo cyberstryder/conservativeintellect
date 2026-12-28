@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "trump-cuba-building-missiles-drones",
+    kicker: "The Receipts Desk",
+    title: "Cuba Is \"Building Missiles and Drones\" and Has Them \"All Over Their Country,\" President Announces; Three Days Earlier He Said \"We Don't Know If They Are Making Weapons or Anything,\" and the Record Shows an Unverified Count of Imported Drones and Soviet Air Defenses From the 1960s",
+    excerpt: "Three days after saying the U.S. did not know whether Cuba was making weapons, the President described a nationwide missile and drone industry; the public record shows an unverified count of imported drones and 1960s Soviet air defenses.",
+    author: "Chip Hollister",
+    date: "December 27, 2026",
+    art: "art-navy",
+    glyph: "\u{1F680}",
+    tags: ["donald trump", "cuba", "fox news", "drones", "missiles", "fact check"],
+    sample: false
+  },
+  {
     slug: "trump-somali-scammers-hundreds-of-thousands",
     kicker: "The Receipts Desk",
     title: "Biden \"Imported Hundreds of Thousands of Somali SCAMMERS\" Who \"Looted BILLIONS,\" President Announces; the Census Counts 98,079 Somalia-Born People in the Entire United States, Total Somali Refugee Arrivals Since 1991 Are About 151,000, and Every Filed Fraud Case in Minnesota Alleges $442 Million Combined",
