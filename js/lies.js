@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 27, 2026",
+    claim: "\"California's New 2027 Law Requires Teenagers Under 16 To Sit In A Booster Seat!\"",
+    context: "Post by @RealAlexJones on X on December 27, 2026 (02:12:34 UTC, December 28), promoting his Sunday show and declaring Governor Gavin Newsom \"Officially The Nanny Of The State\" (23 likes, 8 reposts, 7 replies and 11,964 impressions at direct API read within the hour).",
+    reality: "The law is AB 435 (Wilson), Chapter 434, Statutes of 2025, signed October 7, 2025 and operative January 1, 2027. Vehicle Code \u00a7 27360.5 requires a child eight or older but under 16 to be secured in an appropriate child passenger restraint system OR properly restrained by a safety belt \u2014 and AB 435's only change is to define a proper belt by a five-step fit test (back against the seat; knees over the edge; shoulder belt across the center of the chest, not the neck; lap belt low on the thighs; able to stay seated for the whole trip). A booster is the fallback only for a child whose belt fails the test; the bill raises no booster age, changes nothing for children under 8, and sets no new fine (the existing $100 first-offense base fine stands). Legal explainers addressing this exact viral claim open with the correction: \"No, California is not requiring every child up to age 16 to ride in a booster seat.\" This is Alex Jones's 21st entry on the Lie Counter.",
+    sources: [
+      { label: "California Vehicle Code \u00a727360.5 \u2014 the five-step test, operative Jan 1, 2027", url: "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?article=3.3&chapter=5.&division=12.&lawCode=VEH" },
+      { label: "California Assembly Bill 435 \u2014 history and provisions", url: "https://en.wikipedia.org/wiki/California_Assembly_Bill_435" },
+      { label: "The Jones post, Dec 27, 2026", url: "https://x.com/RealAlexJones/status/2137371096051851666" }
+    ]
+  },
+  {
     who: "Donald Trump",
     date: "December 27, 2026",
     claim: "\"They have drones, they have missiles. And they're building missiles and drones. They have them all over their country.\" \u2014 said of Cuba, in the same interview as \"We have a chance to free Cuba.\"",

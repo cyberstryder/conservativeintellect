@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-booster-seat-under-16",
+    kicker: "The Receipts Desk",
+    title: "California's New Law \"Requires Teenagers Under 16 To Sit In A Booster Seat,\" Broadcaster Announces; the Statute Requires a Seat Belt That Fits, and the Booster Is Only for the Child Whose Belt Doesn't",
+    excerpt: "AB 435 lets 8- to 15-year-olds ride on a safety belt alone if it passes a five-step fit test written into the Vehicle Code; a booster is only the fallback for the child whose belt fails.",
+    author: "Biff Carrington",
+    date: "December 27, 2026",
+    art: "art-red",
+    glyph: "\u{1F4BA}",
+    tags: ["alex jones", "california", "booster seat", "ab 435", "fact check"],
+    sample: false
+  },
+  {
     slug: "reddit-maldives-bans-christmas-bikinis",
     kicker: "The Receipts Desk",
     title: "Maldives Bans Christmas, Israelis and Bikinis in Series of Announcements, Forum Reports; Government Records Show an Unapproved Circular Its Own Ministry Disowned, a Resort Policy That Never Changed, and a Bikini Rule That Never Applied at Resorts",
