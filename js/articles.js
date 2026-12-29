@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-mrna-poliovirus-nerve-pathways",
+    kicker: "The Receipts Desk",
+    title: "The mRNA COVID Injections Have \"the Same Effect as the Poliovirus,\" Destroying Nerve Pathways \"Including the Brain,\" Broadcaster Announces; the Shots Contain No Live Virus at All, and CDC Monitoring of 487 Million Doses Found No Link to Nerve Injury",
+    excerpt: "Poliovirus destroys motor neurons by replicating inside them; the mRNA vaccines contain no live virus at all, and CDC monitoring of 487 million doses found no association with Guillain-Barr\u00E9.",
+    author: "Chip Hollister",
+    date: "December 29, 2026",
+    art: "art-navy",
+    glyph: "\u{1F9EC}",
+    tags: ["alex jones", "covid", "vaccines", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-nypd-hired-before-charge",
     kicker: "The Receipts Desk",
     title: "Libs of TikTok Asks How an \"Illegal Alien\" Got a Job With the NYPD \"Especially With a R*pe Charge\"; the NYPD Hired Him in September 2025 With a Work Permit It Says Runs to 2029, the Charge Arrived Ten Months Later in July 2026, and the Department Suspended Him When It Did",

@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 29, 2026",
+    claim: "\"So the mRNA Covid injections, have the same effect as the Poliovirus inside the body by destroying nerve pathways, including the brain..\"",
+    context: "Post by @RealAlexJones on X on December 29, 2026 (16:00:29 UTC), linking a video and an image (113 likes, 47 reposts, 6 replies and 14,267 impressions at direct API read about 22 minutes later).",
+    reality: "Poliovirus destroys nerve cells by being a live, replicating virus: in less than 1% of infections it enters the central nervous system, replicates in anterior horn motor neurons of the spinal cord and destroys them, causing acute flaccid paralysis, and in bulbar cases attacks brain-stem motor neurons (WHO). The mRNA COVID-19 vaccines contain no live virus at all; per the CDC, their mRNA instructs muscle cells to make a piece of the spike protein and is broken down and disposed of within days, never entering the cell nucleus. There is no replicating agent that could infect or destroy nerves. Measured at scale, the outcome also fails: in the CDC's analysis of 487,651,785 doses, Guillain-Barr\u00e9 syndrome reporting after the mRNA vaccines ran at 0.29\u20130.35 per million doses with observed-to-expected ratios below 1 \u2014 \"No associations between mRNA COVID-19 vaccines and risk of GBS were observed\" (JAMA Network Open, 2023) \u2014 and the Vaccine Safety Datalink found post-mRNA GBS incidence of 1.3 per 100,000 person-years, indistinguishable from background. The mRNA vaccines' documented rare risk is myocarditis/pericarditis, a heart finding that is not nerve destruction and does not resemble poliovirus. This is Alex Jones's 23rd entry on the Lie Counter.",
+    sources: [
+      { label: "JAMA Network Open: GBS reports after COVID-19 vaccination (CDC, 487M doses)", url: "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2800871" },
+      { label: "Same study, open-access full text (PMC)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9892957/" },
+      { label: "The Jones post, Dec 29, 2026", url: "https://x.com/RealAlexJones/status/2137941834512863296" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 28, 2026",
     claim: "\"How does an illegal alien get a job with the NYPD?? Especially with a r*pe charge!\"",
