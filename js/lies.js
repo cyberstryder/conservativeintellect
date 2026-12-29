@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 28, 2026",
+    claim: "\"How does an illegal alien get a job with the NYPD?? Especially with a r*pe charge!\"",
+    context: "Posted on X by Libs of TikTok on December 28, 2026 (11:30:23 PM CST), quote-posting Bill Melugin's relay of DHS's December 28 announcement of the ICE arrest of NYPD traffic enforcement agent Md Karibul Hasan Kabbo (2,492 likes, 571 reposts, 108 replies and 68,581 impressions at direct API read minutes after the scan capture).",
+    reality: "The timeline is reversed and the label is disputed. The NYPD hired Kabbo in September 2025; the rape charge arrived in July 2026, roughly ten months after hiring, and the department suspended him without pay when it did \u2014 so he did not get the job \"with\" a rape charge. At hiring, an NYPD spokesperson said, he presented a valid employment authorization document not set to expire until 2029 and was in the US legally, and the department disputed DHS's claim that he was in the country illegally; DHS's position is that his lawful status, begun with a July 2023 admission, was terminated in January 2024. He is a civilian traffic enforcement agent, his charges (third-degree rape; second-degree criminal contempt) are pending rather than proven, and he was already suspended \u2014 not on his way to work \u2014 when ICE arrested him on December 24. This is Libs of TikTok's 37th entry on the Lie Counter.",
+    sources: [
+      { label: "DHS: ICE arrests NYPD employee, Dec 28, 2026", url: "https://www.dhs.gov/news/2026/12/28/ice-arrests-illegal-alien-nypd-employee-charged-anal-rape" },
+      { label: "New York Post: ICE arrests NYPD traffic cop, Dec 28, 2026", url: "https://nypost.com/2026/12/28/us-news/ice-arrests-nypd-traffic-cop-charged-in-bombshell-rape-case/" },
+      { label: "The Libs of TikTok post, Dec 28, 2026", url: "https://x.com/libsoftiktok/status/2137783268321976724" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 28, 2026",
     claim: "\"BREAKING: Trump has given the GREEN LIGHT for a GROUND INVASION of CUBA.\"",

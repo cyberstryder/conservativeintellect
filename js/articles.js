@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-nypd-hired-before-charge",
+    kicker: "The Receipts Desk",
+    title: "Libs of TikTok Asks How an \"Illegal Alien\" Got a Job With the NYPD \"Especially With a R*pe Charge\"; the NYPD Hired Him in September 2025 With a Work Permit It Says Runs to 2029, the Charge Arrived Ten Months Later in July 2026, and the Department Suspended Him When It Did",
+    excerpt: "The NYPD hired him in September 2025 with a work permit it says runs to 2029; the rape charge arrived ten months later, in July 2026, and the department suspended him when it did.",
+    author: "Chip Hollister",
+    date: "December 29, 2026",
+    art: "art-red",
+    glyph: "\u{1F6A6}",
+    tags: ["libs of tiktok", "nypd", "ice", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-cuba-ground-invasion-green-light",
     kicker: "The Receipts Desk",
     title: "Trump Has Given the \"GREEN LIGHT for a GROUND INVASION of CUBA,\" Broadcaster Announces; the President Says the Strike Used No Ground Troops and No Further Strikes Are Expected, and No Outlet Anywhere Has Reported an Invasion Order",
