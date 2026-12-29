@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-who-multiple-sclerosis-announcement",
+    kicker: "The Receipts Desk",
+    title: "\"BREAKING: The World Health Organization Announces That COVID Shots Can Trigger Multiple Sclerosis,\" Broadcaster Reports; the WHO Announced No Such Thing \u2014 the Line Is a 2022 Abstract About Two Patients That the WHO Merely Filed, and the WHO Says There Is No Conclusive Link",
+    excerpt: "The WHO made no such announcement; the line is a 2022 conference abstract on two patients that the WHO merely filed in its research database, and the WHO says there is no conclusive link between COVID vaccination and MS.",
+    author: "Biff Carrington",
+    date: "December 29, 2026",
+    art: "art-red",
+    glyph: "\u{1F9EA}",
+    tags: ["alex jones", "who", "multiple sclerosis", "covid", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-mrna-poliovirus-nerve-pathways",
     kicker: "The Receipts Desk",
     title: "The mRNA COVID Injections Have \"the Same Effect as the Poliovirus,\" Destroying Nerve Pathways \"Including the Brain,\" Broadcaster Announces; the Shots Contain No Live Virus at All, and CDC Monitoring of 487 Million Doses Found No Link to Nerve Injury",
