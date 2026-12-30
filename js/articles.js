@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-mamdani-record-rent",
+    kicker: "The Receipts Desk",
+    title: "Libs of TikTok Announces a \"Record\" $5,295 Manhattan Rent and Prices Rising \"21% Faster\" as Year One of Mamdani \"Affordability\"; the Rent Is 2% Below September's Actual Record, the Price Gap Was 26% in 2025 and 48% in 2024 Under Adams, and the \"NYC-Area\" Yardstick Covers 25 Counties in Three States \u2014 20 of Them Outside the Mayor's City",
+    excerpt: "The ,295 median was 2% below September's record, the faster-than-national price gap ran 26% in 2025 and 48% in 2024 under Adams, and the yardstick covers 25 counties in three states.",
+    author: "Chip Hollister",
+    date: "December 30, 2026",
+    art: "art-red",
+    glyph: "\u{1F3D9}",
+    tags: ["libs of tiktok", "mamdani", "nyc rent", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-washington-supreme-court-commissioner",
     kicker: "The Receipts Desk",
     title: "Libs of TikTok Announces the Washington State Supreme Court \"Ruled in Favor\" of Blocking the Voter-Approved Girls' Sports Ban; the Decision Was One Court Commissioner's Denial of an Emergency Request, the Justices Have Not Ruled, and the Court Has Not Even Decided Whether to Hear the Case",

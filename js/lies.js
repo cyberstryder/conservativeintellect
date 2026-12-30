@@ -16,6 +16,16 @@
 const LIES = [
   {
     who: "Libs of TikTok",
+    date: "December 30, 2026",
+    claim: "\"Manhattan median rent hit a record $5,295 a month,\" presented as part of \"Year one of 'Affordability' under Zohran Mamdani,\" with NYC-area prices \"rising 21% FASTER than the national average.\"",
+    context: "Posted on X by Libs of TikTok on December 30, 2026 (11:34:26 AM CST), summing up Mayor Zohran Mamdani's first year on affordability (695 likes, 181 reposts, 85 replies and 31,295 impressions at direct API read minutes after the scan capture).",
+    reality: "The $5,295 figure is real and the record is invented: the Corcoran Group's November 2026 report, the figure's own source, states $5,295 is 2% below the record high of $5,395 set in September 2026 (Brooklyn's $4,315 was likewise 2% below October's record). The \"NYC-area\" prices are the BLS index for a 25-county, three-state metropolitan area, 20 of whose counties lie outside the mayor's city, and the faster-than-national gap the post bills to Mamdani's first year ran about 26% in 2025 and 48% in 2024 under his predecessor \u2014 on data that runs only through November, with the year-completing report due January 13. The rents the mayor's Rent Guidelines Board actually sets \u2014 roughly one million stabilized apartments \u2014 were frozen at 0% for leases starting October 1, 2026. This is Libs of TikTok's 39th entry on the Lie Counter.",
+    sources: [
+      { label: "The Libs post, Dec 30, 2026", url: "https://x.com/libsoftiktok/status/2138327868098728340" }
+    ]
+  },
+  {
+    who: "Libs of TikTok",
     date: "December 29, 2026",
     claim: "\"The Washington State Supreme Court ruled in favor of a lower court\u2019s decision to block a voter-approved ballot measure that bans males from female sports.\"",
     context: "Posted on X by Libs of TikTok on December 29, 2026 (5:31:34 PM CST), reporting Tuesday's development in the litigation over Washington's Initiative 638 (457 likes, 116 reposts, 47 replies and 20,793 impressions at direct API read minutes after the scan capture).",
