@@ -15,6 +15,16 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 29, 2026",
+    claim: "\"The Washington State Supreme Court ruled in favor of a lower court\u2019s decision to block a voter-approved ballot measure that bans males from female sports.\"",
+    context: "Posted on X by Libs of TikTok on December 29, 2026 (5:31:34 PM CST), reporting Tuesday's development in the litigation over Washington's Initiative 638 (457 likes, 116 reposts, 47 replies and 20,793 impressions at direct API read minutes after the scan capture).",
+    reality: "No such ruling exists. The December 29 decision was issued by Commissioner Michael E. Johnston, the Washington Supreme Court's screening officer, not by the court or its justices. Johnston denied Female Athletes United's emergency request to lift Judge Maureen McKee's December 3 preliminary injunction and let Initiative 638 (passed November 3 with about 56% of the vote) take effect while the case proceeds. He did not rule in favour of the block: he called the constitutionality questions \"debatable,\" decided the emergency motion on relative harm, and the Supreme Court is still weighing whether to hear the appeal at all, with arguments on that question tentatively set for February 17. An interim stay denial by one commissioner was reported as a Supreme Court ruling on the merits. This is Libs of TikTok's 38th entry on the Lie Counter.",
+    sources: [
+      { label: "The Libs post, Dec 29, 2026", url: "https://x.com/libsoftiktok/status/2138055356068872459" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 29, 2026",
     claim: "\"BREAKING: The World Health Organization Announces That COVID Shots Can Trigger Multiple Sclerosis, Causing Your Immune System To Destroy Nerve Pathways & Attack Your Brain / Spinal Chord! Yet, They're Still Recommending That People Take It!\"",

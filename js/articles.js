@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-washington-supreme-court-commissioner",
+    kicker: "The Receipts Desk",
+    title: "Libs of TikTok Announces the Washington State Supreme Court \"Ruled in Favor\" of Blocking the Voter-Approved Girls' Sports Ban; the Decision Was One Court Commissioner's Denial of an Emergency Request, the Justices Have Not Ruled, and the Court Has Not Even Decided Whether to Hear the Case",
+    excerpt: "The decision was Commissioner Michael E. Johnston's denial of an emergency request; the justices have not ruled on Initiative 638 and have not decided whether to hear the case.",
+    author: "Biff Carrington",
+    date: "December 29, 2026",
+    art: "art-red",
+    glyph: "\u{2696}",
+    tags: ["libs of tiktok", "washington", "courts", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-who-multiple-sclerosis-announcement",
     kicker: "The Receipts Desk",
     title: "\"BREAKING: The World Health Organization Announces That COVID Shots Can Trigger Multiple Sclerosis,\" Broadcaster Reports; the WHO Announced No Such Thing \u2014 the Line Is a 2022 Abstract About Two Patients That the WHO Merely Filed, and the WHO Says There Is No Conclusive Link",
