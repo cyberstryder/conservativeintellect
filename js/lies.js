@@ -15,6 +15,16 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 30, 2026",
+    claim: "\"President Trump Was Briefed By Mossad That Iran Delivered Drones To Cuba, So They Could Attack The US! The Goal Of Trump's Strikes Was To Stop An Iranian Assassination Plot Targeting Mar-A-Lago!\"",
+    context: "Post by @RealAlexJones on X on December 30, 2026 (18:03:07 UTC), the day after Reuters reported the 2025 Israeli-intelligence briefings on Cuba (71 likes, 30 reposts, 32 replies and 29,248 impressions at direct API read within the hour).",
+    reality: "Reuters reported an Israeli-intelligence tip \u2014 agency unnamed, raised by Trump's own national security team \u2014 that U.S. intelligence over the last year has not corroborated: it shows Cuba attempted to acquire Iranian technology but does not confirm any drone delivery or any Iranian plan to attack the U.S. Two sources said Mar-a-Lago could be a possible target; no source describes an assassination plot, and Reuters could not determine what role, if any, the intelligence played in the December 28 strikes. On December 30 Netanyahu's office called the reporting \"fake news,\" and Trump himself said only that Cuba's weapons \"could have been\" Iran's. The drones in the administration's own photos include types experts put at roughly 30 and 93 miles' range. This is Alex Jones's 25th entry on the Lie Counter.",
+    sources: [
+      { label: "The Jones post, Dec 30, 2026", url: "https://x.com/RealAlexJones/status/2138335086692991172" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 30, 2026",
     claim: "\"Manhattan median rent hit a record $5,295 a month,\" presented as part of \"Year one of 'Affordability' under Zohran Mamdani,\" with NYC-area prices \"rising 21% FASTER than the national average.\"",

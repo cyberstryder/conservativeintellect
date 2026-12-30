@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-mossad-mar-a-lago-assassination-plot",
+    kicker: "The Receipts Desk",
+    title: "Trump \"Was Briefed By Mossad\" and Bombed Cuba to Stop \"An Iranian Assassination Plot Targeting Mar-A-Lago,\" Alex Jones Announces; Reuters Says U.S. Intelligence Never Corroborated the Drone Delivery, No Source Names Mossad or Any Assassination Plot, and Netanyahu's Office Calls the Underlying Reporting \"Fake News\"",
+    excerpt: "Reuters says U.S. intelligence never corroborated an Iranian drone delivery to Cuba; no source names Mossad or an assassination plot, and Netanyahu's office calls the underlying reporting fake news.",
+    author: "Biff Carrington",
+    date: "December 30, 2026",
+    art: "art-navy",
+    glyph: "\u{1F4E1}",
+    tags: ["alex jones", "cuba", "iran", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-mamdani-record-rent",
     kicker: "The Receipts Desk",
     title: "Libs of TikTok Announces a \"Record\" $5,295 Manhattan Rent and Prices Rising \"21% Faster\" as Year One of Mamdani \"Affordability\"; the Rent Is 2% Below September's Actual Record, the Price Gap Was 26% in 2025 and 48% in 2024 Under Adams, and the \"NYC-Area\" Yardstick Covers 25 Counties in Three States \u2014 20 of Them Outside the Mayor's City",
