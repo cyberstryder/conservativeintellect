@@ -1,4 +1,4 @@
-# Conservative Intellect
+# The Lie Counter
 
 A static satire news site — plain HTML/CSS/JS, no build step, no dependencies.
 Ready to deploy to Cloudflare Pages, Netlify, or any static host.

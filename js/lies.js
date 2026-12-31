@@ -1,5 +1,5 @@
 /* ============================================================
-   Conservative Intellect — Lie Counter data
+   The Lie Counter — Lie Counter data
    The lies.html page reads this list to render the running
    total, the per-person leaderboard, and every entry.
    To log a new lie, add one entry at the TOP of the LIES

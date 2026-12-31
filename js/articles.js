@@ -1,5 +1,5 @@
 /* ============================================================
-   Conservative Intellect — article index
+   The Lie Counter — article index
    The homepage reads this list to render the featured story
    and the "Latest" grid. To add a new article:
      1. Copy articles/template.html to articles/your-slug.html
