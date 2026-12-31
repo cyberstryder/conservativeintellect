@@ -15,6 +15,16 @@
 
 const LIES = [
   {
+    who: "Roger Waters",
+    date: "December 30, 2026",
+    claim: "\"They have been doing brilliantly. They have a way better education system, a better health service. Everything in Cuba is better than it is in the U.S.\"",
+    context: "Said in a social-media video defending Cuba's government around the December 28, 2026 U.S. strikes on Havana; surfaced December 30, 2026 as a top r/Conservative thread (117 upvotes, 99 comments) linking NewsBusters' coverage.",
+    reality: "The Associated Press's December 24, 2026 dispatch from Havana reports blackouts over 30 hours, a shortened school year, more than 100,000 patients awaiting surgery, 80% of medicines unavailable and 2.5 million people without water; UN figures put 76% of essential medicines unavailable and around 900,000 Cubans on food aid. Cuba's infant mortality rate \u2014 the historic showpiece of its health service \u2014 reached 9.9 per 1,000 live births in 2025 on Cuba's own statistics, against 5.52 in the United States (CDC, 2024). Whatever the cause of Cuba's collapse, \"everything\" is not better there now, and the two systems Waters named first \u2014 education and health \u2014 are among the documented casualties. This is Roger Waters' 1st entry on the Lie Counter.",
+    sources: [
+      { label: "Roger Waters statement via r/Conservative thread, Dec 30, 2026", url: "https://www.reddit.com/r/Conservative/comments/1yxfakc/ny_resident_roger_waters_everything_in_cuba_is/" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 30, 2026",
     claim: "\"President Trump Was Briefed By Mossad That Iran Delivered Drones To Cuba, So They Could Attack The US! The Goal Of Trump's Strikes Was To Stop An Iranian Assassination Plot Targeting Mar-A-Lago!\"",

@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "waters-cuba-everything-better",
+    kicker: "The Receipts Desk",
+    title: "\"Everything in Cuba Is Better Than It Is in the U.S.,\" Roger Waters Announces From New York; the AP's Same-Week Dispatch From Havana Counts 100,000 Patients Waiting for Surgery, 80% of Medicines Unavailable, 2.5 Million People Without Water, and a School Year Shortened",
+    excerpt: "The AP's December 24 dispatch from Havana counts 100,000 patients awaiting surgery, 80% of medicines unavailable, 2.5 million people without water, and a shortened school year \u2014 against a claim that everything in Cuba is better.",
+    author: "Chip Hollister",
+    date: "December 30, 2026",
+    art: "art-red",
+    glyph: "\u{1F3E5}",
+    tags: ["roger waters", "cuba", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-mossad-mar-a-lago-assassination-plot",
     kicker: "The Receipts Desk",
     title: "Trump \"Was Briefed By Mossad\" and Bombed Cuba to Stop \"An Iranian Assassination Plot Targeting Mar-A-Lago,\" Alex Jones Announces; Reuters Says U.S. Intelligence Never Corroborated the Drone Delivery, No Source Names Mossad or Any Assassination Plot, and Netanyahu's Office Calls the Underlying Reporting \"Fake News\"",
