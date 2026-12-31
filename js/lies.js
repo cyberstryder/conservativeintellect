@@ -15,6 +15,16 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "December 30, 2026",
+    claim: "\"The murder rate in DC just hit the SECOND LOWEST YEAR EVER in recorded history after Trump cracked down on crime.\"",
+    context: "Posted on X by Libs of TikTok on December 30, 2026 (8:34:58 PM CST), celebrating the District's 2026 homicide figures as a product of the federal crackdown (497 likes, 90 reposts, 37 replies and 21,387 impressions at direct API read minutes after the scan capture).",
+    reality: "The mayor's office the same day put the figure at 92 homicides as of December 30 \u2014 \"the second lowest since 1962,\" not ever: the FBI's historical series records fewer murders in 1957 (78), 1960 (81), 1961 (88) and 1962 (91), plus 88 in 2012, all at lower murder rates (10.2\u201311.7 per 100,000) than 2026's roughly 13 per 100,000. The decline the post credits solely to Trump's crackdown began with a 32% drop in 2024 (274 to 187), completed before he returned to office and more than a year before the August 11, 2025 federal surge, and no completed study isolates any single factor's effect. In MPD's own 2026 data, violent crime overall rose 12% and assaults with a dangerous weapon rose 37% while homicide fell \u2014 and the \"year\" the post declares finished still had a day to run on preliminary figures. This is Libs of TikTok's 40th entry on the Lie Counter.",
+    sources: [
+      { label: "Libs of TikTok on X", url: "https://x.com/libsoftiktok/status/2138463895824085352" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 30, 2026",
     claim: "\"Total Humiliation! Netanyahu Evicted From PM Residence After Refusing To Leave! This Is Unfolding On The Heels Of Texas Demanding Over $200 Million Of Unpaid Bond Funds From Israel & News That Israel Gave Trump Fake Intelligence Of An Imminent Drone Threat From Cuba!\"",

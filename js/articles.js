@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-dc-murder-second-lowest-ever",
+    kicker: "The Receipts Desk",
+    title: "Libs of TikTok Announces DC's Murder Rate \"Just Hit the SECOND LOWEST YEAR EVER\"; the Mayor's Own Release Says Second Lowest Since 1962 \u2014 1957, 1960, 1961 and 1962 All Recorded Fewer Murders, the Fall Began With a 32% Drop in 2024 Before the Crackdown, and DC Violent Crime Overall Is Up 12% This Year",
+    excerpt: "Libs of TikTok announced DC's second-lowest murder year 'ever.' The mayor said 'since 1962' \u2014 and 1957, 1960, 1961, 1962 and 2012 all recorded fewer murders, at lower rates, while DC violent crime overall rose 12% this year.",
+    author: "Biff Carrington",
+    date: "December 30, 2026",
+    art: "art-red",
+    glyph: "\u{1F3DB}",
+    tags: ["libs of tiktok", "washington dc", "crime statistics", "lie counter"],
+    sample: false
+  },
+  {
     slug: "jones-netanyahu-evicted-still-there",
     kicker: "The Tenancy Desk",
     title: "\"Netanyahu Evicted From PM Residence,\" Alex Jones Announces; Netanyahu, CNN Reports, Is Still Living in It and Refusing to Leave \u2014 It Is the New Prime Minister Who Is Staying in a Hotel",
