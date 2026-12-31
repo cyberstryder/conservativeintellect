@@ -15,6 +15,16 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 30, 2026",
+    claim: "\"Total Humiliation! Netanyahu Evicted From PM Residence After Refusing To Leave! This Is Unfolding On The Heels Of Texas Demanding Over $200 Million Of Unpaid Bond Funds From Israel & News That Israel Gave Trump Fake Intelligence Of An Imminent Drone Threat From Cuba!\"",
+    context: "Post by @RealAlexJones on X on December 30, 2026 (21:33:26 UTC), a headline for his broadcast bundling three stories (52 likes, 20 reposts, 5 replies, 1 quote, 2 bookmarks and 17,858 impressions at direct API read within the hour).",
+    reality: "No eviction occurred. CNN reported December 30 that Netanyahu is still living in the Jerusalem apartment serving as the prime minister's residence, three weeks after Gadi Eisenkot took office, and is refusing to leave until Shin Bet security work at his private home is finished \u2014 work i24NEWS reports has not begun; the agreed departure date was January 10, and Eisenkot is living in a hotel. The Texas bonds are not unpaid: Comptroller Don Huffines's November 30 letter asks Israel to buy back Texas's roughly $215 million bond portfolio early, at face value plus interest, because the bonds cannot be sold without Israel's consent; no payment has been missed and Israel has not agreed. And Reuters describes the Israeli Cuba-drone intelligence as uncorroborated by U.S. intelligence \u2014 not fake \u2014 while Trump himself said December 29 the U.S. had no reason to believe a Cuban attack was imminent. This is Alex Jones's 26th entry on the Lie Counter.",
+    sources: [
+      { label: "The Jones post, Dec 30, 2026", url: "https://x.com/RealAlexJones/status/2138388012559994955" }
+    ]
+  },
+  {
     who: "Roger Waters",
     date: "December 30, 2026",
     claim: "\"They have been doing brilliantly. They have a way better education system, a better health service. Everything in Cuba is better than it is in the U.S.\"",

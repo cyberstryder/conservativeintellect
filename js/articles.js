@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-netanyahu-evicted-still-there",
+    kicker: "The Tenancy Desk",
+    title: "\"Netanyahu Evicted From PM Residence,\" Alex Jones Announces; Netanyahu, CNN Reports, Is Still Living in It and Refusing to Leave \u2014 It Is the New Prime Minister Who Is Staying in a Hotel",
+    excerpt: "CNN reports Netanyahu is still living in the prime minister's residence and refusing to leave \u2014 the new prime minister is the one in a hotel; Texas asked for a bond buyback, not unpaid funds; and the Cuba intelligence was uncorroborated, not fake.",
+    author: "Chip Hollister",
+    date: "December 30, 2026",
+    art: "art-navy",
+    glyph: "\u{1F3E0}",
+    tags: ["alex jones", "netanyahu", "israel", "fact check"],
+    sample: false
+  },
+  {
     slug: "waters-cuba-everything-better",
     kicker: "The Receipts Desk",
     title: "\"Everything in Cuba Is Better Than It Is in the U.S.,\" Roger Waters Announces From New York; the AP's Same-Week Dispatch From Havana Counts 100,000 Patients Waiting for Surgery, 80% of Medicines Unavailable, 2.5 Million People Without Water, and a School Year Shortened",
