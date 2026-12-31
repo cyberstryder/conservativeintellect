@@ -16,6 +16,18 @@
 const LIES = [
   {
     who: "Libs of TikTok",
+    date: "December 31, 2026",
+    claim: "\"The 8th Circuit Court of Appeals just ruled 2-1 that California's law banning parental notification of gender transitions at school likely violates parents constitutional rights.\"",
+    context: "Posted on X by Libs of TikTok on December 31, 2026 (2:34:51 PM CST), announcing the ruling in City of Huntington Beach v. Bonta as a \"BIG WIN\" (1,178 likes, 191 reposts, 48 replies and 33,184 impressions at direct API read minutes after the scan capture).",
+    reality: "The ruling came from the Ninth Circuit \u2014 the only federal appeals court with jurisdiction over California, per the court's own site; the Eighth Circuit covers the Midwest and cannot hear a California case. AB 1955 does not ban parental notification; it bars districts from *requiring* disclosure without the student's consent, and voluntary disclosure was never prohibited. And the 2-1 panel's preliminary injunction protects the seven parents who sued, while the court upheld the dismissal of the named plaintiff, the City of Huntington Beach, for lack of standing; the law was not struck down statewide. This is Libs of TikTok's 41st entry on the Lie Counter.",
+    sources: [
+      { label: "Libs of TikTok's X post", url: "https://x.com/libsoftiktok/status/2138735658612961706" },
+      { label: "Bloomberg Law, December 31, 2026", url: "https://news.bloomberglaw.com" },
+      { label: "New York Post, December 31, 2026", url: "https://nypost.com" }
+    ]
+  },
+  {
+    who: "Libs of TikTok",
     date: "December 30, 2026",
     claim: "\"The murder rate in DC just hit the SECOND LOWEST YEAR EVER in recorded history after Trump cracked down on crime.\"",
     context: "Posted on X by Libs of TikTok on December 30, 2026 (8:34:58 PM CST), celebrating the District's 2026 homicide figures as a product of the federal crackdown (497 likes, 90 reposts, 37 replies and 21,387 impressions at direct API read minutes after the scan capture).",

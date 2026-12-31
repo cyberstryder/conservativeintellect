@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-8th-circuit-california-ruling",
+    kicker: "The Receipts Desk",
+    title: "\"The 8th Circuit Just Ruled 2-1 That California's Law Banning Parental Notification Likely Violates Parents' Constitutional Rights,\" Libs of TikTok Announces; the Ruling Came From the Ninth Circuit \u2014 the Eighth Has No Jurisdiction Over California \u2014 the Law Bars Required Disclosure, Not Notification, and the Injunction Covers Seven Parents, Not the State",
+    excerpt: "Wrong court, wrong law, wrong scope \u2014 the win was real, the announcement wasn't.",
+    author: "Chip Hollister",
+    date: "December 31, 2026",
+    art: "art-red",
+    glyph: "⚖️",
+    tags: ["libs of tiktok", "courts", "california", "ninth circuit"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-dc-murder-second-lowest-ever",
     kicker: "The Receipts Desk",
     title: "Libs of TikTok Announces DC's Murder Rate \"Just Hit the SECOND LOWEST YEAR EVER\"; the Mayor's Own Release Says Second Lowest Since 1962 \u2014 1957, 1960, 1961 and 1962 All Recorded Fewer Murders, the Fall Began With a 32% Drop in 2024 Before the Crackdown, and DC Violent Crime Overall Is Up 12% This Year",
