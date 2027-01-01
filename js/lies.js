@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Laura Loomer",
+    date: "January 1, 2027",
+    claim: "\"Wouldn't be surprised if it's an Islamic terrorist attack on New Year\" \u2014 followed within seventeen minutes by \"What are the odds this is Islamic terror in Mamdani's New York?\" and \"Could possibly be an Islamic terror attack on New Years Day\u2026\"",
+    context: "Posted on X by Laura Loomer on January 1, 2027, at 10:50, 10:56 and 11:07 a.m. CST \u2014 19, 25 and 36 minutes after an 11:31 a.m. ET box-truck explosion on East 10th Street in the East Village that hospitalized at least three people. Her stated source was a phone call from a friend in New York City. The lead post had 1,410 likes, 522 reposts and 74,491 impressions at direct API read.",
+    reality: "At the time of all three posts, and in the latest reporting checked, no official had attributed the explosion to anyone: the New York Post reports police were still investigating the cause of the 11:31 a.m. blast, ABC7 names no cause or suspect, and FDNY radio traffic records only the response \u2014 an all-hands call, three victims removed, searches negative. A same-hour post from Benny Johnson on the identical explosion stated the available fact: \"The cause is still unknown.\" Loomer named a culprit's religion three times in seventeen minutes on a friend's phone call, while the people investigating the blast were saying nothing of the kind \u2014 and their first assessment, reported within hours, is that the explosion was accidental: a man living in the truck, cooking, with propane. This is Laura Loomer's 12th entry on the Lie Counter.",
+    sources: [
+      { label: "Loomer's lead post", url: "https://x.com/LauraLoomer/status/2139041463837114473" },
+      { label: "New York Post", url: "https://nypost.com/2027/01/01/us-news/box-truck-explodes-in-nyc-at-least-3-injured/" },
+      { label: "NBC New York", url: "https://nbcnewyork.app.link/i9SH9lTMl9b" }
+    ]
+  },
+  {
     who: "Alex Jones",
     date: "December 31, 2026",
     claim: "\"\ud83d\udc89MUST-SEE: CDC KNEW MMR VACCINE CAUSED AUTISM & COVERED IT UP! Secretly Recorded Calls With CDC Scientist Dr. William Thompson Prove CDC Hid MMR Vaccine & Autism Data In 2014!\"",

@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "loomer-east-village-truck-explosion-islamic-terror",
+    kicker: "The Receipts Desk",
+    title: "\"Wouldn't Be Surprised If It's an Islamic Terrorist Attack,\" Laura Loomer Announces, 19 Minutes After a Box Truck Explodes in the East Village; Officials' Initial Assessment Is an Accident \u2014 a Man Cooking in the Truck He Lived In \u2014 and Her Source Is a Friend Who Called Her",
+    excerpt: "Nineteen minutes after the blast, Laura Loomer had a culprit, a religion and a motive. The officials actually investigating it have an initial assessment, and it points the other way.",
+    author: "Biff Carrington",
+    date: "January 1, 2027",
+    art: "art-red",
+    glyph: "\uD83D\uDCA5",
+    tags: ["laura loomer", "new york", "explosion", "fact check"],
+    sample: false
+  },
+  {
     slug: "jones-mmr-autism-coverup-recycled",
     kicker: "The Public Health Desk",
     title: "\"CDC Knew MMR Vaccine Caused Autism & Covered It Up,\" Alex Jones Announces, Presenting as Proof a Set of 2014 Phone Calls Whose Only Paper Was Retracted in 2014 \u2014 and Whose \"Whistleblower\" Said Vaccines Save Lives and No Parent Should Skip Them",
