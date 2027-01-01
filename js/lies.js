@@ -15,6 +15,18 @@
 
 const LIES = [
   {
+    who: "Alex Jones",
+    date: "December 31, 2026",
+    claim: "\"\ud83d\udc89MUST-SEE: CDC KNEW MMR VACCINE CAUSED AUTISM & COVERED IT UP! Secretly Recorded Calls With CDC Scientist Dr. William Thompson Prove CDC Hid MMR Vaccine & Autism Data In 2014!\"",
+    context: "Post by @RealAlexJones on X on December 31, 2026 (2027-01-01T00:12:36 UTC), presenting the 2014 Hooker\u2013Thompson recordings as proof of a CDC cover-up (108 likes, 34 reposts, 13 replies, 1 quote, 24 bookmarks and 17,537 impressions at direct API read within the hour).",
+    reality: "The calls prove no such thing. The only paper built on them \u2014 Hooker's 2014 reanalysis claiming a hidden MMR\u2013autism link in African American boys \u2014 was retracted by Translational Neurodegeneration in October 2014 over Hooker's undisclosed conflicts of interest and concerns about the validity of its methods and statistical analysis; independent reviews found the subgroup signal disappeared under fuller analysis. Thompson himself stated on August 27, 2014 that vaccines \"have saved and continue to save countless lives\" and that he \"would never suggest that any parent avoid vaccinating children of any race.\" And the largest study of the question, Hviid et al. (Annals of Internal Medicine, 2019), followed 657,461 Danish children and found no association between MMR vaccination and autism in any subgroup (adjusted HR 0.93, 95% CI 0.85\u20131.02). This is Alex Jones's 27th entry on the Lie Counter.",
+    sources: [
+      { label: "Alex Jones's X post", url: "https://x.com/RealAlexJones/status/2138790457857774013" },
+      { label: "Retraction Watch \u2014 Hooker 2014 retraction", url: "https://retractionwatch.com" },
+      { label: "Hviid et al., Annals of Internal Medicine, 2019", url: "https://www.acpjournals.org" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "December 31, 2026",
     claim: "\"The 8th Circuit Court of Appeals just ruled 2-1 that California's law banning parental notification of gender transitions at school likely violates parents constitutional rights.\"",

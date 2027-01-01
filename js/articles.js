@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "jones-mmr-autism-coverup-recycled",
+    kicker: "The Public Health Desk",
+    title: "\"CDC Knew MMR Vaccine Caused Autism & Covered It Up,\" Alex Jones Announces, Presenting as Proof a Set of 2014 Phone Calls Whose Only Paper Was Retracted in 2014 \u2014 and Whose \"Whistleblower\" Said Vaccines Save Lives and No Parent Should Skip Them",
+    excerpt: "A 2014 retraction, sold as a fresh confession.",
+    author: "Chip Hollister",
+    date: "December 31, 2026",
+    art: "art-navy",
+    glyph: "💉",
+    tags: ["alex jones", "vaccines", "cdc", "mmr"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-8th-circuit-california-ruling",
     kicker: "The Receipts Desk",
     title: "\"The 8th Circuit Just Ruled 2-1 That California's Law Banning Parental Notification Likely Violates Parents' Constitutional Rights,\" Libs of TikTok Announces; the Ruling Came From the Ninth Circuit \u2014 the Eighth Has No Jurisdiction Over California \u2014 the Law Bars Required Disclosure, Not Notification, and the Injunction Covers Seven Parents, Not the State",
