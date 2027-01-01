@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "libsoftiktok-lacie-nelson-parole-commutation",
+    kicker: "The Receipts Desk",
+    title: "\"Colorado Gov. Jared Polis Just Freed Lacie Nelson,\" Libs of TikTok Announces; He Commuted Her to Parole \u2014 the Conviction Stands \u2014 After 17 Years of a 12-to-Life Sentence in a Case Where Her First Jury Hung and the Co-Defendant Was Acquitted",
+    excerpt: "A commutation to parole after 17 years became 'just freed' \u2014 with the hung jury, the acquitted co-defendant and the admit-guilt treatment rule all left out of the post.",
+    author: "Biff Carrington",
+    date: "January 1, 2027",
+    art: "art-navy",
+    glyph: "\u2696",
+    tags: ["libs of tiktok", "colorado", "polis", "commutation", "fact check"],
+    sample: false
+  },
+  {
     slug: "loomer-east-village-truck-explosion-islamic-terror",
     kicker: "The Receipts Desk",
     title: "\"Wouldn't Be Surprised If It's an Islamic Terrorist Attack,\" Laura Loomer Announces, 19 Minutes After a Box Truck Explodes in the East Village; Officials' Initial Assessment Is an Accident \u2014 a Man Cooking in the Truck He Lived In \u2014 and Her Source Is a Friend Who Called Her",

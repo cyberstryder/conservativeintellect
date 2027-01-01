@@ -15,6 +15,16 @@
 
 const LIES = [
   {
+    who: "Libs of TikTok",
+    date: "January 1, 2027",
+    claim: "\"Colorado Gov. Jared Polis just freed Lacie Nelson, who was convicted of sexually assaulting children. She walks out of prison on Jan. 15, and Polis's order says she doesn't have to complete sex offender treatment or register as a sex offender.\"",
+    context: "Posted on X by Libs of TikTok on January 1, 2027 (2:02:00 PM CST), announcing Governor Polis's December 30 clemency round (871 likes, 366 reposts, 72 replies and 48,105 impressions at direct API read minutes after the scan capture).",
+    reality: "Polis commuted Nelson's sentence; he did not pardon or free her. The governor's own announcement distinguishes the two \u2014 a pardon removes the crime from the record, a commutation changes a sentence \u2014 and the commutation order releases her to parole on January 15, 2027 on a one-year parole term with her conviction in place. The post also omits the record its framing depends on readers not knowing: Nelson has been incarcerated since April 1, 2009 on a 12-to-life sentence; her first trial ended in a hung jury after she declined a probation-only plea offer while maintaining her innocence; the co-defendant at the center of the same allegations, her sister-in-law Shannon Gonser, was acquitted of all charges at her 2010 retrial; and the sex-offender treatment she had not completed is a program that requires participants to admit guilt \u2014 the barrier her federal civil-rights lawsuit challenged. The order's treatment and registration exemptions are real, and the commutation is legitimately debatable; \"just freed\" is not what happened. This is Libs of TikTok's 42nd entry on the Lie Counter.",
+    sources: [
+      { label: "Libs of TikTok post", url: "https://x.com/libsoftiktok/status/2139089781623816257" }
+    ]
+  },
+  {
     who: "Laura Loomer",
     date: "January 1, 2027",
     claim: "\"Wouldn't be surprised if it's an Islamic terrorist attack on New Year\" \u2014 followed within seventeen minutes by \"What are the odds this is Islamic terror in Mamdani's New York?\" and \"Could possibly be an Islamic terror attack on New Years Day\u2026\"",
