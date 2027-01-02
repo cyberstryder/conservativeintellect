@@ -17,6 +17,16 @@ const LIES = [
   {
     who: "Laura Loomer",
     date: "January 1, 2027",
+    claim: "\"The President just said Iran was planning to gas Amercians with aerosolized fentanyl. The 'neocons' were right. The war with Iran is saving millions of American lives.\"",
+    context: "Posted on X by Laura Loomer on January 1, 2027, at 8:27 p.m. CST \u2014 about three hours after President Trump announced the renewed U.S.\u2013Israeli strikes on Iran \u2014 as a reply to \"Nick.\" The post had 1,118 likes, 189 reposts and 34,951 impressions at direct API read.",
+    reality: "Trump accused Iran of \"plans to disperse aerosolized fentanyl over large population centers\" \u2014 naming no Americans and, per the Associated Press, providing \"no evidence of such a claim\"; The Times likewise records the allegation was made \"without any evidence.\" The intelligence reporting behind it, per CNN as summarized by The Times, shows Iran \"expressed interest\" in developing a carfentanil analogue and \"discussing ways they might employ those weapons,\" and that \"US intelligence has not identified any imminent threat from such weapons.\" Iran does have a documented research history with fentanyl-based agents (Levitt, 2024, via WSJ), with no proof of transfer to any proxy \u2014 research and interest, not a demonstrated operational plan against Americans. No source anywhere estimates millions of American lives at risk or saved; that figure is Loomer's alone. This is Laura Loomer's 14th entry on the Lie Counter.",
+    sources: [
+      { label: "Laura Loomer post", url: "https://x.com/LauraLoomer/status/2139186898593792342" }
+    ]
+  },
+  {
+    who: "Laura Loomer",
+    date: "January 1, 2027",
     claim: "\"Sources tell me nearly 100 senior Iranian officials have been liquidated so far tonight in airstrikes conducted by the US and Israel.\"",
     context: "Posted on X by Laura Loomer on January 1, 2027, at 6:03 p.m. CST \u2014 roughly forty minutes after President Trump announced the renewed U.S.\u2013Israeli strikes on Iran, while the strikes were ongoing. The post had 9,310 likes, 1,423 reposts and 133,408 impressions at direct API read.",
     reality: "At the time of the post, and in the latest reporting checked, no government \u2014 American, Israeli or Iranian \u2014 had confirmed a single senior Iranian official killed, and no casualty toll of any kind had been released. The only concrete toll reported, from Iran's state-linked Fars agency, was at least two people killed and 20 injured in Mashhad. Reporting on the leadership strikes names about six targets \u2014 Supreme Leader Mojtaba Khamenei (fate unknown, per Reuters), IRGC commander Ahmad Vahidi, Vice President Mohammad Reza Aref, Parliament Speaker Mohammad Bagher Ghalibaf, Chief Justice Gholam-Hossein Mohseni-Eje'i and Interior Minister Eskandar Momeni \u2014 with every outcome unconfirmed; The Times states it is \"not yet clear whether there were any casualties.\" Loomer's figure exceeds the entire named target list by some ninety-four, sourced only to unnamed \"sources,\" published inside the first hour of the strikes. This is Laura Loomer's 13th entry on the Lie Counter.",

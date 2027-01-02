@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "loomer-iran-fentanyl-gas-millions-saved",
+    kicker: "The Receipts Desk",
+    title: "Iran \"Was Planning to Gas Americans With Aerosolized Fentanyl\" and the War \"Is Saving Millions of American Lives,\" Laura Loomer Announces; the President Named No Americans and Offered No Evidence, and the Intelligence Describes Interest in a Fentanyl Analogue, Discussion of Its Use, and No Imminent Threat",
+    excerpt: "The President said 'large population centers' and offered no evidence; the intelligence describes interest in a fentanyl analogue, discussion of its use, and no imminent threat. Her version added the American victims, the certainty, and millions of lives saved.",
+    author: "Biff Carrington",
+    date: "January 1, 2027",
+    art: "art-navy",
+    glyph: "\uD83E\uDDEA",
+    tags: ["laura loomer", "iran", "fentanyl", "fact check"],
+    sample: false
+  },
+  {
     slug: "loomer-nearly-100-iranian-officials-liquidated",
     kicker: "The Receipts Desk",
     title: "\"Nearly 100 Senior Iranian Officials Have Been Liquidated,\" Laura Loomer Announces, Citing Sources; the Confirmed Count Is Zero, the Only Toll Reported Anywhere Is Two Dead in Mashhad, and the Fate of the One Supreme Leader Targeted Is Unknown",
