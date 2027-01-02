@@ -15,6 +15,16 @@
 
 const LIES = [
   {
+    who: "Laura Loomer",
+    date: "January 1, 2027",
+    claim: "\"Sources tell me nearly 100 senior Iranian officials have been liquidated so far tonight in airstrikes conducted by the US and Israel.\"",
+    context: "Posted on X by Laura Loomer on January 1, 2027, at 6:03 p.m. CST \u2014 roughly forty minutes after President Trump announced the renewed U.S.\u2013Israeli strikes on Iran, while the strikes were ongoing. The post had 9,310 likes, 1,423 reposts and 133,408 impressions at direct API read.",
+    reality: "At the time of the post, and in the latest reporting checked, no government \u2014 American, Israeli or Iranian \u2014 had confirmed a single senior Iranian official killed, and no casualty toll of any kind had been released. The only concrete toll reported, from Iran's state-linked Fars agency, was at least two people killed and 20 injured in Mashhad. Reporting on the leadership strikes names about six targets \u2014 Supreme Leader Mojtaba Khamenei (fate unknown, per Reuters), IRGC commander Ahmad Vahidi, Vice President Mohammad Reza Aref, Parliament Speaker Mohammad Bagher Ghalibaf, Chief Justice Gholam-Hossein Mohseni-Eje'i and Interior Minister Eskandar Momeni \u2014 with every outcome unconfirmed; The Times states it is \"not yet clear whether there were any casualties.\" Loomer's figure exceeds the entire named target list by some ninety-four, sourced only to unnamed \"sources,\" published inside the first hour of the strikes. This is Laura Loomer's 13th entry on the Lie Counter.",
+    sources: [
+      { label: "Laura Loomer post", url: "https://x.com/LauraLoomer/status/2139150663947092143" }
+    ]
+  },
+  {
     who: "Libs of TikTok",
     date: "January 1, 2027",
     claim: "\"Colorado Gov. Jared Polis just freed Lacie Nelson, who was convicted of sexually assaulting children. She walks out of prison on Jan. 15, and Polis's order says she doesn't have to complete sex offender treatment or register as a sex offender.\"",

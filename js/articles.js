@@ -21,6 +21,18 @@
 
 const ARTICLES = [
   {
+    slug: "loomer-nearly-100-iranian-officials-liquidated",
+    kicker: "The Receipts Desk",
+    title: "\"Nearly 100 Senior Iranian Officials Have Been Liquidated,\" Laura Loomer Announces, Citing Sources; the Confirmed Count Is Zero, the Only Toll Reported Anywhere Is Two Dead in Mashhad, and the Fate of the One Supreme Leader Targeted Is Unknown",
+    excerpt: "Forty minutes into a bombing campaign, unnamed sources produced a body count of nearly 100 senior officials; the governments on both sides have so far confirmed none, and the named target list runs to about six men.",
+    author: "Chip Hollister",
+    date: "January 1, 2027",
+    art: "art-red",
+    glyph: "\uD83C\uDFAF",
+    tags: ["laura loomer", "iran", "strikes", "fact check"],
+    sample: false
+  },
+  {
     slug: "libsoftiktok-lacie-nelson-parole-commutation",
     kicker: "The Receipts Desk",
     title: "\"Colorado Gov. Jared Polis Just Freed Lacie Nelson,\" Libs of TikTok Announces; He Commuted Her to Parole \u2014 the Conviction Stands \u2014 After 17 Years of a 12-to-Life Sentence in a Case Where Her First Jury Hung and the Co-Defendant Was Acquitted",
